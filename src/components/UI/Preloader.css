@@ -1,0 +1,199 @@
+/* ========================================= */
+/* MAISON DU HAMPER — SPLIT-CURTAIN PRELOADER*/
+/* ========================================= */
+
+.atelier-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+  overflow: hidden;
+}
+
+.atelier-curtain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: radial-gradient(circle at 50% 50%, #faf8f5 0%, #f3ece0 100%);
+  transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1);
+  z-index: 1;
+}
+
+.atelier-curtain-top {
+  top: 0;
+  border-bottom: 1px solid rgba(184, 147, 82, 0.25);
+}
+
+.atelier-curtain-bottom {
+  bottom: 0;
+  border-top: 1px solid rgba(184, 147, 82, 0.25);
+}
+
+.atelier-preloader.is-revealing {
+  pointer-events: none;
+}
+
+.atelier-preloader.is-revealing .atelier-curtain-top {
+  transform: translateY(-100%);
+}
+
+.atelier-preloader.is-revealing .atelier-curtain-bottom {
+  transform: translateY(100%);
+}
+
+.atelier-preloader-center {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.atelier-preloader.is-revealing .atelier-preloader-center {
+  opacity: 0;
+  transform: scale(0.94);
+}
+
+/* Rotating Dual Hairline Gold Seal */
+.atelier-seal-wrap {
+  position: relative;
+  width: 124px;
+  height: 124px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.atelier-seal-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.atelier-seal-ring.ring-outer {
+  inset: 0;
+  border: 1.5px solid rgba(184, 147, 82, 0.25);
+  border-top-color: #b89352;
+  border-right-color: #d4af37;
+  animation: atelierSpinCW 2.4s linear infinite;
+}
+
+.atelier-seal-ring.ring-inner {
+  inset: 10px;
+  border: 1px dashed rgba(28, 25, 23, 0.22);
+  border-bottom-color: #9f793e;
+  animation: atelierSpinCCW 3.2s linear infinite;
+}
+
+.atelier-seal-core {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(184, 147, 82, 0.35);
+  box-shadow: 0 12px 32px rgba(184, 147, 82, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  animation: atelierPulse 1.8s ease-in-out infinite;
+}
+
+.atelier-seal-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.atelier-brand-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.atelier-brand-name {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #1c1917;
+}
+
+.atelier-brand-sub {
+  font-family: 'Outfit', sans-serif;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 2.8px;
+  color: #9f793e;
+}
+
+/* Hairline Gold Progress Bar */
+.atelier-progress-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 220px;
+}
+
+.atelier-progress-track {
+  flex: 1;
+  height: 3px;
+  background: rgba(184, 147, 82, 0.18);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.atelier-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #b89352 0%, #d4af37 50%, #1c1917 100%);
+  border-radius: 999px;
+  transition: width 0.12s ease-out;
+}
+
+.atelier-progress-pct {
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1c1917;
+  min-width: 34px;
+  text-align: right;
+}
+
+@keyframes atelierSpinCW {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes atelierSpinCCW {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes atelierPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 12px 32px rgba(184, 147, 82, 0.16);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 16px 40px rgba(184, 147, 82, 0.28);
+  }
+}
