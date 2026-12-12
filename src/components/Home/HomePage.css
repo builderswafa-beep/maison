@@ -5625,12 +5625,28 @@
     font-size: 8.5px;
   }
   .hero-quick-cards-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    gap: 12px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .hero-quick-cards-grid::-webkit-scrollbar {
+    display: none;
   }
   .hero-quick-card {
-    padding: 12px 0 12px 14px;
-    min-height: 92px;
+    flex: 0 0 72%;
+    min-width: 235px;
+    max-width: 270px;
+    scroll-snap-align: start;
+    padding: 12px 0 12px 16px;
+    min-height: 94px;
   }
   .hero-quick-card-text h3 {
     font-size: 17px;

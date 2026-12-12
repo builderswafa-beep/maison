@@ -1405,28 +1405,58 @@
   }
 }
 
-/* Luxury Cream Bottom Navigation Bar Override */
-.bottom-bar,
-.desktop-nav-bar {
-  background: #fcf6ed !important;
-  border-bottom: 1px solid rgba(184, 147, 82, 0.16) !important;
+/* Luxury Cream Bottom Navigation Bar Override (Desktop Only) */
+@media (min-width: 1201px) {
+  .bottom-bar,
+  .desktop-nav-bar {
+    background: #fcf6ed !important;
+    border-bottom: 1px solid rgba(184, 147, 82, 0.16) !important;
+  }
+
+  .nav-tabs-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    width: 100%;
+    flex-wrap: nowrap;
+    padding: 8px 0;
+  }
+
+  .nav-tab-item {
+    padding: 9px 18px;
+    font-size: 14px;
+    gap: 8px;
+  }
 }
 
-/* Full-Width Balanced Nav Tabs & Luxury Cream Action Circles */
-.nav-tabs-container {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  width: 100%;
-  flex-wrap: nowrap;
-  padding: 8px 0;
-}
+@media (max-width: 1200px) {
+  .logo img {
+    height: 46px;
+    max-height: 48px;
+  }
 
-.nav-tab-item {
-  padding: 9px 18px;
-  font-size: 14px;
-  gap: 8px;
+  .top-bar {
+    position: relative;
+    z-index: 10000;
+  }
+
+  .middle-bar {
+    position: relative;
+    z-index: 10000;
+    padding: 10px 0;
+  }
+
+  .nav-tabs-container {
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    overflow-x: hidden !important;
+  }
+
+  .top-auth-links {
+    white-space: nowrap;
+  }
 }
 
 .action-circle-icon {

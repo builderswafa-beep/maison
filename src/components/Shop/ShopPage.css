@@ -1657,3 +1657,11 @@
     display: none; /* Hide grid/list toggles on ultra-narrow phones (<400px) to prevent any wrapping or overflow */
   }
 }
+
+@media (max-width: 768px) {
+  .shop-sort-select {
+    line-height: 38px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+}
