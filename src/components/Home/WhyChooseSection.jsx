@@ -72,14 +72,14 @@ export default function WhyChooseSection({ content = null, onNavigate = () => {}
             <svg viewBox="0 0 100 80" fill="none" className="heart-thread-svg">
               <path
                 d="M10,70 Q40,10 70,40 T90,20"
-                stroke="#d4af37"
+                stroke="#0b4f54"
                 strokeWidth="1.5"
                 strokeDasharray="3 3"
               />
               <path
                 d="M60,25 C60,20 65,15 72,15 C80,15 85,22 85,30 C85,42 60,55 60,55 C60,55 35,42 35,30 C35,22 40,15 48,15 C55,15 60,20 60,25 Z"
                 fill="none"
-                stroke="#b89352"
+                stroke="#0b4f54"
                 strokeWidth="1.5"
                 transform="translate(15, -10) scale(0.6)"
               />

@@ -18,11 +18,11 @@ export default function Toast({ toast, onClose }) {
         }`}
         style={{
           fontSize: '22px',
-          color: isSuccess ? '#27ae60' : isError ? '#e74c3c' : '#8c7851'
+          color: isSuccess ? '#27ae60' : isError ? '#e74c3c' : '#0b4f54'
         }}
       ></i>
       <div>
-        <h4 style={{ fontSize: '15px', fontWeight: '700', color: '#17203b', marginBottom: '2px' }}>
+        <h4 style={{ fontSize: '15px', fontWeight: '700', color: '#053236', marginBottom: '2px' }}>
           {toast.title || 'Notice'}
         </h4>
         <p style={{ fontSize: '13px', color: '#666', margin: 0 }}>{toast.message}</p>

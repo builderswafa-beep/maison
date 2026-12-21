@@ -363,7 +363,7 @@ export default function WordPressClassicBlogEditor({
     { title: 'Bespoke Wooden Memory Keepsake', url: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85' }
   ];
 
-  const paletteColors = ['#000000', '#2271b1', '#b89352', '#10b981', '#f59e0b', '#ef4444', '#64748b', '#475569', '#3b82f6', '#8b5cf6'];
+  const paletteColors = ['#000000', '#2271b1', '#0b4f54', '#10b981', '#f59e0b', '#ef4444', '#64748b', '#475569', '#3b82f6', '#8b5cf6'];
 
   return (
     <div className="wp-classic-editor-overlay">
@@ -623,7 +623,7 @@ export default function WordPressClassicBlogEditor({
                             onClick={() => setShowColorPicker(!showColorPicker)}
                             title="Text color"
                           >
-                            <i className="fa-solid fa-font" style={{ color: '#b89352' }}></i>
+                            <i className="fa-solid fa-font" style={{ color: '#0b4f54' }}></i>
                             <i className="fa-solid fa-caret-down" style={{ fontSize: '9px', marginLeft: '3px' }}></i>
                           </button>
 
@@ -734,7 +734,7 @@ export default function WordPressClassicBlogEditor({
             <div className="wp-postbox">
               <div className="wp-postbox-header">
                 <h3 className="wp-postbox-title">
-                  <i className="fa-solid fa-quote-left" style={{ color: '#b89352' }}></i> Featured Quote / Callout
+                  <i className="fa-solid fa-quote-left" style={{ color: '#0b4f54' }}></i> Featured Quote / Callout
                 </h3>
               </div>
               <div className="wp-postbox-body">
@@ -1100,7 +1100,7 @@ export default function WordPressClassicBlogEditor({
                       }}
                     >
                       <img src={item.url} alt={item.title} style={{ width: '100%', height: '90px', objectFit: 'cover' }} />
-                      <div style={{ padding: '6px', fontSize: '11px', fontWeight: 600, color: '#1e293b' }}>
+                      <div style={{ padding: '6px', fontSize: '11px', fontWeight: 600, color: '#053236' }}>
                         {item.title}
                       </div>
                     </div>

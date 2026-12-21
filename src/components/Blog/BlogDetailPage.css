@@ -41,7 +41,7 @@
 }
 
 .blog-breadcrumb-link:hover {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .blog-breadcrumb-divider {
@@ -50,7 +50,7 @@
 }
 
 .blog-breadcrumb-current {
-  color: #b89352;
+  color: #0b4f54;
   font-weight: 600;
   max-width: 320px;
   white-space: nowrap;
@@ -86,7 +86,7 @@
 .blog-toc-title {
   font-size: 15px;
   font-weight: 700;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 16px 0;
   padding-bottom: 12px;
   border-bottom: 1px solid #f1f5f9;
@@ -112,14 +112,14 @@
 }
 
 .blog-toc-item:hover {
-  background: #faf7f2;
-  color: #b89352;
+  background: #FAF9F6;
+  color: #0b4f54;
 }
 
 .blog-toc-item.active {
-  border-left-color: #b89352;
-  background: #faf7f2;
-  color: #b89352;
+  border-left-color: #0b4f54;
+  background: #FAF9F6;
+  color: #0b4f54;
   font-weight: 700;
 }
 
@@ -134,28 +134,28 @@
 
 .blog-article-cat-badge {
   display: inline-block;
-  background: #faf7f2;
-  color: #b89352;
+  background: #FAF9F6;
+  color: #0b4f54;
   padding: 6px 14px;
   border-radius: 30px;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.4px;
   margin-bottom: 16px;
-  border: 1px solid #f4ede1;
+  border: 1px solid #F3DFE2;
 }
 
 .blog-article-title {
   font-size: 36px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   line-height: 1.25;
   margin: 0 0 14px 0;
   letter-spacing: -0.5px;
 }
 
 .blog-article-title .title-highlight {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .blog-article-lead {
@@ -189,7 +189,7 @@
   height: 42px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #f4ede1;
+  border: 2px solid #F3DFE2;
 }
 
 .blog-author-info {
@@ -200,7 +200,7 @@
 .blog-author-name {
   font-size: 14px;
   font-weight: 700;
-  color: #1e293b;
+  color: #053236;
 }
 
 .blog-publish-meta {
@@ -253,9 +253,9 @@
 }
 
 .blog-share-btn:hover {
-  background: #b89352;
+  background: #0b4f54;
   color: #ffffff;
-  border-color: #b89352;
+  border-color: #0b4f54;
   transform: translateY(-2px);
 }
 
@@ -294,7 +294,7 @@
 .blog-rich-content h4,
 .blog-rich-content h5,
 .blog-rich-content h6 {
-  color: #0f172a;
+  color: #053236;
   font-weight: 800;
   margin: 36px 0 16px 0;
   letter-spacing: -0.3px;
@@ -315,13 +315,13 @@
 
 .blog-rich-content blockquote,
 .blog-rich-content .wp-block-quote {
-  border-left: 4px solid #b89352;
-  background: #faf7f2;
+  border-left: 4px solid #0b4f54;
+  background: #FAF9F6;
   padding: 18px 24px;
   margin: 28px 0;
   border-radius: 0 12px 12px 0;
   font-style: italic;
-  color: #1e293b;
+  color: #053236;
   font-size: 17px;
   line-height: 1.6;
 }
@@ -351,14 +351,14 @@
 }
 
 .blog-rich-content a {
-  color: #b89352;
+  color: #0b4f54;
   text-decoration: underline;
   text-underline-offset: 3px;
   font-weight: 600;
 }
 
 .blog-rich-content a:hover {
-  color: #9f793e;
+  color: #0b4f54;
 }
 
 .blog-rich-content hr {
@@ -375,7 +375,7 @@
 .blog-section-heading {
   font-size: 24px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 14px 0;
   letter-spacing: -0.3px;
 }
@@ -389,8 +389,8 @@
 
 /* Callout Quote Box */
 .blog-callout-quote-box {
-  background: linear-gradient(135deg, #faf7f2 0%, #faf7f2 100%);
-  border: 1px solid #f4ede1;
+  background: linear-gradient(135deg, #FAF9F6 0%, #FAF9F6 100%);
+  border: 1px solid #F3DFE2;
   border-radius: 16px;
   padding: 26px 32px;
   margin: 32px 0;
@@ -400,7 +400,7 @@
 
 .blog-quote-icon {
   font-size: 32px;
-  color: #b89352;
+  color: #0b4f54;
   opacity: 0.4;
   margin-bottom: 8px;
 }
@@ -409,7 +409,7 @@
   font-size: 18px;
   font-weight: 700;
   font-style: italic;
-  color: #0f172a;
+  color: #053236;
   line-height: 1.5;
   margin: 0 0 12px 0;
 }
@@ -422,12 +422,12 @@
 
 .blog-quote-line {
   height: 2px;
-  background: linear-gradient(to right, #b89352, transparent);
+  background: linear-gradient(to right, #0b4f54, transparent);
   flex: 1;
 }
 
 .blog-quote-heart {
-  color: #b89352;
+  color: #0b4f54;
   font-size: 14px;
 }
 
@@ -449,9 +449,9 @@
   gap: 8px;
   padding: 10px 18px;
   border-radius: 8px;
-  background: #faf7f2;
-  color: #b89352;
-  border: 1px solid #f4ede1;
+  background: #FAF9F6;
+  color: #0b4f54;
+  border: 1px solid #F3DFE2;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -459,7 +459,7 @@
 }
 
 .blog-back-btn:hover {
-  background: #b89352;
+  background: #0b4f54;
   color: #ffffff;
 }
 
@@ -488,7 +488,7 @@
 }
 
 .blog-related-item:hover {
-  background: #faf7f2;
+  background: #FAF9F6;
 }
 
 .blog-related-thumb {
@@ -508,7 +508,7 @@
 .blog-related-title {
   font-size: 13px;
   font-weight: 700;
-  color: #1e293b;
+  color: #053236;
   line-height: 1.35;
   margin: 0;
   display: -webkit-box;
@@ -519,7 +519,7 @@
 }
 
 .blog-related-item:hover .blog-related-title {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .blog-related-time {
@@ -560,7 +560,7 @@
 }
 
 .blog-popular-cat-item i.cat-ico {
-  color: #b89352;
+  color: #0b4f54;
   font-size: 14px;
 }
 
@@ -571,13 +571,13 @@
 }
 
 .blog-popular-cat-item:hover {
-  background: #faf7f2;
-  color: #b89352;
-  border-color: #f4ede1;
+  background: #FAF9F6;
+  color: #0b4f54;
+  border-color: #F3DFE2;
 }
 
 .blog-popular-cat-item:hover i.cat-arrow {
-  color: #b89352;
+  color: #0b4f54;
   transform: translateX(3px);
 }
 

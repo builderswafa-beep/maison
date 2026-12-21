@@ -1,15 +1,15 @@
 /* ═════════════════════════════════════════════════════════════════════
    LEGAL PAGES (Terms & Conditions, Privacy Policy) STYLES
-   Brand Palette: Vivid Magenta (#b89352, #9f793e), Warm Gold (#d4af37),
-   Slate (#0f172a, #1e293b, #475569), Clean Background (#f8fafc, #ffffff)
+   Brand Palette: Vivid Magenta (#0b4f54, #0b4f54), Warm Gold (#0b4f54),
+   Slate (#053236, #053236, #475569), Clean Background (#f8fafc, #ffffff)
    ═════════════════════════════════════════════════════════════════════ */
 
 .legal-page-wrapper {
-  background: #f8fafc;
+  background: #FAF9F6;
   min-height: calc(100vh - 120px);
   padding: 32px 0 72px 0;
   font-family: inherit;
-  color: #1e293b;
+  color: #053236;
 }
 
 /* Breadcrumb Bar */
@@ -29,23 +29,23 @@
 }
 
 .legal-breadcrumb a:hover {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .legal-breadcrumb .current {
-  color: #b89352;
+  color: #0b4f54;
   font-weight: 700;
 }
 
 /* Hero Header Banner */
 .legal-hero-banner {
-  background: linear-gradient(135deg, #1c1917 0%, #1c1917 50%, #b89352 100%);
+  background: linear-gradient(135deg, #053236 0%, #053236 50%, #0b4f54 100%);
   border-radius: 24px;
   padding: 44px 40px;
   color: #ffffff;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 16px 36px -10px rgba(184, 147, 82, 0.35);
+  box-shadow: 0 16px 36px -10px rgba(11, 79, 84, 0.35);
   margin-bottom: 32px;
 }
 
@@ -56,7 +56,7 @@
   right: -60px;
   width: 260px;
   height: 260px;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.2) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(11, 79, 84, 0.2) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -70,7 +70,7 @@
   border-radius: 20px;
   font-size: 12.5px;
   font-weight: 700;
-  color: #faf7f2;
+  color: #FAF9F6;
   margin-bottom: 14px;
   backdrop-filter: blur(8px);
 }
@@ -133,14 +133,14 @@
 }
 
 .legal-tab-btn:hover {
-  color: #b89352;
-  background: #faf7f2;
+  color: #0b4f54;
+  background: #FAF9F6;
 }
 
 .legal-tab-btn.active {
-  background: linear-gradient(135deg, #b89352 0%, #9f793e 100%);
+  background: linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(184, 147, 82, 0.25);
+  box-shadow: 0 4px 14px rgba(11, 79, 84, 0.25);
 }
 
 .legal-tab-btn i {
@@ -200,8 +200,8 @@
 }
 
 .legal-toc-link:hover {
-  background: #faf7f2;
-  color: #b89352;
+  background: #FAF9F6;
+  color: #0b4f54;
   transform: translateX(4px);
 }
 
@@ -216,7 +216,7 @@
   font-size: 13.5px;
   font-weight: 800;
   margin: 0 0 6px 0;
-  color: #0f172a;
+  color: #053236;
 }
 
 .legal-toc-contact-box p {
@@ -231,7 +231,7 @@
   background: #f8fafc;
   border: 1px solid #cbd5e1;
   border-radius: 8px;
-  color: #0f172a;
+  color: #053236;
   font-size: 12.5px;
   font-weight: 700;
   cursor: pointer;
@@ -243,9 +243,9 @@
 }
 
 .legal-contact-btn:hover {
-  background: #b89352;
+  background: #0b4f54;
   color: #ffffff;
-  border-color: #b89352;
+  border-color: #0b4f54;
 }
 
 /* Legal Document Body */
@@ -269,7 +269,7 @@
 .legal-doc-section h2 {
   font-size: 1.35rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 12px 0;
   display: flex;
   align-items: center;
@@ -279,14 +279,14 @@
 }
 
 .legal-doc-section h2 .sec-num {
-  color: #b89352;
+  color: #0b4f54;
   font-weight: 900;
 }
 
 .legal-doc-section h3 {
   font-size: 1.05rem;
   font-weight: 700;
-  color: #1e293b;
+  color: #053236;
   margin: 18px 0 8px 0;
 }
 
@@ -311,13 +311,13 @@
 }
 
 .legal-doc-section strong {
-  color: #0f172a;
+  color: #053236;
 }
 
 /* Callout Highlights */
 .legal-callout-box {
-  background: #faf7f2;
-  border-left: 4px solid #b89352;
+  background: #FAF9F6;
+  border-left: 4px solid #0b4f54;
   border-radius: 0 12px 12px 0;
   padding: 16px 20px;
   margin: 20px 0;
@@ -326,7 +326,7 @@
 .legal-callout-box h4 {
   font-size: 14px;
   font-weight: 800;
-  color: #1c1917;
+  color: #053236;
   margin: 0 0 6px 0;
   display: flex;
   align-items: center;
@@ -335,7 +335,7 @@
 
 .legal-callout-box p {
   font-size: 13.5px;
-  color: #1c1917;
+  color: #053236;
   margin: 0;
   line-height: 1.55;
 }

@@ -9,7 +9,7 @@
   background-color: #f8fafc;
   min-height: 100vh;
   font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-  color: #1e293b;
+  color: #053236;
   overflow-x: hidden;
 }
 
@@ -382,7 +382,7 @@
 
 .dock-category-btn i {
   font-size: 20px;
-  color: #0f172a;
+  color: #053236;
   transition: transform 0.2s ease, color 0.2s ease;
 }
 
@@ -457,7 +457,7 @@
 .places-filter-summary h2 {
   font-size: 22px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 4px 0;
 }
 
@@ -478,7 +478,7 @@
   border-radius: 50px;
   border: 1.5px solid #cbd5e1;
   font-size: 13.5px;
-  color: #0f172a;
+  color: #053236;
   outline: none;
   background: #f8fafc;
   transition: all 0.2s;
@@ -561,7 +561,7 @@
   top: 14px;
   right: 14px;
   background: #ffffff;
-  color: #0f172a;
+  color: #053236;
   font-size: 12px;
   font-weight: 800;
   padding: 4px 10px;
@@ -573,7 +573,7 @@
 }
 
 .place-badge-rating i {
-  color: #d4af37;
+  color: #0b4f54;
 }
 
 /* Card Body */
@@ -597,7 +597,7 @@
 .place-card-title {
   font-size: 18px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 8px 0;
   line-height: 1.3;
 }

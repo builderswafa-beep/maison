@@ -134,28 +134,6 @@ export default function ProductListsSection({
                     />
                   </div>
                 </div>
-
-                {/* Marble Plinth with Product Thumbnails */}
-                <div className="dc-marble-plinth">
-                  <div className="dc-plinth-thumbs">
-                    {arch.products.map((prod) => (
-                      <button
-                        key={prod.id}
-                        type="button"
-                        className="dc-plinth-thumb-btn"
-                        onClick={() => onProductClick(prod)}
-                        title={`${prod.name} — ₹${prod.price}`}
-                      >
-                        <img
-                          src={prod.image_url}
-                          alt={prod.name}
-                          loading="lazy"
-                        />
-                        <span className="dc-thumb-price">₹{prod.price}</span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
               </div>
             );
           })}

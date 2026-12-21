@@ -1,501 +1,189 @@
-/* CategoryStrip.css - Luxury Horizontal Category Strip */
+/* CategoryStrip.css - Editorial Illustrated Luxury Hamper Strip */
 
 .category-strip-section {
   width: 100%;
   max-width: 100%;
-  margin-top: 20px;
-  padding: 0 0 20px 0;
+  margin-top: -36px;
+  padding: 0 0 24px 0;
   position: relative;
   z-index: 10;
   overflow: hidden;
   box-sizing: border-box;
 }
 
-.category-strip-card {
-  background: #ffffff;
-  border-radius: 20px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-  border: 1px solid #f1f5f9;
-  padding: 16px 16px 14px 16px;
-  display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  gap: 12px;
-  align-items: end;
+.category-strip-card.strip-editorial-parchment {
+  background: radial-gradient(ellipse at 50% 45%, #FAF9F6 0%, #F3DFE2 70%, #F3DFE2 100%);
+  border-radius: 22px;
+  box-shadow: 0 14px 36px rgba(5, 50, 54, 0.06);
+  border: 1.5px solid rgba(11, 79, 84, 0.24);
+  padding: 20px 28px 22px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  gap: 14px;
+  align-items: flex-end;
+  justify-content: space-between;
   position: relative;
 }
 
-.category-strip-item {
+.category-strip-card.strip-editorial-parchment::-webkit-scrollbar {
+  display: none;
+}
+
+.strip-gold-ribbon-svg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 26%;
+  width: 100%;
+  height: 110px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.category-strip-item.strip-illustrated-item {
+  flex: 1 0 185px;
+  min-width: 170px;
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   cursor: pointer;
   position: relative;
-  padding: 4px 2px;
-  border-radius: 14px;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+  padding: 6px 6px 4px;
+  background: transparent;
+  border: none;
+  outline: none;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
   user-select: none;
 }
 
-.category-strip-item:hover {
-  transform: translateY(-3px);
-}
-
-/* Popular Highlighted Card */
-.category-strip-item.is-popular-card {
-  background: #faf8f5;
-  border: 1.5px solid #e6d8be;
-  box-shadow: 0 6px 20px rgba(184, 147, 82, 0.12);
-  padding: 10px 6px 8px 6px;
+.category-strip-item.strip-illustrated-item:hover {
   transform: translateY(-6px);
 }
 
-.category-strip-item.is-popular-card:hover {
-  transform: translateY(-9px);
-  box-shadow: 0 10px 24px rgba(184, 147, 82, 0.18);
-}
-
-.strip-popular-badge {
-  position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: linear-gradient(135deg, #9f793e, #b89352);
-  color: #ffffff;
-  font-size: 10px;
-  font-weight: 700;
-  padding: 2px 8px;
-  border-radius: 20px;
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  box-shadow: 0 3px 8px rgba(184, 147, 82, 0.35);
-  white-space: nowrap;
-  letter-spacing: 0.3px;
-}
-
-.strip-popular-badge i {
-  font-size: 9.5px;
-}
-
-/* Circle Image / Icon Wrappers */
-.strip-circle-wrapper {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  background: #faf7f2;
-  border: 2px solid #f4ede1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  overflow: hidden;
-  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
-  transition: all 0.25s ease;
-}
-
-.category-strip-item:hover .strip-circle-wrapper {
-  transform: scale(1.05);
-  border-color: #d4af37;
-}
-
-.is-popular-card .strip-circle-wrapper {
-  width: 78px;
-  height: 78px;
-  background: #ffffff;
-  border-color: #d4af37;
-  box-shadow: 0 4px 10px rgba(184, 147, 82, 0.15);
-}
-
-/* Custom Visuals for Categories */
-
-/* 1. Photo Gifts (Mug) */
-.strip-photo-mug-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-}
-
-.photo-mug-body {
-  width: 40px;
-  height: 40px;
-  background: #ffffff;
-  border: 2px solid #e2e8f0;
-  border-radius: 5px 5px 8px 8px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-}
-
-.mug-text-tag {
-  font-size: 7px;
-  font-weight: 700;
-  color: #b89352;
-  text-align: center;
-  line-height: 1;
-  padding: 1px;
-}
-
-.photo-mug-handle {
-  position: absolute;
-  right: -8px;
-  top: 7px;
-  width: 8px;
-  height: 20px;
-  border: 2px solid #cbd5e1;
-  border-left: none;
-  border-radius: 0 8px 8px 0;
-}
-
-/* 2. Personalised T-Shirt */
-.strip-tshirt-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.tshirt-body {
-  width: 44px;
-  height: 40px;
-  background: linear-gradient(135deg, #9f793e, #b89352);
-  clip-path: polygon(
-    28% 0%, 72% 0%, 78% 18%, 100% 30%, 88% 50%, 74% 42%, 
-    74% 100%, 26% 100%, 26% 42%, 12% 50%, 0% 30%, 22% 18%
-  );
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 3px 8px rgba(184, 147, 82, 0.25);
-}
-
-.tshirt-logo-icon {
-  color: #ffffff;
-  font-size: 13px;
-  margin-top: 5px;
-}
-
-/* 3. Acrylic Gifts (Heart with Base) */
-.strip-acrylic-visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  position: relative;
-}
-
-.acrylic-heart-glass {
-  width: 40px;
-  height: 38px;
-  background: #ffffff;
-  border-radius: 50% 50% 3px 3px;
-  overflow: hidden;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
-  border: 1.5px solid #e0e7ff;
-}
-
-.acrylic-heart-glass img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.acrylic-wood-base {
-  width: 34px;
-  height: 5px;
-  background: #d97706;
-  border-radius: 2.5px;
-  margin-top: -2px;
-  box-shadow: 0 1.5px 3px rgba(0, 0, 0, 0.15);
-}
-
-/* 4. Wooden Gifts (Frame) */
-.strip-wooden-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.wooden-frame-outer {
-  width: 38px;
-  height: 44px;
-  background: #b45309;
-  border: 2.5px solid #78350f;
-  border-radius: 5px;
-  padding: 2.5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
-}
-
-.wooden-frame-paper {
-  width: 100%;
-  height: 100%;
-  background: #fffbeb;
-  border-radius: 2.5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.wooden-frame-paper small {
-  font-size: 6px;
-  font-weight: 700;
-  color: #92400e;
-  line-height: 1.1;
-}
-
-/* 5. Mugs & Bottles (Duo) */
-.strip-mugs-bottles-visual {
+.strip-illustrated-media {
+  width: 220px;
+  height: 158px;
   display: flex;
   align-items: flex-end;
-  gap: 3px;
-  position: relative;
-}
-
-.strip-mini-mug {
-  width: 30px;
-  height: 32px;
-  background: #ffffff;
-  border: 1.5px solid #e2e8f0;
-  border-radius: 3px 3px 6px 6px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
-  display: flex;
-  align-items: center;
   justify-content: center;
+  margin-bottom: 8px;
 }
 
-.strip-mini-mug span {
-  font-size: 5.5px;
-  font-weight: 800;
-  color: #b89352;
-  text-align: center;
-  line-height: 1;
-}
-
-.strip-pink-bottle {
-  width: 17px;
-  height: 42px;
-  background: linear-gradient(180deg, #d4af37, #b89352);
-  border-radius: 5px 5px 3px 3px;
-  position: relative;
-  box-shadow: 0 2px 5px rgba(184, 147, 82, 0.2);
-}
-
-.bottle-silver-cap {
-  position: absolute;
-  top: -3.5px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 8px;
-  height: 4px;
-  background: #cbd5e1;
-  border-radius: 2px;
-}
-
-/* 6. Keychains */
-.strip-keychain-visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.strip-key-ring {
-  width: 13px;
-  height: 13px;
-  border: 2px solid #94a3b8;
-  border-radius: 50%;
-}
-
-.strip-key-leather {
-  width: 32px;
-  height: 32px;
-  background: linear-gradient(135deg, #d4af37, #b89352);
-  border-radius: 50%;
-  margin-top: -5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  font-size: 12px;
-  box-shadow: 0 2px 6px rgba(184, 147, 82, 0.25);
-}
-
-/* 7. Corporate Box */
-.strip-corp-box-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.corp-box-body {
-  width: 38px;
-  height: 38px;
-  background: #0f172a;
-  border-radius: 6px;
-  position: relative;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
-}
-
-.corp-gold-ribbon-v {
-  position: absolute;
-  width: 6.5px;
-  height: 100%;
-  background: #d4af37;
-  left: 50%;
-  transform: translateX(-50%);
-}
-
-.corp-gold-ribbon-h {
-  position: absolute;
-  height: 6.5px;
+.strip-illustrated-img {
   width: 100%;
-  background: #d4af37;
-  top: 50%;
-  transform: translateY(-50%);
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  display: block;
+  filter: drop-shadow(0 10px 14px rgba(5, 50, 54, 0.14));
+  transition: transform 0.28s ease, filter 0.28s ease;
 }
 
-.corp-gold-bow {
-  position: absolute;
-  width: 11px;
-  height: 11px;
-  background: #d4af37;
-  border-radius: 50%;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  box-shadow: 0 0 5px rgba(234, 179, 8, 0.6);
+.category-strip-item.strip-illustrated-item:hover .strip-illustrated-img {
+  transform: scale(1.06);
+  filter: drop-shadow(0 14px 20px rgba(11, 79, 84, 0.26));
 }
 
-/* 8. All Categories App Grid */
-.strip-app-grid-icon {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4px;
-  padding: 5px;
-}
-
-.app-tile {
-  width: 15px;
-  height: 15px;
-  border-radius: 5px;
-}
-
-.tile-purple {
-  background: #b89352;
-}
-
-.tile-pink {
-  background: #9f793e;
-}
-
-.tile-blue {
-  background: #8c7851;
-}
-
-.tile-magenta {
-  background: #b89352;
-}
-
-/* Titles */
-.strip-item-title {
-  font-family: 'Outfit', sans-serif;
-  font-size: 12.5px;
-  font-weight: 600;
-  color: #1e293b;
-  margin: 8px 0 6px 0;
-  line-height: 1.2;
-  min-height: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.is-popular-card .strip-item-title {
-  color: #1c1917;
+.strip-illustrated-title {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
   font-weight: 700;
+  color: #053236;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  text-transform: none;
+  margin: 0;
+  padding-bottom: 6px;
+  position: relative;
+  white-space: nowrap;
+  transition: color 0.25s ease;
 }
 
-/* Arrow Button */
-.strip-arrow-action {
+.strip-illustrated-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
   width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: #faf7f2;
-  color: #b89352;
-  border: 1px solid #f4ede1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 10px;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  margin-top: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #0b4f54, transparent);
+  transition: width 0.28s ease;
 }
 
-.category-strip-item:hover .strip-arrow-action {
-  background: #b89352;
-  color: #ffffff;
-  border-color: #b89352;
-  transform: scale(1.1);
+.category-strip-item.strip-illustrated-item:hover .strip-illustrated-title {
+  color: #0b4f54;
 }
 
-.strip-arrow-action.popular-arrow {
-  background: linear-gradient(135deg, #9f793e, #b89352);
-  color: #ffffff;
-  border-color: #b89352;
-  box-shadow: 0 2px 6px rgba(184, 147, 82, 0.3);
+.category-strip-item.strip-illustrated-item:hover .strip-illustrated-title::after {
+  width: 68%;
 }
 
-/* Responsive Behaviour */
-@media (max-width: 1199px) {
-  .category-strip-card {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-  }
-}
-
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .category-strip-section {
-    margin-top: 14px;
-    padding: 0 0 12px 0;
+    margin-top: -16px;
+    padding: 0 0 14px 0;
   }
 
-  .category-strip-card {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    overscroll-behavior-x: contain;
-    gap: 12px;
-    padding: 14px 12px;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
+  .category-strip-card.strip-editorial-parchment {
+    padding: 16px 14px 18px;
+    gap: 10px;
+    border-radius: 18px;
   }
 
-  .category-strip-card::-webkit-scrollbar {
-    display: none;
+  .strip-gold-ribbon-svg {
+    top: 22%;
+    height: 90px;
   }
 
-  .category-strip-item {
-    flex: 0 0 95px;
-    scroll-snap-align: start;
+  .category-strip-item.strip-illustrated-item {
+    flex: 0 0 155px;
+    min-width: 155px;
   }
 
-  .strip-circle-wrapper {
-    width: 62px;
-    height: 62px;
+  .strip-illustrated-media {
+    width: 175px;
+    height: 126px;
+    margin-bottom: 8px;
   }
 
-  .is-popular-card .strip-circle-wrapper {
-    width: 68px;
-    height: 68px;
+  .strip-illustrated-title {
+    font-size: 14.5px;
+    letter-spacing: -0.15px;
   }
+}
 
-  .strip-item-title {
-    font-size: 11.5px;
-    min-height: 26px;
+/* Flowing Gold Ribbon Animation (Start -> End) */
+.strip-gold-ribbon-flow {
+  stroke-dasharray: 38 62;
+  stroke-dashoffset: 38;
+  filter: drop-shadow(0 0 6px rgba(11, 79, 84, 0.55));
+  animation: stripRibbonFlow 3.6s linear infinite;
+}
+
+@keyframes stripRibbonFlow {
+  0% {
+    stroke-dashoffset: 38;
+  }
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strip-gold-ribbon-flow {
+    animation: none;
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
   }
 }

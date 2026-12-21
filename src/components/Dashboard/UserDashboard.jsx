@@ -498,7 +498,7 @@ export default function UserDashboard({
             </div>
             <div className="dashboard-user-info">
               <div className="dashboard-user-greeting-sup">
-                <i className="fa-solid fa-crown" style={{ color: '#d4af37', marginRight: '6px' }}></i>
+                <i className="fa-solid fa-crown" style={{ color: '#0b4f54', marginRight: '6px' }}></i>
                 <span>MAISON DU HAMPER • Atelier Privileged Member</span>
               </div>
               <h1>Hello, {user.name}!</h1>
@@ -526,7 +526,7 @@ export default function UserDashboard({
               </div>
               <div className="dashboard-perks-row">
                 <span className="dashboard-perk-pill">
-                  <i className="fa-solid fa-sparkles"></i> 250 Studio Reward Points
+                  <i className="fa-solid fa-wand-magic-sparkles"></i> 250 Studio Reward Points
                 </span>
                 <span className="dashboard-perk-pill">
                   <i className="fa-solid fa-gift"></i> Complimentary Gift Wrapping
@@ -788,11 +788,11 @@ export default function UserDashboard({
 
                 {/* Recent Orders Shortcut */}
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
-                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, margin: 0, color: '#0f172a' }}>Recent Orders</h3>
+                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, margin: 0, color: '#053236' }}>Recent Orders</h3>
                   {displayOrders.length > 0 && (
                     <button
                       type="button"
-                      style={{ background: 'none', border: 'none', color: '#b89352', fontWeight: 700, fontSize: '13px', cursor: 'pointer' }}
+                      style={{ background: 'none', border: 'none', color: '#0b4f54', fontWeight: 700, fontSize: '13px', cursor: 'pointer' }}
                       onClick={() => setActiveTab('orders')}
                     >
                       View All Orders &rarr;
@@ -804,12 +804,12 @@ export default function UserDashboard({
                   {displayOrders.length === 0 ? (
                     <div style={{ textAlign: 'center', padding: '40px 20px', background: '#f8fafc', borderRadius: '14px', border: '1px dashed #cbd5e1' }}>
                       <i className="fa-solid fa-gift" style={{ fontSize: '36px', color: '#cbd5e1', marginBottom: '12px', display: 'block' }}></i>
-                      <h4 style={{ margin: '0 0 6px 0', fontSize: '15px', color: '#1e293b', fontWeight: 700 }}>No Orders Placed Yet</h4>
+                      <h4 style={{ margin: '0 0 6px 0', fontSize: '15px', color: '#053236', fontWeight: 700 }}>No Orders Placed Yet</h4>
                       <p style={{ margin: '0 0 16px 0', fontSize: '13px', color: '#64748b' }}>Browse our custom gifts and personalized collections to place your first order.</p>
                       <button
                         type="button"
                         style={{
-                          background: 'linear-gradient(135deg, #b89352, #9333ea)',
+                          background: 'linear-gradient(135deg, #0b4f54, #9333ea)',
                           color: '#ffffff',
                           border: 'none',
                           padding: '9px 20px',
@@ -928,7 +928,7 @@ export default function UserDashboard({
                 {displayOrders.length === 0 ? (
                   <div style={{ textAlign: 'center', padding: '54px 20px', background: '#f8fafc', borderRadius: '18px', border: '1.5px dashed #cbd5e1' }}>
                     <i className="fa-solid fa-gift" style={{ fontSize: '42px', color: '#cbd5e1', marginBottom: '14px', display: 'block' }}></i>
-                    <h4 style={{ margin: '0 0 6px 0', fontSize: '16px', color: '#1e293b', fontWeight: 800 }}>No Orders Placed Yet</h4>
+                    <h4 style={{ margin: '0 0 6px 0', fontSize: '16px', color: '#053236', fontWeight: 800 }}>No Orders Placed Yet</h4>
                     <p style={{ margin: '0 0 20px 0', fontSize: '13px', color: '#64748b', maxWidth: '380px', marginLeft: 'auto', marginRight: 'auto' }}>
                       You haven't placed any orders yet. Discover custom mugs, frames, apparel, and bespoke gift hampers to place your first order.
                     </p>
@@ -976,7 +976,7 @@ export default function UserDashboard({
 
                         {ord.shippingAddress && (
                           <div style={{ fontSize: '12.5px', color: '#64748b', marginBottom: '14px' }}>
-                            <i className="fa-solid fa-location-dot" style={{ marginRight: '6px', color: '#b89352' }}></i>
+                            <i className="fa-solid fa-location-dot" style={{ marginRight: '6px', color: '#0b4f54' }}></i>
                             <span>Delivered to: {ord.shippingAddress}</span>
                           </div>
                         )}
@@ -1046,7 +1046,7 @@ export default function UserDashboard({
                 {savedAddresses.length === 0 ? (
                   <div style={{ textAlign: 'center', padding: '48px 20px', background: '#f8fafc', borderRadius: '18px', border: '1.5px dashed #cbd5e1' }}>
                     <i className="fa-solid fa-location-dot" style={{ fontSize: '38px', color: '#cbd5e1', marginBottom: '14px', display: 'block' }}></i>
-                    <h4 style={{ margin: '0 0 6px 0', fontSize: '16px', color: '#1e293b', fontWeight: 800 }}>No Saved Addresses Yet</h4>
+                    <h4 style={{ margin: '0 0 6px 0', fontSize: '16px', color: '#053236', fontWeight: 800 }}>No Saved Addresses Yet</h4>
                     <p style={{ margin: '0 0 20px 0', fontSize: '13px', color: '#64748b', maxWidth: '380px', marginLeft: 'auto', marginRight: 'auto' }}>
                       You haven't saved any delivery addresses yet. Add your address to speed up future checkouts.
                     </p>
@@ -1131,10 +1131,10 @@ export default function UserDashboard({
 
                 {wishlist.length === 0 ? (
                   <div style={{ textAlign: 'center', padding: '48px 0' }}>
-                    <div style={{ fontSize: '40px', color: '#d4af37', marginBottom: '12px' }}>
+                    <div style={{ fontSize: '40px', color: '#0b4f54', marginBottom: '12px' }}>
                       <i className="fa-regular fa-heart"></i>
                     </div>
-                    <h3 style={{ fontSize: '1.25rem', color: '#0f172a' }}>Your Wishlist is Empty</h3>
+                    <h3 style={{ fontSize: '1.25rem', color: '#053236' }}>Your Wishlist is Empty</h3>
                     <p style={{ color: '#64748b', marginBottom: '20px' }}>
                       Browse personalized cups, frames, and hampers to save them here.
                     </p>
@@ -1172,10 +1172,10 @@ export default function UserDashboard({
                         </div>
                         <div style={{ padding: '16px', display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'space-between' }}>
                           <div>
-                            <h4 style={{ fontSize: '14px', fontWeight: 700, margin: '0 0 6px 0', color: '#0f172a' }}>
+                            <h4 style={{ fontSize: '14px', fontWeight: 700, margin: '0 0 6px 0', color: '#053236' }}>
                               {item.name}
                             </h4>
-                            <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#b89352', marginBottom: '12px' }}>
+                            <div style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0b4f54', marginBottom: '12px' }}>
                               ₹{item.price}
                             </div>
                           </div>
@@ -1225,8 +1225,8 @@ export default function UserDashboard({
                 {/* Studio Wallet Credits Card */}
                 <div
                   style={{
-                    background: 'linear-gradient(135deg, #faf7f2 0%, #fff7ed 100%)',
-                    border: '1px solid #e6d8be',
+                    background: 'linear-gradient(135deg, #FAF9F6 0%, #fff7ed 100%)',
+                    border: '1px solid #F3DFE2',
                     borderRadius: '16px',
                     padding: '24px',
                     display: 'flex',
@@ -1241,7 +1241,7 @@ export default function UserDashboard({
                     <span style={{ fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', color: '#7a5c2e', letterSpacing: '0.5px' }}>
                       <i className="fa-solid fa-wallet" style={{ marginRight: '6px' }}></i> Active Gift Credits
                     </span>
-                    <h3 style={{ fontSize: '2rem', fontWeight: 800, color: '#b89352', margin: '4px 0 0 0' }}>
+                    <h3 style={{ fontSize: '2rem', fontWeight: 800, color: '#0b4f54', margin: '4px 0 0 0' }}>
                       ₹{((user?.walletBalance ?? 100)).toLocaleString()}.00
                     </h3>
                     <p style={{ margin: '4px 0 0 0', fontSize: '13px', color: '#64748b' }}>
@@ -1261,7 +1261,7 @@ export default function UserDashboard({
                 <div style={{ marginBottom: '32px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
                     <div>
-                      <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
+                      <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#053236', margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
                         <i className="fa-solid fa-crown" style={{ color: '#d97706' }}></i>
                         <span>Exclusive to Your Account</span>
                       </h3>
@@ -1270,7 +1270,7 @@ export default function UserDashboard({
                       </p>
                     </div>
                     {customerExclusiveCoupons.length > 0 && (
-                      <span className="admin-badge" style={{ background: '#faf7f2', color: '#b89352', border: '1px solid #e6d8be', fontWeight: 700, padding: '4px 10px' }}>
+                      <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontWeight: 700, padding: '4px 10px' }}>
                         {customerExclusiveCoupons.length} Exclusive Voucher{customerExclusiveCoupons.length > 1 ? 's' : ''}
                       </span>
                     )}
@@ -1293,8 +1293,8 @@ export default function UserDashboard({
                           width: '42px',
                           height: '42px',
                           borderRadius: '50%',
-                          background: '#faf7f2',
-                          color: '#b89352',
+                          background: '#FAF9F6',
+                          color: '#0b4f54',
                           display: 'flex',
                           alignItems: 'center',
                           justifyContent: 'center',
@@ -1321,8 +1321,8 @@ export default function UserDashboard({
                           className="coupon-ticket-card"
                           style={{
                             background: 'linear-gradient(135deg, #fffbf2 0%, #ffffff 100%)',
-                            border: '1.5px solid #e6d8be',
-                            boxShadow: '0 4px 14px rgba(184, 147, 82, 0.08)'
+                            border: '1.5px solid #F3DFE2',
+                            boxShadow: '0 4px 14px rgba(11, 79, 84, 0.08)'
                           }}
                         >
                           <div className="coupon-ticket-info">
@@ -1332,20 +1332,20 @@ export default function UserDashboard({
                                   fontSize: '10.5px',
                                   fontWeight: 800,
                                   textTransform: 'uppercase',
-                                  color: '#b89352',
-                                  background: '#faf7f2',
+                                  color: '#0b4f54',
+                                  background: '#FAF9F6',
                                   padding: '2px 8px',
                                   borderRadius: '12px',
-                                  border: '1px solid #e6d8be',
+                                  border: '1px solid #F3DFE2',
                                   display: 'inline-flex',
                                   alignItems: 'center',
                                   gap: '4px'
                                 }}
                               >
-                                <i className="fa-solid fa-sparkles"></i> Exclusive to You
+                                <i className="fa-solid fa-wand-magic-sparkles"></i> Exclusive to You
                               </span>
                             </div>
-                            <h4 style={{ color: '#0f172a', fontWeight: 800, margin: '2px 0 4px 0' }}>
+                            <h4 style={{ color: '#053236', fontWeight: 800, margin: '2px 0 4px 0' }}>
                               {cp.type === 'percentage' ? `${cp.value}% Off Discount` : `Flat ₹${cp.value} Off`}
                             </h4>
                             <p style={{ margin: 0, fontSize: '12.5px', color: '#64748b' }}>
@@ -1355,9 +1355,9 @@ export default function UserDashboard({
                             <span
                               className="coupon-code-chip"
                               style={{
-                                color: '#b89352',
-                                background: 'rgba(184, 147, 82, 0.08)',
-                                border: '1px solid #e6d8be',
+                                color: '#0b4f54',
+                                background: 'rgba(11, 79, 84, 0.08)',
+                                border: '1px solid #F3DFE2',
                                 fontWeight: 800,
                                 marginTop: '10px'
                               }}
@@ -1368,7 +1368,7 @@ export default function UserDashboard({
                           <button
                             type="button"
                             className="copy-coupon-btn"
-                            style={{ background: '#b89352', color: '#ffffff', borderColor: '#b89352' }}
+                            style={{ background: '#0b4f54', color: '#ffffff', borderColor: '#0b4f54' }}
                             onClick={() => handleCopyCoupon(cp.code)}
                           >
                             <i className="fa-regular fa-copy"></i> Copy
@@ -1381,8 +1381,8 @@ export default function UserDashboard({
 
                 {/* SECTION 2: Public Storewide Coupon Codes */}
                 <div>
-                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0f172a', marginBottom: '6px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <i className="fa-solid fa-tags" style={{ color: '#b89352' }}></i>
+                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#053236', marginBottom: '6px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    <i className="fa-solid fa-tags" style={{ color: '#0b4f54' }}></i>
                     <span>Public Studio Promo Codes</span>
                   </h3>
                   <p style={{ margin: '0 0 16px 0', fontSize: '12.5px', color: '#64748b' }}>
@@ -1429,7 +1429,7 @@ export default function UserDashboard({
                 </div>
 
                 <form onSubmit={handleSaveProfile} style={{ marginBottom: '40px' }}>
-                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0f172a', marginBottom: '16px' }}>
+                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#053236', marginBottom: '16px' }}>
                     Personal Information
                   </h3>
 
@@ -1514,7 +1514,7 @@ export default function UserDashboard({
 
                 {/* Change Password Sub-section */}
                 <form onSubmit={handleUpdatePassword}>
-                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#0f172a', marginBottom: '16px' }}>
+                  <h3 style={{ fontSize: '1.1rem', fontWeight: 800, color: '#053236', marginBottom: '16px' }}>
                     Security &amp; Password
                   </h3>
 

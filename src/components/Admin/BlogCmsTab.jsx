@@ -283,8 +283,8 @@ export default function BlogCmsTab({
       {/* ── TOP HEADER BAR ────────────────────────────────────── */}
       <div className="admin-workspace-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '24px' }}>
         <div>
-          <h2 style={{ fontSize: '24px', fontWeight: 800, color: '#0f172a', margin: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <i className="fa-solid fa-newspaper" style={{ color: '#b89352' }}></i>
+          <h2 style={{ fontSize: '24px', fontWeight: 800, color: '#053236', margin: 0, display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <i className="fa-solid fa-newspaper" style={{ color: '#0b4f54' }}></i>
             Blog &amp; Gift Articles CMS
           </h2>
           <p style={{ fontSize: '13px', color: '#64748b', margin: '4px 0 0 0' }}>
@@ -308,7 +308,7 @@ export default function BlogCmsTab({
             type="button"
             className="admin-btn-secondary"
             onClick={handleOpenCreateModal}
-            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 18px', background: '#faf7f2', color: '#b89352', borderColor: '#f4ede1' }}
+            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 18px', background: '#FAF9F6', color: '#0b4f54', borderColor: '#F3DFE2' }}
           >
             <i className="fa-solid fa-plus"></i>
             <span>Write Article</span>
@@ -318,7 +318,7 @@ export default function BlogCmsTab({
             className="admin-btn-primary"
             onClick={handleSaveBlogContent}
             disabled={isBlogSaving}
-            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 22px', background: '#b89352', borderColor: '#b89352' }}
+            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 22px', background: '#0b4f54', borderColor: '#0b4f54' }}
           >
             <i className={`fa-solid ${isBlogSaving ? 'fa-spinner fa-spin' : 'fa-cloud-arrow-up'}`}></i>
             <span>{isBlogSaving ? 'Saving...' : 'Save & Publish All'}</span>
@@ -329,12 +329,12 @@ export default function BlogCmsTab({
       {/* ── KPI STATS CARDS ───────────────────────────────────── */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '16px', marginBottom: '24px' }}>
         <div style={{ background: '#ffffff', borderRadius: '12px', padding: '18px 20px', border: '1px solid #e2e8f0', display: 'flex', alignItems: 'center', gap: '14px' }}>
-          <div style={{ width: '44px', height: '44px', borderRadius: '10px', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
+          <div style={{ width: '44px', height: '44px', borderRadius: '10px', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
             <i className="fa-solid fa-newspaper"></i>
           </div>
           <div>
             <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 600 }}>Total Articles</span>
-            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#0f172a' }}>{totalPosts}</h3>
+            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#053236' }}>{totalPosts}</h3>
           </div>
         </div>
 
@@ -344,7 +344,7 @@ export default function BlogCmsTab({
           </div>
           <div>
             <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 600 }}>Published</span>
-            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#0f172a' }}>{publishedCount}</h3>
+            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#053236' }}>{publishedCount}</h3>
           </div>
         </div>
 
@@ -354,7 +354,7 @@ export default function BlogCmsTab({
           </div>
           <div>
             <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 600 }}>Drafts</span>
-            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#0f172a' }}>{draftsCount}</h3>
+            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#053236' }}>{draftsCount}</h3>
           </div>
         </div>
 
@@ -364,7 +364,7 @@ export default function BlogCmsTab({
           </div>
           <div>
             <span style={{ fontSize: '12px', color: '#64748b', fontWeight: 600 }}>Trending Highlights</span>
-            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#0f172a' }}>{trendingCount}</h3>
+            <h3 style={{ margin: 0, fontSize: '22px', fontWeight: 800, color: '#053236' }}>{trendingCount}</h3>
           </div>
         </div>
       </div>
@@ -378,8 +378,8 @@ export default function BlogCmsTab({
             padding: '12px 20px',
             fontSize: '14px',
             fontWeight: 700,
-            color: activeSubTab === 'posts' ? '#b89352' : '#64748b',
-            borderBottom: activeSubTab === 'posts' ? '2px solid #b89352' : '2px solid transparent',
+            color: activeSubTab === 'posts' ? '#0b4f54' : '#64748b',
+            borderBottom: activeSubTab === 'posts' ? '2px solid #0b4f54' : '2px solid transparent',
             background: 'none',
             border: 'none',
             cursor: 'pointer',
@@ -399,8 +399,8 @@ export default function BlogCmsTab({
             padding: '12px 20px',
             fontSize: '14px',
             fontWeight: 700,
-            color: activeSubTab === 'hero' ? '#b89352' : '#64748b',
-            borderBottom: activeSubTab === 'hero' ? '2px solid #b89352' : '2px solid transparent',
+            color: activeSubTab === 'hero' ? '#0b4f54' : '#64748b',
+            borderBottom: activeSubTab === 'hero' ? '2px solid #0b4f54' : '2px solid transparent',
             background: 'none',
             border: 'none',
             cursor: 'pointer',
@@ -492,7 +492,7 @@ export default function BlogCmsTab({
                               style={{ width: '64px', height: '48px', borderRadius: '8px', objectFit: 'cover', flexShrink: 0 }}
                             />
                             <div>
-                              <strong style={{ fontSize: '14px', color: '#0f172a', display: 'block', marginBottom: '2px' }}>
+                              <strong style={{ fontSize: '14px', color: '#053236', display: 'block', marginBottom: '2px' }}>
                                 {post.title}
                               </strong>
                               <span style={{ fontSize: '12px', color: '#94a3b8' }}>
@@ -504,7 +504,7 @@ export default function BlogCmsTab({
 
                         {/* Category */}
                         <td style={{ padding: '14px 16px' }}>
-                          <span style={{ padding: '4px 10px', borderRadius: '20px', background: '#faf7f2', color: '#b89352', fontWeight: 700, fontSize: '11px', border: '1px solid #f4ede1' }}>
+                          <span style={{ padding: '4px 10px', borderRadius: '20px', background: '#FAF9F6', color: '#0b4f54', fontWeight: 700, fontSize: '11px', border: '1px solid #F3DFE2' }}>
                             {post.category}
                           </span>
                         </td>
@@ -590,7 +590,7 @@ export default function BlogCmsTab({
                                 fontSize: '12px',
                                 borderRadius: '6px',
                                 border: '1px solid #fecaca',
-                                background: '#faf7f2',
+                                background: '#FAF9F6',
                                 color: '#dc2626',
                                 cursor: 'pointer'
                               }}
@@ -615,7 +615,7 @@ export default function BlogCmsTab({
         <div className="admin-panel-card" style={{ maxWidth: '850px' }}>
           <div className="admin-panel-header">
             <h3 className="admin-panel-title">
-              <i className="fa-solid fa-palette" style={{ color: '#b89352' }}></i> Blog Listing Hero Banner Settings
+              <i className="fa-solid fa-palette" style={{ color: '#0b4f54' }}></i> Blog Listing Hero Banner Settings
             </h3>
             <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
               Customize the headline, subtitle, and aesthetic showcase photograph at the top of the blog.

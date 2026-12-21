@@ -732,7 +732,7 @@ export default function AuthModal({
                 </button>
                 <div ref={googleSignupBtnRef} className="auth-google-embed-container"></div>
                 <div className="auth-google-quick-badge">
-                  <i className="fa-solid fa-bolt" style={{ color: '#d4af37' }}></i>
+                  <i className="fa-solid fa-bolt" style={{ color: '#0b4f54' }}></i>
                   <span>Instant 1-click registration &amp; unlock ₹100 welcome bonus</span>
                 </div>
               </div>
@@ -865,7 +865,7 @@ export default function AuthModal({
                   <span style={{ fontSize: '12px' }}>
                     I agree to the{' '}
                     <span
-                      style={{ color: '#b89352', fontWeight: 700, textDecoration: 'underline', cursor: 'pointer' }}
+                      style={{ color: '#0b4f54', fontWeight: 700, textDecoration: 'underline', cursor: 'pointer' }}
                       onClick={(e) => {
                         e.preventDefault();
                         e.stopPropagation();
@@ -877,7 +877,7 @@ export default function AuthModal({
                     </span>{' '}
                     &amp;{' '}
                     <span
-                      style={{ color: '#b89352', fontWeight: 700, textDecoration: 'underline', cursor: 'pointer' }}
+                      style={{ color: '#0b4f54', fontWeight: 700, textDecoration: 'underline', cursor: 'pointer' }}
                       onClick={(e) => {
                         e.preventDefault();
                         e.stopPropagation();

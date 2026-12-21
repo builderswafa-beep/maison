@@ -1,7 +1,7 @@
 /* ═════════════════════════════════════════════════════════════════════
    AUTH MODAL (Sign In & Sign Up) STYLES - MAISON DU HAMPER
-   Brand Palette: Vivid Magenta (#b89352, #9f793e), Warm Gold (#d4af37),
-   Midnight Slate (#0f172a, #1e293b, #334155), Pure White (#ffffff)
+   Brand Palette: Vivid Magenta (#0b4f54, #0b4f54), Warm Gold (#0b4f54),
+   Midnight Slate (#053236, #053236, #334155), Pure White (#ffffff)
    ═════════════════════════════════════════════════════════════════════ */
 
 .auth-modal-backdrop {
@@ -31,7 +31,7 @@
   max-width: 480px;
   max-height: 92vh;
   border-radius: 24px;
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(184, 147, 82, 0.08);
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(11, 79, 84, 0.08);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -74,7 +74,7 @@
 /* Modal Header & Brand Bar */
 .auth-modal-header {
   padding: 28px 28px 20px 28px;
-  background: linear-gradient(135deg, #faf7f2 0%, #fff7ed 50%, #ffffff 100%);
+  background: linear-gradient(135deg, #FAF9F6 0%, #fff7ed 50%, #ffffff 100%);
   border-bottom: 1px solid #f1f5f9;
   position: relative;
 }
@@ -83,8 +83,8 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(184, 147, 82, 0.08);
-  color: #b89352;
+  background: rgba(11, 79, 84, 0.08);
+  color: #0b4f54;
   padding: 5px 12px;
   border-radius: 20px;
   font-size: 12px;
@@ -95,14 +95,14 @@
 }
 
 .auth-brand-badge i {
-  color: #d4af37;
+  color: #0b4f54;
   font-size: 13px;
 }
 
 .auth-modal-header h2 {
   font-size: 1.5rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 6px 0;
   line-height: 1.25;
 }
@@ -144,7 +144,7 @@
 
 .auth-tab-btn.active {
   background: #ffffff;
-  color: #b89352;
+  color: #0b4f54;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
@@ -177,19 +177,19 @@
 }
 
 .auth-perk-item {
-  background: #faf7f2;
-  border: 1px dashed #e6d8be;
+  background: #FAF9F6;
+  border: 1px dashed #F3DFE2;
   border-radius: 10px;
   padding: 8px 6px;
   text-align: center;
   font-size: 11px;
-  color: #1c1917;
+  color: #053236;
   font-weight: 600;
   line-height: 1.25;
 }
 
 .auth-perk-item i {
-  color: #b89352;
+  color: #0b4f54;
   font-size: 14px;
   display: block;
   margin-bottom: 4px;
@@ -233,16 +233,16 @@
   border-radius: 8px;
   font-size: 12px;
   font-weight: 600;
-  color: #1e293b;
+  color: #053236;
   cursor: pointer;
   transition: all 0.2s ease;
   font-family: inherit;
 }
 
 .auth-demo-chip:hover {
-  background: #faf7f2;
-  border-color: #9f793e;
-  color: #b89352;
+  background: #FAF9F6;
+  border-color: #0b4f54;
+  color: #0b4f54;
   transform: translateY(-1px);
 }
 
@@ -283,19 +283,19 @@
   border: 1.5px solid #e2e8f0;
   border-radius: 10px;
   font-size: 13.5px;
-  color: #0f172a;
+  color: #053236;
   outline: none;
   font-family: inherit;
   transition: all 0.2s ease;
 }
 
 .auth-input:focus {
-  border-color: #b89352;
-  box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.12);
+  border-color: #0b4f54;
+  box-shadow: 0 0 0 3px rgba(11, 79, 84, 0.12);
 }
 
 .auth-input:focus + .auth-leading-icon {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .auth-password-toggle {
@@ -402,7 +402,7 @@
 }
 
 .auth-checkbox-label input[type="checkbox"] {
-  accent-color: #b89352;
+  accent-color: #0b4f54;
   width: 16px;
   height: 16px;
   cursor: pointer;
@@ -411,7 +411,7 @@
 .auth-link-btn {
   background: none;
   border: none;
-  color: #b89352;
+  color: #0b4f54;
   font-size: 12.5px;
   font-weight: 700;
   cursor: pointer;
@@ -423,14 +423,14 @@
 }
 
 .auth-link-btn:hover {
-  color: #1c1917;
+  color: #053236;
 }
 
 /* Primary Submit Button */
 .auth-submit-btn {
   width: 100%;
   height: 48px;
-  background: linear-gradient(135deg, #b89352 0%, #9f793e 100%);
+  background: linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%);
   color: #ffffff;
   border: none;
   border-radius: 12px;
@@ -442,15 +442,15 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  box-shadow: 0 4px 15px rgba(184, 147, 82, 0.25);
+  box-shadow: 0 4px 15px rgba(11, 79, 84, 0.25);
   transition: all 0.25s ease;
   font-family: inherit;
 }
 
 .auth-submit-btn:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(184, 147, 82, 0.35);
-  background: linear-gradient(135deg, #b89352 0%, #b89352 100%);
+  box-shadow: 0 8px 20px rgba(11, 79, 84, 0.35);
+  background: linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%);
 }
 
 .auth-submit-btn:disabled {
@@ -500,7 +500,7 @@
   gap: 8px;
   font-size: 13px;
   font-weight: 600;
-  color: #1e293b;
+  color: #053236;
   cursor: pointer;
   transition: all 0.2s ease;
   font-family: inherit;
@@ -527,7 +527,7 @@
 .auth-switch-prompt button {
   background: none;
   border: none;
-  color: #b89352;
+  color: #0b4f54;
   font-weight: 700;
   cursor: pointer;
   padding: 0 4px;
@@ -537,7 +537,7 @@
 }
 
 .auth-switch-prompt button:hover {
-  color: #1c1917;
+  color: #053236;
 }
 
 /* Forgot Password View */
@@ -549,14 +549,14 @@
 .auth-forgot-icon-wrap {
   width: 64px;
   height: 64px;
-  background: #faf7f2;
-  border: 2px solid #e6d8be;
+  background: #FAF9F6;
+  border: 2px solid #F3DFE2;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto 16px auto;
-  color: #b89352;
+  color: #0b4f54;
   font-size: 26px;
 }
 
@@ -621,9 +621,9 @@
 
 .auth-google-cta-btn:hover:not(:disabled) {
   background: #f8fafc;
-  border-color: #b89352;
-  color: #1e293b;
-  box-shadow: 0 4px 12px rgba(184, 147, 82, 0.12);
+  border-color: #0b4f54;
+  color: #053236;
+  box-shadow: 0 4px 12px rgba(11, 79, 84, 0.12);
   transform: translateY(-1px);
 }
 

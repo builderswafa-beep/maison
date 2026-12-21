@@ -151,7 +151,7 @@ export default function EngagementGiftsPage({
                     : 'fa-solid fa-truck-fast';
                 return (
                   <div key={idx} className="hero-feature-item">
-                    <span className="feature-icon" style={{ color: '#b89352' }}>
+                    <span className="feature-icon" style={{ color: '#0b4f54' }}>
                       <i className={iconClass}></i>
                     </span>
                     <span>{feat.text}</span>

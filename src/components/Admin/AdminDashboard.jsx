@@ -3859,10 +3859,10 @@ export default function AdminDashboard({
     return (
       <div className="admin-dashboard-wrapper" style={{ justifyContent: 'center', alignItems: 'center', padding: '40px 16px', background: '#f8fafc' }}>
         <div style={{ maxWidth: '440px', width: '100%', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '24px', padding: '36px', boxShadow: '0 20px 45px rgba(0,0,0,0.06)', textAlign: 'center' }}>
-          <div style={{ width: '64px', height: '64px', background: 'linear-gradient(135deg, #b89352, #9f793e)', borderRadius: '18px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px auto', fontSize: '28px', color: '#ffffff', boxShadow: '0 8px 24px rgba(184,0,91,0.25)' }}>
+          <div style={{ width: '64px', height: '64px', background: 'linear-gradient(135deg, #0b4f54, #0b4f54)', borderRadius: '18px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px auto', fontSize: '28px', color: '#ffffff', boxShadow: '0 8px 24px rgba(184,0,91,0.25)' }}>
             <i className="fa-solid fa-shield-halved"></i>
           </div>
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 900, margin: '0 0 6px 0', color: '#0f172a' }}>MAISON DU HAMPER CMS</h2>
+          <h2 style={{ fontSize: '1.5rem', fontWeight: 900, margin: '0 0 6px 0', color: '#053236' }}>MAISON DU HAMPER CMS</h2>
           <p style={{ fontSize: '13px', color: '#64748b', margin: '0 0 24px 0' }}>
             Store Management Portal &amp; Customization Production Queue
           </p>
@@ -4129,10 +4129,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('home-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-pen-ruler" style={{ color: '#b89352' }}></i>
+                    <i className="fa-solid fa-pen-ruler" style={{ color: '#0b4f54' }}></i>
                     <span>Homepage CMS &amp; Sections</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#1c1917', color: '#fff' }}>Live</span>
+                  <span className="admin-nav-badge" style={{ background: '#053236', color: '#fff' }}>Live</span>
                 </button>
               </li>
               <li>
@@ -4142,10 +4142,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('about-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-heart-pulse" style={{ color: '#9f793e' }}></i>
+                    <i className="fa-solid fa-heart-pulse" style={{ color: '#0b4f54' }}></i>
                     <span>About Page CMS &amp; Story</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#b89352', color: '#fff' }}>Edit</span>
+                  <span className="admin-nav-badge" style={{ background: '#0b4f54', color: '#fff' }}>Edit</span>
                 </button>
               </li>
               <li>
@@ -4155,10 +4155,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('contact-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-headset" style={{ color: '#8c7851' }}></i>
+                    <i className="fa-solid fa-headset" style={{ color: '#0b4f54' }}></i>
                     <span>Contact Page CMS &amp; Desk</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#8c7851', color: '#fff' }}>Live</span>
+                  <span className="admin-nav-badge" style={{ background: '#0b4f54', color: '#fff' }}>Live</span>
                 </button>
               </li>
               <li>
@@ -4168,10 +4168,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('legal-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-scale-balanced" style={{ color: '#1c1917' }}></i>
+                    <i className="fa-solid fa-scale-balanced" style={{ color: '#053236' }}></i>
                     <span>Legal &amp; Policy CMS</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#1c1917', color: '#fff' }}>Live</span>
+                  <span className="admin-nav-badge" style={{ background: '#053236', color: '#fff' }}>Live</span>
                 </button>
               </li>
               <li>
@@ -4194,10 +4194,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('occasions-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-gem" style={{ color: '#b89352' }}></i>
+                    <i className="fa-solid fa-gem" style={{ color: '#0b4f54' }}></i>
                     <span>Occasions CMS &amp; Detail</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#b89352', color: '#fff' }}>New</span>
+                  <span className="admin-nav-badge" style={{ background: '#0b4f54', color: '#fff' }}>New</span>
                 </button>
               </li>
               <li>
@@ -4207,10 +4207,10 @@ export default function AdminDashboard({
                   onClick={() => setActiveTab('blog-cms')}
                 >
                   <span className="admin-nav-btn-left">
-                    <i className="fa-solid fa-newspaper" style={{ color: '#b89352' }}></i>
+                    <i className="fa-solid fa-newspaper" style={{ color: '#0b4f54' }}></i>
                     <span>Blog &amp; Articles CMS</span>
                   </span>
-                  <span className="admin-nav-badge" style={{ background: '#b89352', color: '#fff' }}>Blog</span>
+                  <span className="admin-nav-badge" style={{ background: '#0b4f54', color: '#fff' }}>Blog</span>
                 </button>
               </li>
             </ul>
@@ -4293,7 +4293,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-chart-pie" style={{ color: '#b89352' }}></i> Executive Overview
+                    <i className="fa-solid fa-chart-pie" style={{ color: '#0b4f54' }}></i> Executive Overview
                   </h1>
                   <p className="admin-page-subtitle">Real-time store metrics, customization queue, and inventory alerts.</p>
                 </div>
@@ -4383,7 +4383,7 @@ export default function AdminDashboard({
               <div className="admin-panel-card">
                 <div className="admin-panel-header">
                   <h3 className="admin-panel-title">
-                    <i className="fa-solid fa-bolt" style={{ color: '#d4af37' }}></i> Immediate Order Actions &amp; Work Queue
+                    <i className="fa-solid fa-bolt" style={{ color: '#0b4f54' }}></i> Immediate Order Actions &amp; Work Queue
                   </h3>
                   <button type="button" className="admin-btn-secondary" onClick={() => setActiveTab('orders')}>
                     View All Orders ({localOrders.length}) →
@@ -4407,7 +4407,7 @@ export default function AdminDashboard({
                           <td><strong>#{ord.id}</strong></td>
                           <td>{ord.date}</td>
                           <td style={{ maxWidth: '240px' }}>
-                            <div style={{ fontSize: '12.5px', color: '#0f172a', fontWeight: 700 }}>
+                            <div style={{ fontSize: '12.5px', color: '#053236', fontWeight: 700 }}>
                               {ord.items?.[0]?.name || 'Custom Gift Package'}
                             </div>
                             <div style={{ fontSize: '11px', color: '#94a3b8', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>
@@ -4450,7 +4450,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-box-archive" style={{ color: '#b89352' }}></i> Orders &amp; Customization Production
+                    <i className="fa-solid fa-box-archive" style={{ color: '#0b4f54' }}></i> Orders &amp; Customization Production
                   </h1>
                   <p className="admin-page-subtitle">Track incoming orders, inspect customized engravings, and dispatch shipments.</p>
                 </div>
@@ -4506,7 +4506,7 @@ export default function AdminDashboard({
                               <div key={idx} style={{ fontSize: '12.5px', marginBottom: '2px' }}>
                                 • {it.name} (x{it.quantity || 1})
                                 {it.customNote && (
-                                  <span style={{ color: '#d4af37', display: 'block', fontSize: '11px', fontWeight: 700 }}>
+                                  <span style={{ color: '#0b4f54', display: 'block', fontSize: '11px', fontWeight: 700 }}>
                                     ✨ Engrave: "{it.customNote}"
                                   </span>
                                 )}
@@ -4537,7 +4537,7 @@ export default function AdminDashboard({
                               <button
                                 type="button"
                                 className="admin-icon-btn"
-                                style={{ color: '#b89352', background: '#faf7f2', borderColor: '#e6d8be' }}
+                                style={{ color: '#0b4f54', background: '#FAF9F6', borderColor: '#F3DFE2' }}
                                 onClick={() => handleOpenShippingModal(ord)}
                                 title="Update Live Shipping Progress & Milestones"
                               >
@@ -4573,7 +4573,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-cubes" style={{ color: '#b89352' }}></i> Product Catalog &amp; Inventory
+                    <i className="fa-solid fa-cubes" style={{ color: '#0b4f54' }}></i> Product Catalog &amp; Inventory
                   </h1>
                   <p className="admin-page-subtitle">Add new bespoke gifts, adjust prices, edit descriptions, and control inventory.</p>
                 </div>
@@ -4586,7 +4586,7 @@ export default function AdminDashboard({
                     title="Fetch latest product catalog updates from co-workers"
                     style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
-                    <i className={`fa-solid fa-arrows-rotate ${isSyncing ? 'fa-spin' : ''}`} style={{ color: '#b89352' }}></i>
+                    <i className={`fa-solid fa-arrows-rotate ${isSyncing ? 'fa-spin' : ''}`} style={{ color: '#0b4f54' }}></i>
                     <span>Fetch Updates</span>
                   </button>
                   <button type="button" className="admin-btn-primary" onClick={handleOpenAddProduct}>
@@ -4624,7 +4624,7 @@ export default function AdminDashboard({
                         className="admin-filter-select"
                         value={productSubCategoryFilter}
                         onChange={(e) => setProductSubCategoryFilter(e.target.value)}
-                        style={{ border: '1px solid #b89352', color: '#b89352', fontWeight: 600 }}
+                        style={{ border: '1px solid #0b4f54', color: '#0b4f54', fontWeight: 600 }}
                       >
                         <option value="all">All Subcategories</option>
                         {adminAvailableSubcategories.map((sub) => (
@@ -4657,9 +4657,9 @@ export default function AdminDashboard({
                         padding: '6px 12px',
                         fontSize: '12px',
                         fontWeight: 700,
-                        background: productSortBy === 'a-z' ? '#faf7f2' : undefined,
-                        borderColor: productSortBy === 'a-z' ? '#b89352' : undefined,
-                        color: productSortBy === 'a-z' ? '#b89352' : undefined
+                        background: productSortBy === 'a-z' ? '#FAF9F6' : undefined,
+                        borderColor: productSortBy === 'a-z' ? '#0b4f54' : undefined,
+                        color: productSortBy === 'a-z' ? '#0b4f54' : undefined
                       }}
                       title="Quick filter A to Z"
                     >
@@ -4702,9 +4702,9 @@ export default function AdminDashboard({
                             </div>
                           </td>
                           <td>
-                            <div style={{ fontWeight: 600, color: '#0f172a' }}>{p.cat_name || 'Gift Studio'}</div>
+                            <div style={{ fontWeight: 600, color: '#053236' }}>{p.cat_name || 'Gift Studio'}</div>
                             {p.sub_cat_name && (
-                              <span style={{ display: 'inline-block', marginTop: '3px', background: '#faf7f2', border: '1px solid #e6d8be', color: '#b89352', borderRadius: '10px', padding: '1px 8px', fontSize: '11px', fontWeight: 700 }}>
+                              <span style={{ display: 'inline-block', marginTop: '3px', background: '#FAF9F6', border: '1px solid #F3DFE2', color: '#0b4f54', borderRadius: '10px', padding: '1px 8px', fontSize: '11px', fontWeight: 700 }}>
                                 <i className="fa-solid fa-tag" style={{ fontSize: '9px', marginRight: '3px' }}></i>
                                 {p.sub_cat_name}
                               </span>
@@ -4717,7 +4717,7 @@ export default function AdminDashboard({
                           <td>{p.material || 'Studio Spec'}</td>
                           <td>
                             {p.is_customizable !== false ? (
-                              <span style={{ color: '#d4af37', fontSize: '12px', fontWeight: 700 }}>
+                              <span style={{ color: '#0b4f54', fontSize: '12px', fontWeight: 700 }}>
                                 <i className="fa-solid fa-check"></i> Enabled
                               </span>
                             ) : (
@@ -4764,7 +4764,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-layer-group" style={{ color: '#b89352' }}></i> Categories &amp; Studio Collections
+                    <i className="fa-solid fa-layer-group" style={{ color: '#0b4f54' }}></i> Categories &amp; Studio Collections
                   </h1>
                   <p className="admin-page-subtitle">Configure store categories, icon badges, and landing page visibility.</p>
                 </div>
@@ -4813,7 +4813,7 @@ export default function AdminDashboard({
                               {cat.subcategories ? (
                                 <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap' }}>
                                   {(typeof cat.subcategories === 'string' ? cat.subcategories.split(',') : cat.subcategories).map((sub, idx) => (
-                                    <span key={idx} style={{ background: '#faf7f2', border: '1px solid #e6d8be', color: '#b89352', borderRadius: '12px', padding: '2px 8px', fontSize: '11px', fontWeight: 600 }}>
+                                    <span key={idx} style={{ background: '#FAF9F6', border: '1px solid #F3DFE2', color: '#0b4f54', borderRadius: '12px', padding: '2px 8px', fontSize: '11px', fontWeight: 600 }}>
                                       {sub.trim()}
                                     </span>
                                   ))}
@@ -4823,7 +4823,7 @@ export default function AdminDashboard({
                               )}
                             </td>
                             <td>
-                              <i className={cat.icon} style={{ color: '#b89352', marginRight: '6px' }}></i>
+                              <i className={cat.icon} style={{ color: '#0b4f54', marginRight: '6px' }}></i>
                               <code style={{ color: '#94a3b8' }}>{cat.icon}</code>
                             </td>
                             <td><strong>{count} items</strong></td>
@@ -4837,7 +4837,7 @@ export default function AdminDashboard({
                                   e.preventDefault();
                                   onNavigate('/shop');
                                 }}
-                                style={{ color: '#b89352', textDecoration: 'underline', fontSize: '12px' }}
+                                style={{ color: '#0b4f54', textDecoration: 'underline', fontSize: '12px' }}
                               >
                                 /category/{encodeURIComponent(cat.name)}
                               </a>
@@ -4880,7 +4880,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-tags" style={{ color: '#b89352' }}></i> Promo Codes &amp; Store Discounts
+                    <i className="fa-solid fa-tags" style={{ color: '#0b4f54' }}></i> Promo Codes &amp; Store Discounts
                   </h1>
                   <p className="admin-page-subtitle">
                     Create storewide promotional vouchers and issue exclusive personalized promo codes to individual customers.
@@ -5049,11 +5049,11 @@ export default function AdminDashboard({
                                         fontFamily: 'monospace',
                                         letterSpacing: '1px',
                                         fontSize: '13.5px',
-                                        color: isCustomerSpecific ? '#b89352' : '#b45309',
-                                        background: isCustomerSpecific ? 'rgba(184, 147, 82, 0.08)' : 'rgba(212, 175, 55, 0.1)',
+                                        color: isCustomerSpecific ? '#0b4f54' : '#b45309',
+                                        background: isCustomerSpecific ? 'rgba(11, 79, 84, 0.08)' : 'rgba(11, 79, 84, 0.1)',
                                         padding: '4px 8px',
                                         borderRadius: '6px',
-                                        border: `1px solid ${isCustomerSpecific ? '#e6d8be' : '#fde68a'}`
+                                        border: `1px solid ${isCustomerSpecific ? '#F3DFE2' : '#fde68a'}`
                                       }}
                                     >
                                       {cp.code}
@@ -5061,9 +5061,9 @@ export default function AdminDashboard({
                                     {isCustomerSpecific && (
                                       <span
                                         className="admin-badge"
-                                        style={{ background: '#faf7f2', color: '#b89352', border: '1px solid #e6d8be', fontSize: '10px', padding: '2px 6px' }}
+                                        style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontSize: '10px', padding: '2px 6px' }}
                                       >
-                                        <i className="fa-solid fa-sparkles"></i> VIP Exclusive
+                                        <i className="fa-solid fa-wand-magic-sparkles"></i> VIP Exclusive
                                       </span>
                                     )}
                                   </div>
@@ -5082,9 +5082,9 @@ export default function AdminDashboard({
                                     <span
                                       className="admin-badge"
                                       style={{
-                                        background: '#faf7f2',
-                                        color: '#b89352',
-                                        border: '1px solid #e6d8be',
+                                        background: '#FAF9F6',
+                                        color: '#0b4f54',
+                                        border: '1px solid #F3DFE2',
                                         display: 'inline-flex',
                                         alignItems: 'center',
                                         gap: '5px',
@@ -5111,7 +5111,7 @@ export default function AdminDashboard({
 
                               {/* Discount Value */}
                               <td>
-                                <strong style={{ color: '#0f172a', fontSize: '13.5px' }}>
+                                <strong style={{ color: '#053236', fontSize: '13.5px' }}>
                                   {cp.type === 'percentage' ? `${cp.value}% OFF` : `₹${cp.value} FLAT`}
                                 </strong>
                               </td>
@@ -5179,7 +5179,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-users" style={{ color: '#b89352' }}></i> Registered Customer Directory &amp; CRM
+                    <i className="fa-solid fa-users" style={{ color: '#0b4f54' }}></i> Registered Customer Directory &amp; CRM
                   </h1>
                   <p className="admin-page-subtitle">
                     Manage client profiles, review order histories, edit credentials, adjust roles, and export roster records.
@@ -5194,7 +5194,7 @@ export default function AdminDashboard({
                     title="Fetch latest customer & coworker updates"
                     style={{ display: 'flex', alignItems: 'center', gap: '6px' }}
                   >
-                    <i className={`fa-solid fa-arrows-rotate ${isSyncing ? 'fa-spin' : ''}`} style={{ color: '#b89352' }}></i>
+                    <i className={`fa-solid fa-arrows-rotate ${isSyncing ? 'fa-spin' : ''}`} style={{ color: '#0b4f54' }}></i>
                     <span>Fetch Updates</span>
                   </button>
                   <button
@@ -5423,7 +5423,7 @@ export default function AdminDashboard({
                                       width: '38px',
                                       height: '38px',
                                       borderRadius: '50%',
-                                      background: cust.role === 'admin' ? 'linear-gradient(135deg, #f59e0b, #d97706)' : cust.role === 'vip' ? 'linear-gradient(135deg, #b89352, #9f793e)' : '#e2e8f0',
+                                      background: cust.role === 'admin' ? 'linear-gradient(135deg, #f59e0b, #d97706)' : cust.role === 'vip' ? 'linear-gradient(135deg, #0b4f54, #0b4f54)' : '#e2e8f0',
                                       color: cust.role === 'customer' ? '#475569' : '#ffffff',
                                       display: 'flex',
                                       alignItems: 'center',
@@ -5447,7 +5447,7 @@ export default function AdminDashboard({
                                   </div>
                                   <div>
                                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                                      <strong style={{ color: '#0f172a', fontSize: '14px' }}>{cust.name}</strong>
+                                      <strong style={{ color: '#053236', fontSize: '14px' }}>{cust.name}</strong>
                                       {cust.notes && (
                                         <i
                                           className="fa-solid fa-note-sticky"
@@ -5511,7 +5511,7 @@ export default function AdminDashboard({
                                     <i className="fa-solid fa-user-tie"></i> Co-worker / Staff
                                   </span>
                                 ) : cust.role === 'vip' ? (
-                                  <span className="admin-badge" style={{ background: '#faf7f2', color: '#b89352', border: '1px solid #e6d8be' }}>
+                                  <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2' }}>
                                     <i className="fa-solid fa-gem"></i> VIP Gold
                                   </span>
                                 ) : (
@@ -5536,7 +5536,7 @@ export default function AdminDashboard({
 
                               {/* Orders & Spend Column */}
                               <td>
-                                <div style={{ fontWeight: 700, color: '#0f172a', fontSize: '13.5px' }}>
+                                <div style={{ fontWeight: 700, color: '#053236', fontSize: '13.5px' }}>
                                   ₹{(cust.lifetimeSpend || 0).toLocaleString()}
                                 </div>
                                 <div style={{ fontSize: '11.5px', color: '#64748b' }}>
@@ -5582,9 +5582,9 @@ export default function AdminDashboard({
                                           onClick={() => handleOpenCustomerPromo(cust)}
                                           className="admin-badge"
                                           style={{
-                                            background: 'rgba(184, 147, 82, 0.08)',
-                                            color: '#b89352',
-                                            border: '1px solid #e6d8be',
+                                            background: 'rgba(11, 79, 84, 0.08)',
+                                            color: '#0b4f54',
+                                            border: '1px solid #F3DFE2',
                                             fontWeight: 700,
                                             cursor: 'pointer',
                                             display: 'inline-flex',
@@ -5610,7 +5610,7 @@ export default function AdminDashboard({
 
                               {/* Wallet Credit Column */}
                               <td>
-                                <span style={{ fontWeight: 700, color: '#b89352', fontSize: '13px' }}>
+                                <span style={{ fontWeight: 700, color: '#0b4f54', fontSize: '13px' }}>
                                   ₹{(cust.walletBalance ?? 100).toLocaleString()}
                                 </span>
                               </td>
@@ -5624,7 +5624,7 @@ export default function AdminDashboard({
                                     onClick={() => handleOpenCustomerPromo(cust)}
                                     title={`Manage personalized promo codes for ${cust.name}`}
                                     aria-label="Manage Promo Codes"
-                                    style={{ color: '#b89352' }}
+                                    style={{ color: '#0b4f54' }}
                                   >
                                     <i className="fa-solid fa-ticket"></i>
                                   </button>
@@ -5915,7 +5915,7 @@ export default function AdminDashboard({
                                     {admin.name ? admin.name.charAt(0).toUpperCase() : 'A'}
                                   </div>
                                   <div>
-                                    <div style={{ fontWeight: 800, color: '#0f172a' }}>{admin.name}</div>
+                                    <div style={{ fontWeight: 800, color: '#053236' }}>{admin.name}</div>
                                     <div style={{ fontSize: '11px', color: '#d97706', display: 'flex', alignItems: 'center', gap: '4px' }}>
                                       <i className="fa-solid fa-shield-halved"></i>
                                       <span>Full CMS Privileges</span>
@@ -6066,7 +6066,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-clock-rotate-left" style={{ color: '#b89352' }}></i> CMS Audit Trail &amp; Activity
+                    <i className="fa-solid fa-clock-rotate-left" style={{ color: '#0b4f54' }}></i> CMS Audit Trail &amp; Activity
                   </h1>
                   <p className="admin-page-subtitle">Security log of all administrative actions, catalog modifications, and order updates.</p>
                 </div>
@@ -6081,7 +6081,7 @@ export default function AdminDashboard({
                           <i className="fa-solid fa-fingerprint"></i>
                         </div>
                         <div>
-                          <div style={{ fontWeight: 800, color: '#0f172a' }}>{log.action}</div>
+                          <div style={{ fontWeight: 800, color: '#053236' }}>{log.action}</div>
                           <div style={{ fontSize: '12px', color: '#64748b' }}>{log.detail}</div>
                         </div>
                       </div>
@@ -6104,7 +6104,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-photo-film" style={{ color: '#b89352' }}></i> Media Library &amp; Studio Assets
+                    <i className="fa-solid fa-photo-film" style={{ color: '#0b4f54' }}></i> Media Library &amp; Studio Assets
                   </h1>
                   <p className="admin-page-subtitle">Upload high-resolution photography, manage product mockups, and optimize image SEO.</p>
                 </div>
@@ -6182,8 +6182,8 @@ export default function AdminDashboard({
               {/* Media gallery grid */}
               {filteredMedia.length === 0 ? (
                 <div style={{ textAlign: 'center', padding: '48px 20px', background: '#ffffff', borderRadius: '18px', border: '1px dashed #cbd5e1' }}>
-                  <i className="fa-regular fa-images" style={{ fontSize: '36px', color: '#b89352', marginBottom: '12px' }}></i>
-                  <h3 style={{ fontSize: '15px', fontWeight: 800, margin: '0 0 6px 0', color: '#0f172a' }}>No Media Found</h3>
+                  <i className="fa-regular fa-images" style={{ fontSize: '36px', color: '#0b4f54', marginBottom: '12px' }}></i>
+                  <h3 style={{ fontSize: '15px', fontWeight: 800, margin: '0 0 6px 0', color: '#053236' }}>No Media Found</h3>
                   <p style={{ fontSize: '13px', color: '#64748b', margin: '0 0 16px 0' }}>Try clearing your search query or upload new photography.</p>
                 </div>
               ) : (
@@ -6248,7 +6248,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-pen-ruler" style={{ color: '#b89352' }}></i> Homepage CMS &amp; Sections
+                    <i className="fa-solid fa-pen-ruler" style={{ color: '#0b4f54' }}></i> Homepage CMS &amp; Sections
                   </h1>
                   <p className="admin-page-subtitle">
                     Customize headlines, hero carousel slides, promo banners, value props, copy, and section visibility in real-time.
@@ -6276,7 +6276,7 @@ export default function AdminDashboard({
                     className="admin-btn-primary"
                     onClick={handleSaveHomeContent}
                     disabled={isHomeSaving}
-                    style={{ background: 'linear-gradient(135deg, #b89352 0%, #1c1917 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #0b4f54 0%, #053236 100%)' }}
                   >
                     <i className={`fa-solid ${isHomeSaving ? 'fa-spinner fa-spin' : 'fa-floppy-disk'}`}></i>{' '}
                     {isHomeSaving ? 'Publishing...' : 'Save & Publish Live'}
@@ -6463,7 +6463,7 @@ export default function AdminDashboard({
                     <div key={slide.id || sIdx} className="admin-cms-slide-card">
                       <div className="admin-cms-slide-header">
                         <div className="admin-cms-slide-title">
-                          <i className="fa-solid fa-circle-play" style={{ color: '#b89352' }}></i>
+                          <i className="fa-solid fa-circle-play" style={{ color: '#0b4f54' }}></i>
                           <span>Slide #{sIdx + 1}: {slide.mainTitle} {slide.highlightTitle}</span>
                         </div>
                         <span className="admin-cms-slide-badge">{slide.badgeTag || `Slide ${sIdx + 1}`}</span>
@@ -6472,11 +6472,11 @@ export default function AdminDashboard({
                       {/* Live Text Preview Strip */}
                       <div className="admin-cms-preview-banner">
                         <div>
-                          <div style={{ fontSize: '12px', color: '#d4af37', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                          <div style={{ fontSize: '12px', color: '#0b4f54', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.5px' }}>
                             {slide.subtitle || 'Sub-headline Tag'}
                           </div>
                           <div style={{ fontSize: '18px', fontWeight: 900, marginTop: '2px' }}>
-                            {slide.mainTitle} <span style={{ color: '#d4af37' }}>{slide.highlightTitle}</span>
+                            {slide.mainTitle} <span style={{ color: '#0b4f54' }}>{slide.highlightTitle}</span>
                           </div>
                           <div style={{ fontSize: '12px', color: '#cbd5e1', marginTop: '4px', maxWidth: '480px' }}>
                             {slide.description}
@@ -6485,7 +6485,7 @@ export default function AdminDashboard({
                         <button
                           type="button"
                           className="admin-btn-primary"
-                          style={{ pointerEvents: 'none', background: '#b89352', border: 'none', padding: '6px 14px', fontSize: '12px' }}
+                          style={{ pointerEvents: 'none', background: '#0b4f54', border: 'none', padding: '6px 14px', fontSize: '12px' }}
                         >
                           {slide.ctaText || 'Button'} →
                         </button>
@@ -6642,9 +6642,9 @@ export default function AdminDashboard({
               {cmsSubTab === 'promo' && (
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '20px' }}>
                   {[
-                    { key: 'card1', label: 'Card 1: Acrylic Photo Blocks', defaultAccent: '#b89352', icon: 'fa-solid fa-gem' },
-                    { key: 'card2', label: 'Card 2: Custom Printed Apparel', defaultAccent: '#1c1917', icon: 'fa-solid fa-shirt' },
-                    { key: 'card3', label: 'Card 3: Laser Engraved Studio Gifts', defaultAccent: '#8c7851', icon: 'fa-solid fa-wand-magic-sparkles' },
+                    { key: 'card1', label: 'Card 1: Acrylic Photo Blocks', defaultAccent: '#0b4f54', icon: 'fa-solid fa-gem' },
+                    { key: 'card2', label: 'Card 2: Custom Printed Apparel', defaultAccent: '#053236', icon: 'fa-solid fa-shirt' },
+                    { key: 'card3', label: 'Card 3: Laser Engraved Studio Gifts', defaultAccent: '#0b4f54', icon: 'fa-solid fa-wand-magic-sparkles' },
                   ].map((pCard) => {
                     const card = localHomeContent?.promoBanners?.[pCard.key] || {};
                     return (
@@ -6750,16 +6750,16 @@ export default function AdminDashboard({
                           type="checkbox"
                           checked={localHomeContent?.visibility?.occasionBanner !== false}
                           onChange={(e) => handleUpdateVisibility('occasionBanner', e.target.checked)}
-                          style={{ width: '16px', height: '16px', accentColor: '#b89352' }}
+                          style={{ width: '16px', height: '16px', accentColor: '#0b4f54' }}
                         />
                         <span style={{ fontSize: '13px', fontWeight: 600 }}>Show on Homepage</span>
                       </label>
                     </div>
 
                     {/* Link to Occasion Detail Page Banner Sync */}
-                    <div style={{ background: '#faf7f2', border: '1.5px solid #e6d8be', borderRadius: '12px', padding: '16px', marginBottom: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px' }}>
+                    <div style={{ background: '#FAF9F6', border: '1.5px solid #F3DFE2', borderRadius: '12px', padding: '16px', marginBottom: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px' }}>
                       <div>
-                        <div style={{ fontWeight: 800, color: '#b89352', fontSize: '14px', marginBottom: '4px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                        <div style={{ fontWeight: 800, color: '#0b4f54', fontSize: '14px', marginBottom: '4px', display: 'flex', alignItems: 'center', gap: '8px' }}>
                           <i className="fa-solid fa-wand-magic-sparkles"></i> Link to Occasion Detail Page &amp; Auto-Sync
                         </div>
                         <div style={{ fontSize: '13px', color: '#64748b' }}>
@@ -6813,8 +6813,8 @@ export default function AdminDashboard({
                         borderRadius: '20px',
                         overflow: 'hidden',
                         border: '1.5px solid rgba(244, 114, 182, 0.35)',
-                        background: 'linear-gradient(135deg, #fff7fa 0%, #fdf0f4 45%, #f4ede1 100%)',
-                        boxShadow: '0 10px 30px rgba(184, 147, 82, 0.08)',
+                        background: 'linear-gradient(135deg, #fff7fa 0%, #fdf0f4 45%, #F3DFE2 100%)',
+                        boxShadow: '0 10px 30px rgba(11, 79, 84, 0.08)',
                         padding: localHomeContent?.occasionBanner?.layout === 'full' ? '0' : '28px 32px'
                       }}>
                         {localHomeContent?.occasionBanner?.layout === 'full' ? (
@@ -6830,19 +6830,19 @@ export default function AdminDashboard({
                           <div style={{ display: 'grid', gridTemplateColumns: '1.1fr 1fr', gap: '24px', alignItems: 'center' }}>
                             <div>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                                <span style={{ fontSize: '11.5px', fontWeight: 800, color: '#b89352', letterSpacing: '1.5px', textTransform: 'uppercase' }}>
+                                <span style={{ fontSize: '11.5px', fontWeight: 800, color: '#0b4f54', letterSpacing: '1.5px', textTransform: 'uppercase' }}>
                                   {localHomeContent?.occasionBanner?.tag || 'GIFTS BY OCCASION'}
                                 </span>
-                                <span style={{ width: '36px', height: '2px', background: '#d4af37', display: 'inline-block' }} />
+                                <span style={{ width: '36px', height: '2px', background: '#0b4f54', display: 'inline-block' }} />
                               </div>
-                              <h3 style={{ margin: '0 0 10px', fontSize: '26px', fontWeight: 800, lineHeight: 1.15, color: '#0f172a' }}>
+                              <h3 style={{ margin: '0 0 10px', fontSize: '26px', fontWeight: 800, lineHeight: 1.15, color: '#053236' }}>
                                 <span>{localHomeContent?.occasionBanner?.titleMain || 'Engagement'} </span>
-                                <span style={{ color: '#b89352' }}>{localHomeContent?.occasionBanner?.titleHighlight || 'Gifts'}</span>
+                                <span style={{ color: '#0b4f54' }}>{localHomeContent?.occasionBanner?.titleHighlight || 'Gifts'}</span>
                               </h3>
                               <p style={{ margin: '0 0 16px', fontSize: '13px', lineHeight: 1.5, color: '#475569', maxWidth: '360px' }}>
                                 {localHomeContent?.occasionBanner?.desc || 'Celebrate their new beginning with thoughtful, personalised gifts that make their engagement journey even more special.'}
                               </p>
-                              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'linear-gradient(135deg, #b89352 0%, #b89352 100%)', color: '#fff', fontSize: '12px', fontWeight: 700, padding: '8px 18px', borderRadius: '50px' }}>
+                              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)', color: '#fff', fontSize: '12px', fontWeight: 700, padding: '8px 18px', borderRadius: '50px' }}>
                                 <span>{localHomeContent?.occasionBanner?.btnText || 'View Details'}</span>
                                 <i className="fa-solid fa-arrow-right" style={{ fontSize: '11px' }}></i>
                               </div>
@@ -6865,7 +6865,7 @@ export default function AdminDashboard({
                     {/* Image Upload & Management Bar */}
                     <div className="admin-form-group full-width" style={{ marginBottom: '22px' }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px', flexWrap: 'wrap', gap: '8px' }}>
-                        <label style={{ fontWeight: 700, fontSize: '13.5px', color: '#1e293b', margin: 0 }}>
+                        <label style={{ fontWeight: 700, fontSize: '13.5px', color: '#053236', margin: 0 }}>
                           Occasion Visual / Artwork Image *
                         </label>
                         <span style={{ fontSize: '12px', color: '#64748b' }}>
@@ -6886,7 +6886,7 @@ export default function AdminDashboard({
                           type="button"
                           className="admin-btn-primary"
                           onClick={() => occasionBannerFileInputRef.current?.click()}
-                          style={{ whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', gap: '7px', padding: '9px 16px', background: 'linear-gradient(135deg, #b89352 0%, #a8097b 100%)' }}
+                          style={{ whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', gap: '7px', padding: '9px 16px', background: 'linear-gradient(135deg, #0b4f54 0%, #a8097b 100%)' }}
                         >
                           <i className="fa-solid fa-cloud-arrow-up"></i>
                           Upload High-Clarity Image
@@ -7065,7 +7065,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-cubes" style={{ color: '#b89352' }}></i> Featured Categories Section
+                        <i className="fa-solid fa-cubes" style={{ color: '#0b4f54' }}></i> Featured Categories Section
                       </h3>
                     </div>
 
@@ -7118,7 +7118,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-fire" style={{ color: '#9f793e' }}></i> Deals of the Day Section
+                        <i className="fa-solid fa-fire" style={{ color: '#0b4f54' }}></i> Deals of the Day Section
                       </h3>
                     </div>
 
@@ -7172,7 +7172,7 @@ export default function AdminDashboard({
                     <div className="admin-panel-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                       <div>
                         <h3 className="admin-panel-title">
-                          <i className="fa-solid fa-photo-film" style={{ color: '#b89352' }}></i> Featured Category Card Images (Home Page Carousel)
+                          <i className="fa-solid fa-photo-film" style={{ color: '#0b4f54' }}></i> Featured Category Card Images (Home Page Carousel)
                         </h3>
                         <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                           Update the cover images for cards shown on the Home Page "Featured Categories" slider. Click "Change Image" on any category to upload a new photo, select from your media library, or paste a URL.
@@ -7221,7 +7221,7 @@ export default function AdminDashboard({
                                   margin: '0 0 3px 0',
                                   fontSize: '14px',
                                   fontWeight: 700,
-                                  color: '#0f172a',
+                                  color: '#053236',
                                   whiteSpace: 'nowrap',
                                   overflow: 'hidden',
                                   textOverflow: 'ellipsis'
@@ -7230,7 +7230,7 @@ export default function AdminDashboard({
                                 {cat.name}
                               </h4>
                               <div style={{ fontSize: '11.5px', color: '#64748b', marginBottom: '8px' }}>
-                                <i className={cat.icon || 'fa-solid fa-gift'} style={{ color: '#b89352', marginRight: '5px' }}></i>
+                                <i className={cat.icon || 'fa-solid fa-gift'} style={{ color: '#0b4f54', marginRight: '5px' }}></i>
                                 {cat.subcategories || 'Direct Collection'}
                               </div>
                               <button
@@ -7266,18 +7266,18 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-bolt" style={{ color: '#d4af37' }}></i> Weekend Flash Discount Banner
+                        <i className="fa-solid fa-bolt" style={{ color: '#0b4f54' }}></i> Weekend Flash Discount Banner
                       </h3>
                     </div>
 
                     <div className="admin-cms-preview-banner light-banner">
                       <div>
-                        <span style={{ fontSize: '11px', background: '#9f793e', color: '#fff', padding: '3px 8px', borderRadius: '20px', fontWeight: 800 }}>
+                        <span style={{ fontSize: '11px', background: '#0b4f54', color: '#fff', padding: '3px 8px', borderRadius: '20px', fontWeight: 800 }}>
                           {localHomeContent?.discountBanner?.pillLabel || 'FLASH DEAL'}
                         </span>
                         <div style={{ fontSize: '17px', fontWeight: 900, marginTop: '6px' }}>
                           {localHomeContent?.discountBanner?.title}{' '}
-                          <span style={{ color: '#b89352' }}>{localHomeContent?.discountBanner?.highlight}</span>
+                          <span style={{ color: '#0b4f54' }}>{localHomeContent?.discountBanner?.highlight}</span>
                         </div>
                         <div style={{ fontSize: '12px', color: '#64748b', marginTop: '2px' }}>
                           {localHomeContent?.discountBanner?.description}
@@ -7362,7 +7362,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-briefcase" style={{ color: '#1c1917' }}></i> Corporate Bulk Gifts Banner
+                        <i className="fa-solid fa-briefcase" style={{ color: '#053236' }}></i> Corporate Bulk Gifts Banner
                       </h3>
                     </div>
 
@@ -7445,7 +7445,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card" style={{ marginBottom: '20px' }}>
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-award" style={{ color: '#b89352' }}></i> Why Choose Us Section Header
+                        <i className="fa-solid fa-award" style={{ color: '#0b4f54' }}></i> Why Choose Us Section Header
                       </h3>
                     </div>
 
@@ -7506,10 +7506,10 @@ export default function AdminDashboard({
                       {(localHomeContent?.whyChoose?.features || []).map((feat, fIdx) => (
                         <div key={fIdx} className="admin-cms-feature-card">
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
-                            <span style={{ width: '24px', height: '24px', borderRadius: '50%', background: '#b89352', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 800 }}>
+                            <span style={{ width: '24px', height: '24px', borderRadius: '50%', background: '#0b4f54', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 800 }}>
                               {fIdx + 1}
                             </span>
-                            <span style={{ fontSize: '13px', fontWeight: 800, color: '#0f172a' }}>Feature Card #{fIdx + 1}</span>
+                            <span style={{ fontSize: '13px', fontWeight: 800, color: '#053236' }}>Feature Card #{fIdx + 1}</span>
                           </div>
 
                           <div className="admin-form-group" style={{ marginBottom: '8px' }}>
@@ -7547,12 +7547,12 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-table-columns" style={{ color: '#8c7851' }}></i> Tri-Column Collection Titles
+                        <i className="fa-solid fa-table-columns" style={{ color: '#0b4f54' }}></i> Tri-Column Collection Titles
                       </h3>
                     </div>
 
                     <div style={{ marginBottom: '16px', padding: '12px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                      <div style={{ fontWeight: 800, fontSize: '13px', color: '#9f793e', marginBottom: '8px' }}>
+                      <div style={{ fontWeight: 800, fontSize: '13px', color: '#0b4f54', marginBottom: '8px' }}>
                         Column 1 (Pink Badge)
                       </div>
                       <div className="admin-form-grid" style={{ gridTemplateColumns: '1fr 1fr' }}>
@@ -7608,7 +7608,7 @@ export default function AdminDashboard({
                     </div>
 
                     <div style={{ padding: '12px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                      <div style={{ fontWeight: 800, fontSize: '13px', color: '#8c7851', marginBottom: '8px' }}>
+                      <div style={{ fontWeight: 800, fontSize: '13px', color: '#0b4f54', marginBottom: '8px' }}>
                         Column 3 (Blue Badge)
                       </div>
                       <div className="admin-form-grid" style={{ gridTemplateColumns: '1fr 1fr' }}>
@@ -7640,7 +7640,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-comments" style={{ color: '#b89352' }}></i> Customer Reviews Header
+                        <i className="fa-solid fa-comments" style={{ color: '#0b4f54' }}></i> Customer Reviews Header
                       </h3>
                     </div>
 
@@ -7702,7 +7702,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-heart-pulse" style={{ color: '#9f793e' }}></i> About Page CMS &amp; Story Studio
+                    <i className="fa-solid fa-heart-pulse" style={{ color: '#0b4f54' }}></i> About Page CMS &amp; Story Studio
                   </h1>
                   <p className="admin-page-subtitle">
                     Customize your brand story, founder quote, milestone statistics, crafting process, values, and section visibility.
@@ -7730,7 +7730,7 @@ export default function AdminDashboard({
                     className="admin-btn-primary"
                     onClick={handleSaveAboutContent}
                     disabled={isAboutSaving}
-                    style={{ background: 'linear-gradient(135deg, #b89352 0%, #9f793e 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)' }}
                   >
                     <i className={`fa-solid ${isAboutSaving ? 'fa-spinner fa-spin' : 'fa-floppy-disk'}`}></i>{' '}
                     {isAboutSaving ? 'Publishing...' : 'Save & Publish Live'}
@@ -7891,25 +7891,25 @@ export default function AdminDashboard({
                   <div className="admin-panel-card" style={{ marginBottom: '24px' }}>
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#b89352' }}></i> Hero Statement Section
+                        <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#0b4f54' }}></i> Hero Statement Section
                       </h3>
                     </div>
 
                     {/* Live Preview */}
                     <div className="admin-cms-preview-banner">
                       <div>
-                        <div style={{ fontSize: '12px', color: '#d4af37', fontWeight: 800, textTransform: 'uppercase' }}>
+                        <div style={{ fontSize: '12px', color: '#0b4f54', fontWeight: 800, textTransform: 'uppercase' }}>
                           {localAboutContent?.hero?.eyebrow || 'The Art of Gifting'}
                         </div>
                         <div style={{ fontSize: '20px', fontWeight: 900, marginTop: '2px' }}>
                           {localAboutContent?.hero?.title}{' '}
-                          <span style={{ color: '#d4af37' }}>{localAboutContent?.hero?.highlightTitle}</span>
+                          <span style={{ color: '#0b4f54' }}>{localAboutContent?.hero?.highlightTitle}</span>
                         </div>
                         <div style={{ fontSize: '12.5px', color: '#cbd5e1', marginTop: '4px', maxWidth: '520px' }}>
                           {localAboutContent?.hero?.subtitle}
                         </div>
                       </div>
-                      <span className="admin-cms-slide-badge" style={{ background: '#faf7f2', color: '#b89352' }}>
+                      <span className="admin-cms-slide-badge" style={{ background: '#FAF9F6', color: '#0b4f54' }}>
                         {localAboutContent?.hero?.tagline || 'Made Personal, Made Memorable'}
                       </span>
                     </div>
@@ -8044,10 +8044,10 @@ export default function AdminDashboard({
                       {(localAboutContent?.highlights || []).map((hl, hIdx) => (
                         <div key={hIdx} className="admin-cms-feature-card">
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
-                            <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px' }}>
+                            <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px' }}>
                               <i className={hl.icon || 'fa-solid fa-gift'}></i>
                             </div>
-                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: '#0f172a' }}>Highlight #{hIdx + 1}</span>
+                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: '#053236' }}>Highlight #{hIdx + 1}</span>
                           </div>
 
                           <div className="admin-form-group" style={{ marginBottom: '8px' }}>
@@ -8094,7 +8094,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card" style={{ marginBottom: '24px' }}>
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-book-open" style={{ color: '#b89352' }}></i> Our Story &amp; Origins Narrative
+                        <i className="fa-solid fa-book-open" style={{ color: '#0b4f54' }}></i> Our Story &amp; Origins Narrative
                       </h3>
                     </div>
 
@@ -8211,7 +8211,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-images" style={{ color: '#8c7851' }}></i> Story Section Photography Collage
+                        <i className="fa-solid fa-images" style={{ color: '#0b4f54' }}></i> Story Section Photography Collage
                       </h3>
                     </div>
 
@@ -8222,7 +8222,7 @@ export default function AdminDashboard({
                         { key: 'img3', label: 'Secondary Photo 2 (Custom Mugs)', defaultSrc: '/assets/images/cups-product.avif' },
                       ].map((item) => (
                         <div key={item.key} className="admin-cms-feature-card">
-                          <div style={{ fontWeight: 800, fontSize: '13px', color: '#0f172a', marginBottom: '8px' }}>
+                          <div style={{ fontWeight: 800, fontSize: '13px', color: '#053236', marginBottom: '8px' }}>
                             {item.label}
                           </div>
                           <div style={{ display: 'flex', gap: '10px', alignItems: 'center', marginBottom: '8px' }}>
@@ -8282,7 +8282,7 @@ export default function AdminDashboard({
                 <div className="admin-panel-card">
                   <div className="admin-panel-header">
                     <h3 className="admin-panel-title">
-                      <i className="fa-solid fa-chart-line" style={{ color: '#d4af37' }}></i> 4 Milestone Numbers &amp; Metrics
+                      <i className="fa-solid fa-chart-line" style={{ color: '#0b4f54' }}></i> 4 Milestone Numbers &amp; Metrics
                     </h3>
                   </div>
 
@@ -8290,9 +8290,9 @@ export default function AdminDashboard({
                     {(localAboutContent?.stats || []).map((st, sIdx) => (
                       <div key={sIdx} className="admin-cms-feature-card">
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
-                          <span style={{ fontSize: '13px', fontWeight: 800, color: '#b89352' }}>Metric #{sIdx + 1}</span>
-                          <span style={{ fontSize: '18px', fontWeight: 900, color: '#0f172a' }}>
-                            {st.number}<span style={{ color: '#d4af37' }}>{st.suffix}</span>
+                          <span style={{ fontSize: '13px', fontWeight: 800, color: '#0b4f54' }}>Metric #{sIdx + 1}</span>
+                          <span style={{ fontSize: '18px', fontWeight: 900, color: '#053236' }}>
+                            {st.number}<span style={{ color: '#0b4f54' }}>{st.suffix}</span>
                           </span>
                         </div>
 
@@ -8405,7 +8405,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-shoe-prints" style={{ color: '#1c1917' }}></i> 4 Step Cards
+                        <i className="fa-solid fa-shoe-prints" style={{ color: '#053236' }}></i> 4 Step Cards
                       </h3>
                     </div>
 
@@ -8413,10 +8413,10 @@ export default function AdminDashboard({
                       {(localAboutContent?.process?.steps || []).map((step, pIdx) => (
                         <div key={pIdx} className="admin-cms-feature-card">
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-                            <span style={{ width: '26px', height: '26px', borderRadius: '50%', background: '#1c1917', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 800 }}>
+                            <span style={{ width: '26px', height: '26px', borderRadius: '50%', background: '#053236', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', fontWeight: 800 }}>
                               {step.num || `0${pIdx + 1}`}
                             </span>
-                            <i className={step.icon || 'fa-solid fa-gift'} style={{ color: '#b89352', fontSize: '16px' }}></i>
+                            <i className={step.icon || 'fa-solid fa-gift'} style={{ color: '#0b4f54', fontSize: '16px' }}></i>
                           </div>
 
                           <div className="admin-form-group" style={{ marginBottom: '8px' }}>
@@ -8463,7 +8463,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card" style={{ marginBottom: '24px' }}>
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-shield-heart" style={{ color: '#b89352' }}></i> Values Section Header
+                        <i className="fa-solid fa-shield-heart" style={{ color: '#0b4f54' }}></i> Values Section Header
                       </h3>
                     </div>
 
@@ -8516,7 +8516,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-gem" style={{ color: '#8c7851' }}></i> 3 Value Pillars
+                        <i className="fa-solid fa-gem" style={{ color: '#0b4f54' }}></i> 3 Value Pillars
                       </h3>
                     </div>
 
@@ -8524,10 +8524,10 @@ export default function AdminDashboard({
                       {(localAboutContent?.values?.pillars || []).map((pil, vIdx) => (
                         <div key={vIdx} className="admin-cms-feature-card">
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                            <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '15px' }}>
+                            <div style={{ width: '32px', height: '32px', borderRadius: '8px', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '15px' }}>
                               <i className={pil.icon || 'fa-solid fa-gem'}></i>
                             </div>
-                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: '#0f172a' }}>Pillar #{vIdx + 1}</span>
+                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: '#053236' }}>Pillar #{vIdx + 1}</span>
                           </div>
 
                           <div className="admin-form-group" style={{ marginBottom: '8px' }}>
@@ -8573,7 +8573,7 @@ export default function AdminDashboard({
                 <div className="admin-panel-card">
                   <div className="admin-panel-header">
                     <h3 className="admin-panel-title">
-                      <i className="fa-solid fa-bullhorn" style={{ color: '#b89352' }}></i> Bottom Call to Action Banner
+                      <i className="fa-solid fa-bullhorn" style={{ color: '#0b4f54' }}></i> Bottom Call to Action Banner
                     </h3>
                   </div>
 
@@ -8581,7 +8581,7 @@ export default function AdminDashboard({
                     <div>
                       <div style={{ fontSize: '18px', fontWeight: 900 }}>
                         {localAboutContent?.cta?.title}{' '}
-                        <span style={{ color: '#b89352' }}>{localAboutContent?.cta?.highlightTitle}</span>
+                        <span style={{ color: '#0b4f54' }}>{localAboutContent?.cta?.highlightTitle}</span>
                       </div>
                       <div style={{ fontSize: '12.5px', color: '#64748b', marginTop: '4px' }}>
                         {localAboutContent?.cta?.description}
@@ -8666,7 +8666,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-headset" style={{ color: '#8c7851' }}></i> Contact Page CMS &amp; Desk
+                    <i className="fa-solid fa-headset" style={{ color: '#0b4f54' }}></i> Contact Page CMS &amp; Desk
                   </h1>
                   <p className="admin-page-subtitle">
                     Manage direct contact hotlines, WhatsApp priority desk, studio hours, inquiry prompts, and Kasaragod workshop showcase.
@@ -8694,7 +8694,7 @@ export default function AdminDashboard({
                     className="admin-btn-primary"
                     onClick={handleSaveContactContent}
                     disabled={isContactSaving}
-                    style={{ background: 'linear-gradient(135deg, #8c7851 0%, #1c1917 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #0b4f54 0%, #053236 100%)' }}
                   >
                     <i className={`fa-solid ${isContactSaving ? 'fa-spinner fa-spin' : 'fa-floppy-disk'}`}></i>{' '}
                     {isContactSaving ? 'Publishing...' : 'Save & Publish Live'}
@@ -8827,7 +8827,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-phone-volume" style={{ color: '#8c7851' }}></i> Top 4 Direct Contact Channels
+                        <i className="fa-solid fa-phone-volume" style={{ color: '#0b4f54' }}></i> Top 4 Direct Contact Channels
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         These quick-action cards appear directly below the hero header for instant customer access.
@@ -8842,7 +8842,7 @@ export default function AdminDashboard({
                             <i className="fa-solid fa-phone"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Phone Hotline</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Phone Hotline</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Direct voice call channel</div>
                           </div>
                         </div>
@@ -8885,7 +8885,7 @@ export default function AdminDashboard({
                             <i className="fa-brands fa-whatsapp"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>WhatsApp Live</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>WhatsApp Live</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Instant chat with artisan</div>
                           </div>
                         </div>
@@ -8924,11 +8924,11 @@ export default function AdminDashboard({
                       {/* Email Channel */}
                       <div className="admin-cms-item-card" style={{ padding: '16px', borderRadius: '10px', border: '1px solid #e2e8f0', background: '#f8fafc' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
-                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>
+                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '16px' }}>
                             <i className="fa-solid fa-envelope"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Official Email</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Official Email</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Formal inquiries &amp; quotes</div>
                           </div>
                         </div>
@@ -8971,7 +8971,7 @@ export default function AdminDashboard({
                             <i className="fa-solid fa-location-dot"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Workshop Hub</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Workshop Hub</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Base manufacturing studio</div>
                           </div>
                         </div>
@@ -9008,7 +9008,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-heading" style={{ color: '#8c7851' }}></i> Contact Us Hero Header
+                        <i className="fa-solid fa-heading" style={{ color: '#0b4f54' }}></i> Contact Us Hero Header
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         Top statement introducing your studio concierge service.
@@ -9064,7 +9064,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-envelope-open-text" style={{ color: '#b89352' }}></i> Inquiry Concierge Form &amp; Chips
+                        <i className="fa-solid fa-envelope-open-text" style={{ color: '#0b4f54' }}></i> Inquiry Concierge Form &amp; Chips
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         Edit the form headlines, prompt chips, and privacy disclaimer.
@@ -9117,7 +9117,7 @@ export default function AdminDashboard({
 
                     {/* Quick Inquiry Prompt Chips */}
                     <div style={{ marginTop: '20px' }}>
-                      <label style={{ fontSize: '13px', fontWeight: 700, color: '#0f172a', display: 'block', marginBottom: '8px' }}>
+                      <label style={{ fontSize: '13px', fontWeight: 700, color: '#053236', display: 'block', marginBottom: '8px' }}>
                         Quick Select Inquiry Chips (4 Presets)
                       </label>
                       <p style={{ fontSize: '12px', color: '#64748b', marginBottom: '12px' }}>
@@ -9132,7 +9132,7 @@ export default function AdminDashboard({
                           'Bespoke leather wallet and metallic pen set',
                         ]).map((prompt, idx) => (
                           <div key={idx} style={{ background: '#f8fafc', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                            <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#b89352', marginBottom: '6px' }}>
+                            <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#0b4f54', marginBottom: '6px' }}>
                               Prompt Chip #{idx + 1}
                             </div>
                             <input
@@ -9156,7 +9156,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-building-columns" style={{ color: '#1c1917' }}></i> Concierge Desks &amp; Studio Address
+                        <i className="fa-solid fa-building-columns" style={{ color: '#053236' }}></i> Concierge Desks &amp; Studio Address
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         These four cards appear in the right sidebar of the Contact Us page.
@@ -9171,7 +9171,7 @@ export default function AdminDashboard({
                             <i className="fa-brands fa-whatsapp"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>WhatsApp Priority Desk</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>WhatsApp Priority Desk</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Fastest artisan response desk</div>
                           </div>
                         </div>
@@ -9235,7 +9235,7 @@ export default function AdminDashboard({
                             <i className="fa-solid fa-phone-volume"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Direct Studio Call</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Direct Studio Call</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Urgent inquiries &amp; order changes</div>
                           </div>
                         </div>
@@ -9295,11 +9295,11 @@ export default function AdminDashboard({
                       {/* Flagship Studio Address */}
                       <div className="admin-cms-item-card" style={{ padding: '16px', borderRadius: '10px', border: '1px solid #e2e8f0', background: '#f8fafc' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
+                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
                             <i className="fa-solid fa-location-dot"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Kasaragod Flagship Studio</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Kasaragod Flagship Studio</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Workshop location &amp; address details</div>
                           </div>
                         </div>
@@ -9369,11 +9369,11 @@ export default function AdminDashboard({
                       {/* Corporate Gifting Solutions */}
                       <div className="admin-cms-item-card" style={{ padding: '16px', borderRadius: '10px', border: '1px solid #e2e8f0', background: '#f8fafc' }}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '14px' }}>
-                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#faf5ff', color: '#1c1917', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
+                          <div style={{ width: '36px', height: '36px', borderRadius: '8px', background: '#faf5ff', color: '#053236', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '18px' }}>
                             <i className="fa-solid fa-briefcase"></i>
                           </div>
                           <div>
-                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#0f172a' }}>Corporate B2B Solutions</div>
+                            <div style={{ fontWeight: 700, fontSize: '14px', color: '#053236' }}>Corporate B2B Solutions</div>
                             <div style={{ fontSize: '12px', color: '#64748b' }}>Bulk orders, GST billing &amp; branding</div>
                           </div>
                         </div>
@@ -9477,7 +9477,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-shield-check" style={{ color: '#8c7851' }}></i> 4 Nationwide Delivery Perks
+                        <i className="fa-solid fa-shield-check" style={{ color: '#0b4f54' }}></i> 4 Nationwide Delivery Perks
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         The 4 checkmark bullet points displayed alongside the showcase.
@@ -9492,7 +9492,7 @@ export default function AdminDashboard({
                         'Complimentary Greeting Cards',
                       ]).map((perk, idx) => (
                         <div key={idx} style={{ background: '#f8fafc', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                          <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#8c7851', marginBottom: '6px' }}>
+                          <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#0b4f54', marginBottom: '6px' }}>
                             Perk #{idx + 1}
                           </div>
                           <input
@@ -9511,7 +9511,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-map-location-dot" style={{ color: '#1c1917' }}></i> Hub Map Card &amp; Guarantee Badges
+                        <i className="fa-solid fa-map-location-dot" style={{ color: '#053236' }}></i> Hub Map Card &amp; Guarantee Badges
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         Customize the visual workshop badge and 3 guarantee pills.
@@ -9553,7 +9553,7 @@ export default function AdminDashboard({
                     </div>
 
                     <div style={{ marginTop: '16px' }}>
-                      <label style={{ fontSize: '13px', fontWeight: 700, color: '#0f172a', display: 'block', marginBottom: '8px' }}>
+                      <label style={{ fontSize: '13px', fontWeight: 700, color: '#053236', display: 'block', marginBottom: '8px' }}>
                         3 Guarantee Badges / Pills
                       </label>
                       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '12px' }}>
@@ -9563,7 +9563,7 @@ export default function AdminDashboard({
                           '🕒 24-48h Fast Turnaround',
                         ]).map((pill, idx) => (
                           <div key={idx} style={{ background: '#f8fafc', padding: '12px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-                            <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#1c1917', marginBottom: '6px' }}>
+                            <div style={{ fontSize: '11.5px', fontWeight: 700, color: '#053236', marginBottom: '6px' }}>
                               Badge #{idx + 1}
                             </div>
                             <input
@@ -9592,7 +9592,7 @@ export default function AdminDashboard({
               <div className="admin-page-header">
                 <div>
                   <h1>
-                    <i className="fa-solid fa-scale-balanced" style={{ color: '#1c1917' }}></i> Legal &amp; Policy CMS
+                    <i className="fa-solid fa-scale-balanced" style={{ color: '#053236' }}></i> Legal &amp; Policy CMS
                   </h1>
                   <p className="admin-page-subtitle">
                     Manage official Terms &amp; Conditions, Customer Privacy Policy, Shipping Guidelines, and Return &amp; Refund documentation.
@@ -9620,7 +9620,7 @@ export default function AdminDashboard({
                     className="admin-btn-primary"
                     onClick={handleSaveLegalContent}
                     disabled={isLegalSaving}
-                    style={{ background: 'linear-gradient(135deg, #1c1917 0%, #b89352 100%)' }}
+                    style={{ background: 'linear-gradient(135deg, #053236 0%, #0b4f54 100%)' }}
                   >
                     <i className={`fa-solid ${isLegalSaving ? 'fa-spinner fa-spin' : 'fa-floppy-disk'}`}></i>{' '}
                     {isLegalSaving ? 'Publishing...' : 'Save & Publish Live'}
@@ -9684,7 +9684,7 @@ export default function AdminDashboard({
                     <div className="admin-panel-card">
                       <div className="admin-panel-header">
                         <h3 className="admin-panel-title">
-                          <i className="fa-solid fa-heading" style={{ color: '#b89352' }}></i> Header &amp; Hero Banner Copy
+                          <i className="fa-solid fa-heading" style={{ color: '#0b4f54' }}></i> Header &amp; Hero Banner Copy
                         </h3>
                         <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                           Displayed at the very top of the legal page when this policy is selected.
@@ -9765,7 +9765,7 @@ export default function AdminDashboard({
                       <div className="admin-panel-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
                         <div>
                           <h3 className="admin-panel-title">
-                            <i className="fa-solid fa-list-check" style={{ color: '#1c1917' }}></i> Policy Clauses &amp; Document Sections
+                            <i className="fa-solid fa-list-check" style={{ color: '#053236' }}></i> Policy Clauses &amp; Document Sections
                           </h3>
                           <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                             Each clause is numbered automatically and appears in the Quick Navigation sidebar.
@@ -9775,7 +9775,7 @@ export default function AdminDashboard({
                           type="button"
                           className="admin-btn-secondary"
                           onClick={() => handleAddSection(policyKey)}
-                          style={{ borderColor: '#b89352', color: '#b89352' }}
+                          style={{ borderColor: '#0b4f54', color: '#0b4f54' }}
                         >
                           <i className="fa-solid fa-plus"></i> Add New Clause
                         </button>
@@ -9797,7 +9797,7 @@ export default function AdminDashboard({
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                                 <span style={{
-                                  background: '#1c1917',
+                                  background: '#053236',
                                   color: '#fff',
                                   fontSize: '11.5px',
                                   fontWeight: 800,
@@ -9887,7 +9887,7 @@ export default function AdminDashboard({
                             borderRadius: '12px',
                             border: '2px dashed #cbd5e1',
                             background: '#f8fafc',
-                            color: '#1c1917',
+                            color: '#053236',
                             fontWeight: 700,
                             cursor: 'pointer',
                             display: 'flex',
@@ -9896,7 +9896,7 @@ export default function AdminDashboard({
                             gap: '8px',
                             transition: 'all 0.2s ease'
                           }}
-                          onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#1c1917'; e.currentTarget.style.background = '#faf7f2'; }}
+                          onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#053236'; e.currentTarget.style.background = '#FAF9F6'; }}
                           onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#cbd5e1'; e.currentTarget.style.background = '#f8fafc'; }}
                         >
                           <i className="fa-solid fa-plus-circle"></i> Add Another Clause to {policyData.tabTitle || 'Policy'}
@@ -9913,7 +9913,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-calendar-check" style={{ color: '#1c1917' }}></i> Dates &amp; Compliance Badges
+                        <i className="fa-solid fa-calendar-check" style={{ color: '#053236' }}></i> Dates &amp; Compliance Badges
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         Visible in the top hero banner across all 4 legal policy pages.
@@ -9957,7 +9957,7 @@ export default function AdminDashboard({
                   <div className="admin-panel-card">
                     <div className="admin-panel-header">
                       <h3 className="admin-panel-title">
-                        <i className="fa-solid fa-scale-unbalanced-flip" style={{ color: '#b89352' }}></i> Legal Contacts &amp; Grievance Officer
+                        <i className="fa-solid fa-scale-unbalanced-flip" style={{ color: '#0b4f54' }}></i> Legal Contacts &amp; Grievance Officer
                       </h3>
                       <p style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>
                         Required under the Indian Information Technology Act, 2000 for grievance redressal.
@@ -10112,7 +10112,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateHeaderVisibility('topBar', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Top Announcement Bar</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Top Announcement Bar</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -10122,7 +10122,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateHeaderVisibility('uspStrip', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Rotating USP Strip</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Rotating USP Strip</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -10132,7 +10132,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateHeaderVisibility('socialIcons', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Top Social Links</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Top Social Links</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -10142,7 +10142,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateHeaderVisibility('trackLink', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Track Order Quick Link</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Track Order Quick Link</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -10152,7 +10152,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateHeaderVisibility('helpLink', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Help Center Quick Link</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Help Center Quick Link</span>
                       </label>
                     </div>
                   </div>
@@ -10468,7 +10468,7 @@ export default function AdminDashboard({
                               </span>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                                 {item.icon && <i className={item.icon} style={{ color: '#059669', fontSize: '15px' }}></i>}
-                                <strong style={{ fontSize: '15px', color: '#1e293b' }}>{item.label || 'Untitled Menu'}</strong>
+                                <strong style={{ fontSize: '15px', color: '#053236' }}>{item.label || 'Untitled Menu'}</strong>
                               </div>
                               <span style={{
                                 padding: '3px 8px',
@@ -10546,7 +10546,7 @@ export default function AdminDashboard({
                                   padding: '6px 10px',
                                   borderRadius: '6px',
                                   border: '1px solid #fecaca',
-                                  background: '#faf7f2',
+                                  background: '#FAF9F6',
                                   cursor: 'pointer',
                                   color: '#dc2626'
                                 }}
@@ -10632,7 +10632,7 @@ export default function AdminDashboard({
                           {item.type === 'dropdown-custom' && (
                             <div style={{ marginTop: '10px', padding: '14px', background: '#f8fafc', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
                               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px', flexWrap: 'wrap', gap: '8px' }}>
-                                <strong style={{ fontSize: '13px', color: '#1e293b', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                                <strong style={{ fontSize: '13px', color: '#053236', display: 'flex', alignItems: 'center', gap: '6px' }}>
                                   <i className="fa-solid fa-list-ul" style={{ color: '#059669' }}></i>
                                   Custom Dropdown Sub-Items ({item.subItems?.length || 0})
                                 </strong>
@@ -10701,7 +10701,7 @@ export default function AdminDashboard({
                                         <button
                                           type="button"
                                           onClick={() => handleDeleteNavSubItem(idx, sIdx)}
-                                          style={{ padding: '4px 6px', borderRadius: '4px', border: '1px solid #fecaca', background: '#faf7f2', cursor: 'pointer', color: '#dc2626' }}
+                                          style={{ padding: '4px 6px', borderRadius: '4px', border: '1px solid #fecaca', background: '#FAF9F6', cursor: 'pointer', color: '#dc2626' }}
                                           title="Delete Sub-Item"
                                         >
                                           <i className="fa-solid fa-trash-can" style={{ fontSize: '10px' }}></i>
@@ -10799,7 +10799,7 @@ export default function AdminDashboard({
                               <button
                                 type="button"
                                 onClick={() => handleDeleteOccasionSection(sIdx)}
-                                style={{ padding: '4px 6px', borderRadius: '4px', border: '1px solid #fecaca', background: '#faf7f2', cursor: 'pointer', color: '#dc2626' }}
+                                style={{ padding: '4px 6px', borderRadius: '4px', border: '1px solid #fecaca', background: '#FAF9F6', cursor: 'pointer', color: '#dc2626' }}
                                 title="Delete Column"
                               >
                                 <i className="fa-solid fa-trash-can" style={{ fontSize: '10px' }}></i>
@@ -10859,7 +10859,7 @@ export default function AdminDashboard({
                                 <button
                                   type="button"
                                   onClick={() => handleDeleteOccasionLink(sIdx, lIdx)}
-                                  style={{ padding: '4px 5px', borderRadius: '4px', border: '1px solid #fecaca', background: '#faf7f2', cursor: 'pointer', color: '#dc2626' }}
+                                  style={{ padding: '4px 5px', borderRadius: '4px', border: '1px solid #fecaca', background: '#FAF9F6', cursor: 'pointer', color: '#dc2626' }}
                                   title="Delete Link"
                                 >
                                   <i className="fa-solid fa-trash-can" style={{ fontSize: '10px' }}></i>
@@ -10979,7 +10979,7 @@ export default function AdminDashboard({
                             <button
                               type="button"
                               onClick={() => handleDeleteCorporateLink(cIdx)}
-                              style={{ padding: '6px 8px', borderRadius: '4px', border: '1px solid #fecaca', background: '#faf7f2', cursor: 'pointer', color: '#dc2626' }}
+                              style={{ padding: '6px 8px', borderRadius: '4px', border: '1px solid #fecaca', background: '#FAF9F6', cursor: 'pointer', color: '#dc2626' }}
                               title="Delete Link"
                             >
                               <i className="fa-solid fa-trash-can" style={{ fontSize: '11px' }}></i>
@@ -11081,7 +11081,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('expressBanner', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Express Delivery Banner</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Express Delivery Banner</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11091,7 +11091,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('instagramSection', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Instagram Showcase Grid</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Instagram Showcase Grid</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11101,7 +11101,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('newsletter', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Newsletter Subscription Box</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Newsletter Subscription Box</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11111,7 +11111,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('contactInfo', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Studio Contact Block</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Studio Contact Block</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11121,7 +11121,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('socialRow', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Footer Social Icons Row</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Footer Social Icons Row</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11131,7 +11131,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('brandBio', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Brand Story Bio</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Brand Story Bio</span>
                       </label>
 
                       <label style={{ display: 'flex', alignItems: 'center', gap: '10px', cursor: 'pointer', background: '#f8fafc', padding: '12px 16px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
@@ -11141,7 +11141,7 @@ export default function AdminDashboard({
                           onChange={(e) => handleUpdateFooterVisibility('showcaseImage', e.target.checked)}
                           style={{ width: '18px', height: '18px', accentColor: '#059669' }}
                         />
-                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#1e293b' }}>Showcase / Trust Image</span>
+                        <span style={{ fontWeight: 600, fontSize: '14px', color: '#053236' }}>Showcase / Trust Image</span>
                       </label>
                     </div>
                   </div>
@@ -11163,7 +11163,7 @@ export default function AdminDashboard({
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', flexWrap: 'wrap', gap: '8px' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                             <i className="fa-solid fa-link" style={{ color: '#059669' }}></i>
-                            <h4 style={{ margin: 0, fontSize: '15px', fontWeight: 700, color: '#1e293b' }}>
+                            <h4 style={{ margin: 0, fontSize: '15px', fontWeight: 700, color: '#053236' }}>
                               Column 2: Quick Links
                             </h4>
                           </div>
@@ -11270,7 +11270,7 @@ export default function AdminDashboard({
                                   padding: '5px 8px',
                                   borderRadius: '4px',
                                   border: '1px solid #fecaca',
-                                  background: '#faf7f2',
+                                  background: '#FAF9F6',
                                   cursor: 'pointer',
                                   color: '#dc2626'
                                 }}
@@ -11288,7 +11288,7 @@ export default function AdminDashboard({
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', flexWrap: 'wrap', gap: '8px' }}>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                             <i className="fa-solid fa-headset" style={{ color: '#059669' }}></i>
-                            <h4 style={{ margin: 0, fontSize: '15px', fontWeight: 700, color: '#1e293b' }}>
+                            <h4 style={{ margin: 0, fontSize: '15px', fontWeight: 700, color: '#053236' }}>
                               Column 3: Customer Support
                             </h4>
                           </div>
@@ -11395,7 +11395,7 @@ export default function AdminDashboard({
                                   padding: '5px 8px',
                                   borderRadius: '4px',
                                   border: '1px solid #fecaca',
-                                  background: '#faf7f2',
+                                  background: '#FAF9F6',
                                   cursor: 'pointer',
                                   color: '#dc2626'
                                 }}
@@ -12047,12 +12047,12 @@ export default function AdminDashboard({
                     if (subList.length > 0) {
                       return (
                         <div className="admin-form-group">
-                          <label>Subcategory <span style={{ color: '#b89352', fontWeight: 'bold' }}>*</span></label>
+                          <label>Subcategory <span style={{ color: '#0b4f54', fontWeight: 'bold' }}>*</span></label>
                           <select
                             className="admin-form-select"
                             value={productFormData.sub_cat_name || ''}
                             onChange={(e) => setProductFormData({ ...productFormData, sub_cat_name: e.target.value })}
-                            style={{ borderColor: '#b89352' }}
+                            style={{ borderColor: '#0b4f54' }}
                           >
                             <option value="">-- Select Subcategory --</option>
                             {subList.map((sub) => (
@@ -12156,15 +12156,15 @@ export default function AdminDashboard({
                               alignItems: 'center',
                               justifyContent: 'center',
                               padding: '16px',
-                              border: '1.5px dashed #b89352',
+                              border: '1.5px dashed #0b4f54',
                               borderRadius: '10px',
-                              background: '#faf7f2',
+                              background: '#FAF9F6',
                               cursor: 'pointer',
                               textAlign: 'center'
                             }}
                           >
-                            <i className="fa-solid fa-cloud-arrow-up" style={{ fontSize: '20px', color: '#b89352', marginBottom: '6px' }}></i>
-                            <span style={{ fontSize: '13px', fontWeight: '700', color: '#0f172a' }}>
+                            <i className="fa-solid fa-cloud-arrow-up" style={{ fontSize: '20px', color: '#0b4f54', marginBottom: '6px' }}></i>
+                            <span style={{ fontSize: '13px', fontWeight: '700', color: '#053236' }}>
                               Choose an image to upload &amp; attach
                             </span>
                             <span style={{ fontSize: '11px', color: '#64748b', marginTop: '2px' }}>
@@ -12262,7 +12262,7 @@ export default function AdminDashboard({
           <div className="admin-modal-dialog" onClick={(e) => e.stopPropagation()}>
             <div className="admin-modal-header">
               <h3>
-                <i className="fa-solid fa-receipt" style={{ color: '#d4af37' }}></i> Order Work Slip #{inspectedOrder.id}
+                <i className="fa-solid fa-receipt" style={{ color: '#0b4f54' }}></i> Order Work Slip #{inspectedOrder.id}
               </h3>
               <button type="button" className="admin-modal-close-btn" onClick={() => setInspectedOrder(null)}>
                 <i className="fa-solid fa-xmark"></i>
@@ -12273,11 +12273,11 @@ export default function AdminDashboard({
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '16px', background: '#f8fafc', border: '1px solid #e2e8f0', padding: '14px', borderRadius: '12px' }}>
                 <div>
                   <div style={{ fontSize: '11px', color: '#64748b' }}>Order Date</div>
-                  <strong style={{ color: '#0f172a' }}>{inspectedOrder.date}</strong>
+                  <strong style={{ color: '#053236' }}>{inspectedOrder.date}</strong>
                 </div>
                 <div>
                   <div style={{ fontSize: '11px', color: '#64748b' }}>Total Paid</div>
-                  <strong style={{ color: '#b89352' }}>₹{(inspectedOrder.total || 0).toLocaleString()}</strong>
+                  <strong style={{ color: '#0b4f54' }}>₹{(inspectedOrder.total || 0).toLocaleString()}</strong>
                 </div>
                 <div>
                   <div style={{ fontSize: '11px', color: '#64748b' }}>Current Status</div>
@@ -12288,22 +12288,22 @@ export default function AdminDashboard({
               </div>
 
               <div style={{ marginBottom: '16px' }}>
-                <h4 style={{ fontSize: '13px', margin: '0 0 8px 0', color: '#0f172a' }}>Shipping Destination</h4>
+                <h4 style={{ fontSize: '13px', margin: '0 0 8px 0', color: '#053236' }}>Shipping Destination</h4>
                 <p style={{ fontSize: '12.5px', color: '#334155', background: '#f8fafc', border: '1px solid #e2e8f0', padding: '10px 14px', borderRadius: '8px', margin: 0 }}>
                   {inspectedOrder.shippingAddress || 'MAISON DU HAMPER Express Dispatch, Kasaragod, Kerala'}
                 </p>
               </div>
 
               <div style={{ marginBottom: '20px' }}>
-                <h4 style={{ fontSize: '13px', margin: '0 0 8px 0', color: '#0f172a' }}>Items &amp; Custom Engraving Notes</h4>
+                <h4 style={{ fontSize: '13px', margin: '0 0 8px 0', color: '#053236' }}>Items &amp; Custom Engraving Notes</h4>
                 {inspectedOrder.items?.map((it, idx) => (
                   <div key={idx} style={{ background: '#f8fafc', padding: '12px', borderRadius: '10px', marginBottom: '8px', border: '1px solid #e2e8f0' }}>
-                    <div style={{ fontWeight: 800, color: '#0f172a', fontSize: '13px' }}>
+                    <div style={{ fontWeight: 800, color: '#053236', fontSize: '13px' }}>
                       {it.name} <span style={{ color: '#64748b' }}>(Qty: {it.quantity || 1})</span>
                     </div>
                     {it.customNote ? (
-                      <div style={{ marginTop: '6px', background: '#fefce8', border: '1px dashed #d4af37', padding: '8px 12px', borderRadius: '8px', color: '#b45309', fontSize: '12.5px', fontWeight: 600 }}>
-                        <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#b89352' }}></i> <strong>Laser Engraving Text:</strong> "{it.customNote}"
+                      <div style={{ marginTop: '6px', background: '#fefce8', border: '1px dashed #0b4f54', padding: '8px 12px', borderRadius: '8px', color: '#b45309', fontSize: '12.5px', fontWeight: 600 }}>
+                        <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#0b4f54' }}></i> <strong>Laser Engraving Text:</strong> "{it.customNote}"
                       </div>
                     ) : (
                       <div style={{ fontSize: '11.5px', color: '#64748b', marginTop: '4px' }}>
@@ -12349,7 +12349,7 @@ export default function AdminDashboard({
                 <button
                   type="button"
                   className="admin-btn-secondary"
-                  style={{ borderColor: '#b89352', color: '#b89352', background: '#faf7f2' }}
+                  style={{ borderColor: '#0b4f54', color: '#0b4f54', background: '#FAF9F6' }}
                   onClick={() => {
                     const targetOrd = inspectedOrder;
                     setInspectedOrder(null);
@@ -12378,11 +12378,11 @@ export default function AdminDashboard({
             {/* Modal Header */}
             <div className="admin-modal-header" style={{ borderBottom: '1px solid #e2e8f0', padding: '18px 24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-                <div style={{ width: '42px', height: '42px', borderRadius: '12px', background: 'linear-gradient(135deg, #b89352, #98086f)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ffffff', fontSize: '18px', boxShadow: '0 4px 14px rgba(184, 147, 82,0.3)' }}>
+                <div style={{ width: '42px', height: '42px', borderRadius: '12px', background: 'linear-gradient(135deg, #0b4f54, #98086f)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ffffff', fontSize: '18px', boxShadow: '0 4px 14px rgba(11, 79, 84,0.3)' }}>
                   <i className="fa-solid fa-truck-fast"></i>
                 </div>
                 <div>
-                  <h3 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#0f172a' }}>
+                  <h3 style={{ margin: 0, fontSize: '1.25rem', fontWeight: 800, color: '#053236' }}>
                     Shipping Progress &amp; Tracking Studio
                   </h3>
                   <p style={{ margin: '2px 0 0 0', fontSize: '12px', color: '#64748b' }}>
@@ -12406,14 +12406,14 @@ export default function AdminDashboard({
                 {/* 1. Quick Progress Presets Strip */}
                 <div style={{ marginBottom: '22px', background: '#f8fafc', border: '1px solid #e2e8f0', padding: '14px 16px', borderRadius: '14px' }}>
                   <div style={{ fontSize: '11.5px', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.5px', color: '#64748b', marginBottom: '10px', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#b89352' }}></i>
+                    <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#0b4f54' }}></i>
                     <span>Quick Advance Milestones</span>
                   </div>
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))', gap: '8px' }}>
                     <button
                       type="button"
                       className="admin-btn-secondary"
-                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Processing' ? '#faf7f2' : '#ffffff', borderColor: shippingFormData.status === 'Processing' ? '#b89352' : '#e2e8f0', color: shippingFormData.status === 'Processing' ? '#b89352' : '#334155', fontWeight: 700 }}
+                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Processing' ? '#FAF9F6' : '#ffffff', borderColor: shippingFormData.status === 'Processing' ? '#0b4f54' : '#e2e8f0', color: shippingFormData.status === 'Processing' ? '#0b4f54' : '#334155', fontWeight: 700 }}
                       onClick={() => handleApplyShippingPreset('confirmed')}
                     >
                       <i className="fa-solid fa-check"></i> 1. Confirmed
@@ -12421,7 +12421,7 @@ export default function AdminDashboard({
                     <button
                       type="button"
                       className="admin-btn-secondary"
-                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Laser Engraving' ? '#faf7f2' : '#ffffff', borderColor: shippingFormData.status === 'Laser Engraving' ? '#b89352' : '#e2e8f0', color: shippingFormData.status === 'Laser Engraving' ? '#b89352' : '#334155', fontWeight: 700 }}
+                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Laser Engraving' ? '#FAF9F6' : '#ffffff', borderColor: shippingFormData.status === 'Laser Engraving' ? '#0b4f54' : '#e2e8f0', color: shippingFormData.status === 'Laser Engraving' ? '#0b4f54' : '#334155', fontWeight: 700 }}
                       onClick={() => handleApplyShippingPreset('crafting')}
                     >
                       <i className="fa-solid fa-wand-magic-sparkles"></i> 2. UV Printing
@@ -12429,7 +12429,7 @@ export default function AdminDashboard({
                     <button
                       type="button"
                       className="admin-btn-secondary"
-                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Dispatched' ? '#faf7f2' : '#ffffff', borderColor: shippingFormData.status === 'Dispatched' ? '#b89352' : '#e2e8f0', color: shippingFormData.status === 'Dispatched' ? '#b89352' : '#334155', fontWeight: 700 }}
+                      style={{ fontSize: '11.5px', padding: '8px 10px', justifyContent: 'center', background: shippingFormData.status === 'Dispatched' ? '#FAF9F6' : '#ffffff', borderColor: shippingFormData.status === 'Dispatched' ? '#0b4f54' : '#e2e8f0', color: shippingFormData.status === 'Dispatched' ? '#0b4f54' : '#334155', fontWeight: 700 }}
                       onClick={() => handleApplyShippingPreset('shipped')}
                     >
                       <i className="fa-solid fa-truck-fast"></i> 3. Out for Delivery
@@ -12525,7 +12525,7 @@ export default function AdminDashboard({
                 {/* 3. The 4 Interactive Milestone Stages */}
                 <div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-                    <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#0f172a' }}>
+                    <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#053236' }}>
                       Live Shipment Milestones &amp; Timestamps
                     </h4>
                     <span style={{ fontSize: '11.5px', color: '#64748b' }}>
@@ -12554,7 +12554,7 @@ export default function AdminDashboard({
                               checked={st.completed}
                               onChange={(e) => handleSetShippingStepField(idx, 'completed', e.target.checked)}
                             />
-                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: st.completed ? '#0f172a' : '#64748b' }}>
+                            <span style={{ fontSize: '13.5px', fontWeight: 800, color: st.completed ? '#053236' : '#64748b' }}>
                               Stage {idx + 1}: {st.title}
                             </span>
                           </label>
@@ -12706,7 +12706,7 @@ export default function AdminDashboard({
                       </optgroup>
                     </select>
                     {couponFormData.targetCustomerId !== 'all' && (
-                      <small style={{ color: '#b89352', fontSize: '11.5px', marginTop: '4px', display: 'block', fontWeight: 600 }}>
+                      <small style={{ color: '#0b4f54', fontSize: '11.5px', marginTop: '4px', display: 'block', fontWeight: 600 }}>
                         <i className="fa-solid fa-lock"></i> Restricted: Only this customer can redeem this code during checkout.
                       </small>
                     )}
@@ -12823,7 +12823,7 @@ export default function AdminDashboard({
                     width: '36px',
                     height: '36px',
                     borderRadius: '50%',
-                    background: 'linear-gradient(135deg, #b89352, #9f793e)',
+                    background: 'linear-gradient(135deg, #0b4f54, #0b4f54)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -12857,8 +12857,8 @@ export default function AdminDashboard({
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   padding: '12px 16px',
-                  background: 'linear-gradient(135deg, #faf7f2 0%, #fff7ed 100%)',
-                  border: '1px solid #e6d8be',
+                  background: 'linear-gradient(135deg, #FAF9F6 0%, #fff7ed 100%)',
+                  border: '1px solid #F3DFE2',
                   borderRadius: '12px',
                   marginBottom: '20px'
                 }}
@@ -12869,7 +12869,7 @@ export default function AdminDashboard({
                       width: '42px',
                       height: '42px',
                       borderRadius: '50%',
-                      background: selectedCustomerForPromo.role === 'vip' ? 'linear-gradient(135deg, #b89352, #9f793e)' : '#e2e8f0',
+                      background: selectedCustomerForPromo.role === 'vip' ? 'linear-gradient(135deg, #0b4f54, #0b4f54)' : '#e2e8f0',
                       color: selectedCustomerForPromo.role === 'vip' ? '#ffffff' : '#334155',
                       display: 'flex',
                       alignItems: 'center',
@@ -12887,9 +12887,9 @@ export default function AdminDashboard({
                   </div>
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <strong style={{ fontSize: '15px', color: '#0f172a' }}>{selectedCustomerForPromo.name}</strong>
+                      <strong style={{ fontSize: '15px', color: '#053236' }}>{selectedCustomerForPromo.name}</strong>
                       {selectedCustomerForPromo.role === 'vip' && (
-                        <span className="admin-badge" style={{ background: '#faf7f2', color: '#b89352', border: '1px solid #e6d8be', fontSize: '10.5px' }}>
+                        <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontSize: '10.5px' }}>
                           <i className="fa-solid fa-gem"></i> VIP Gold
                         </span>
                       )}
@@ -12903,15 +12903,15 @@ export default function AdminDashboard({
 
                 <div style={{ textAlign: 'right' }}>
                   <span style={{ fontSize: '11px', color: '#64748b', display: 'block', fontWeight: 600 }}>WALLET BALANCE</span>
-                  <strong style={{ fontSize: '16px', color: '#b89352' }}>₹{(selectedCustomerForPromo.walletBalance ?? 100).toLocaleString()}</strong>
+                  <strong style={{ fontSize: '16px', color: '#0b4f54' }}>₹{(selectedCustomerForPromo.walletBalance ?? 100).toLocaleString()}</strong>
                 </div>
               </div>
 
               {/* SECTION 1: Active Assigned Promo Codes */}
               <div style={{ marginBottom: '24px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '10px' }}>
-                  <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#0f172a', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                    <i className="fa-solid fa-tags" style={{ color: '#b89352', marginRight: '6px' }}></i>
+                  <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#053236', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                    <i className="fa-solid fa-tags" style={{ color: '#0b4f54', marginRight: '6px' }}></i>
                     Assigned Promo Codes ({
                       coupons.filter(
                         (c) =>
@@ -12961,9 +12961,9 @@ export default function AdminDashboard({
                             justifyContent: 'space-between',
                             padding: '12px 16px',
                             background: cp.active ? '#ffffff' : '#f8fafc',
-                            border: `1px solid ${cp.active ? '#e6d8be' : '#e2e8f0'}`,
+                            border: `1px solid ${cp.active ? '#F3DFE2' : '#e2e8f0'}`,
                             borderRadius: '12px',
-                            boxShadow: cp.active ? '0 2px 8px rgba(184, 147, 82, 0.05)' : 'none',
+                            boxShadow: cp.active ? '0 2px 8px rgba(11, 79, 84, 0.05)' : 'none',
                             opacity: cp.active ? 1 : 0.75
                           }}
                         >
@@ -12973,18 +12973,18 @@ export default function AdminDashboard({
                                 fontFamily: 'monospace',
                                 letterSpacing: '1px',
                                 fontSize: '14px',
-                                color: '#b89352',
-                                background: 'rgba(184, 147, 82, 0.08)',
+                                color: '#0b4f54',
+                                background: 'rgba(11, 79, 84, 0.08)',
                                 padding: '6px 10px',
                                 borderRadius: '8px',
-                                border: '1px solid #e6d8be'
+                                border: '1px solid #F3DFE2'
                               }}
                             >
                               {cp.code}
                             </strong>
                             <div>
                               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                                <strong style={{ color: '#0f172a', fontSize: '13px' }}>
+                                <strong style={{ color: '#053236', fontSize: '13px' }}>
                                   {cp.type === 'percentage' ? `${cp.value}% OFF` : `₹${cp.value} FLAT OFF`}
                                 </strong>
                                 <span className={`admin-badge ${cp.active ? 'active' : 'draft'}`} style={{ fontSize: '10.5px' }}>
@@ -13034,7 +13034,7 @@ export default function AdminDashboard({
                 }}
               >
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '14px' }}>
-                  <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#0f172a', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                  <h4 style={{ margin: 0, fontSize: '13.5px', fontWeight: 800, color: '#053236', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
                     <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#d97706', marginRight: '6px' }}></i>
                     Issue New Promo Code to {selectedCustomerForPromo.name}
                   </h4>
@@ -13062,7 +13062,7 @@ export default function AdminDashboard({
                           setCustomerPromoFormData({ ...customerPromoFormData, code: e.target.value.toUpperCase().replace(/\s+/g, '') })
                         }
                         placeholder="e.g. PRIYA20"
-                        style={{ fontFamily: 'monospace', fontWeight: 800, letterSpacing: '0.8px', color: '#b89352' }}
+                        style={{ fontFamily: 'monospace', fontWeight: 800, letterSpacing: '0.8px', color: '#0b4f54' }}
                       />
                     </div>
 
@@ -13122,7 +13122,7 @@ export default function AdminDashboard({
                       type="submit"
                       className="admin-btn-primary"
                       style={{
-                        background: 'linear-gradient(135deg, #b89352 0%, #9f793e 100%)',
+                        background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)',
                         display: 'flex',
                         alignItems: 'center',
                         gap: '8px'
@@ -13248,7 +13248,7 @@ export default function AdminDashboard({
                 <div className="admin-form-group" style={{ marginBottom: '16px' }}>
                   <label>FontAwesome Icon Class</label>
                   <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-                    <div style={{ width: '40px', height: '40px', background: '#faf7f2', border: '1px solid #e6d8be', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#b89352', fontSize: '18px', flexShrink: 0 }}>
+                    <div style={{ width: '40px', height: '40px', background: '#FAF9F6', border: '1px solid #F3DFE2', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0b4f54', fontSize: '18px', flexShrink: 0 }}>
                       <i className={categoryFormData.icon || 'fa-solid fa-gift'}></i>
                     </div>
                     <input
@@ -13262,12 +13262,12 @@ export default function AdminDashboard({
                   </div>
                   <div style={{ fontSize: '11.5px', color: '#64748b', marginTop: '6px' }}>
                     Quick presets:
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-gift' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '6px', fontSize: '11.5px' }}>Gift</button> ·
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-mug-hot' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Mug</button> ·
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-shirt' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Shirt</button> ·
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-gem' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Acrylic</button> ·
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-tree' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Wood</button> ·
-                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-key' })} style={{ background: 'none', border: 'none', color: '#b89352', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Keychain</button>
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-gift' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '6px', fontSize: '11.5px' }}>Gift</button> ·
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-mug-hot' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Mug</button> ·
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-shirt' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Shirt</button> ·
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-gem' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Acrylic</button> ·
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-tree' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Wood</button> ·
+                    <button type="button" onClick={() => setCategoryFormData({ ...categoryFormData, icon: 'fa-solid fa-key' })} style={{ background: 'none', border: 'none', color: '#0b4f54', cursor: 'pointer', marginLeft: '4px', fontSize: '11.5px' }}>Keychain</button>
                   </div>
                 </div>
 
@@ -13293,7 +13293,7 @@ export default function AdminDashboard({
                       />
                     </div>
                     <div style={{ flex: 1, fontSize: '12px', color: '#475569' }}>
-                      <div style={{ fontWeight: 700, color: '#0f172a', marginBottom: '2px' }}>
+                      <div style={{ fontWeight: 700, color: '#053236', marginBottom: '2px' }}>
                         {categoryFormData.name ? `${categoryFormData.name} Cover` : 'Category Cover Image'}
                       </div>
                       <div style={{ fontSize: '11px', color: '#64748b' }}>
@@ -13357,15 +13357,15 @@ export default function AdminDashboard({
                           alignItems: 'center',
                           justifyContent: 'center',
                           padding: '16px',
-                          border: '1.5px dashed #b89352',
+                          border: '1.5px dashed #0b4f54',
                           borderRadius: '10px',
-                          background: '#faf7f2',
+                          background: '#FAF9F6',
                           cursor: 'pointer',
                           textAlign: 'center'
                         }}
                       >
-                        <i className="fa-solid fa-cloud-arrow-up" style={{ fontSize: '20px', color: '#b89352', marginBottom: '6px' }}></i>
-                        <span style={{ fontSize: '13px', fontWeight: '700', color: '#0f172a' }}>
+                        <i className="fa-solid fa-cloud-arrow-up" style={{ fontSize: '20px', color: '#0b4f54', marginBottom: '6px' }}></i>
+                        <span style={{ fontSize: '13px', fontWeight: '700', color: '#053236' }}>
                           Choose a photo for this category
                         </span>
                         <span style={{ fontSize: '11px', color: '#64748b', marginTop: '2px' }}>
@@ -13603,7 +13603,7 @@ export default function AdminDashboard({
                     width: '56px',
                     height: '56px',
                     borderRadius: '50%',
-                    background: inspectedCustomer.role === 'admin' ? 'linear-gradient(135deg, #f59e0b, #d97706)' : inspectedCustomer.role === 'vip' ? 'linear-gradient(135deg, #b89352, #9f793e)' : '#cbd5e1',
+                    background: inspectedCustomer.role === 'admin' ? 'linear-gradient(135deg, #f59e0b, #d97706)' : inspectedCustomer.role === 'vip' ? 'linear-gradient(135deg, #0b4f54, #0b4f54)' : '#cbd5e1',
                     color: '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
@@ -13622,13 +13622,13 @@ export default function AdminDashboard({
                 </div>
                 <div style={{ flex: 1 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-                    <h3 style={{ margin: 0, fontSize: '18px', fontWeight: 800, color: '#0f172a' }}>{inspectedCustomer.name}</h3>
+                    <h3 style={{ margin: 0, fontSize: '18px', fontWeight: 800, color: '#053236' }}>{inspectedCustomer.name}</h3>
                     {inspectedCustomer.role === 'admin' ? (
                       <span className="admin-badge" style={{ background: '#fef3c7', color: '#b45309', fontSize: '11px' }}>Admin</span>
                     ) : inspectedCustomer.role === 'staff' || inspectedCustomer.role === 'coworker' ? (
                       <span className="admin-badge" style={{ background: '#eff6ff', color: '#2563eb', fontSize: '11px' }}><i className="fa-solid fa-user-tie"></i> Co-worker / Staff</span>
                     ) : inspectedCustomer.role === 'vip' ? (
-                      <span className="admin-badge" style={{ background: '#faf7f2', color: '#b89352', fontSize: '11px' }}><i className="fa-solid fa-gem"></i> VIP Gold</span>
+                      <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', fontSize: '11px' }}><i className="fa-solid fa-gem"></i> VIP Gold</span>
                     ) : (
                       <span className="admin-badge active" style={{ fontSize: '11px' }}>Customer</span>
                     )}
@@ -13651,7 +13651,7 @@ export default function AdminDashboard({
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '10px', marginBottom: '18px' }}>
                 <div style={{ padding: '12px', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '10px', textAlign: 'center' }}>
                   <span style={{ fontSize: '11px', color: '#64748b', display: 'block', fontWeight: 700 }}>ORDERS</span>
-                  <strong style={{ fontSize: '18px', color: '#0f172a' }}>{inspectedCustomer.ordersCount || customerOrders.length || 0}</strong>
+                  <strong style={{ fontSize: '18px', color: '#053236' }}>{inspectedCustomer.ordersCount || customerOrders.length || 0}</strong>
                 </div>
                 <div style={{ padding: '12px', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '10px', textAlign: 'center' }}>
                   <span style={{ fontSize: '11px', color: '#64748b', display: 'block', fontWeight: 700 }}>SPEND</span>
@@ -13659,7 +13659,7 @@ export default function AdminDashboard({
                 </div>
                 <div style={{ padding: '12px', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '10px', textAlign: 'center' }}>
                   <span style={{ fontSize: '11px', color: '#64748b', display: 'block', fontWeight: 700 }}>WALLET</span>
-                  <strong style={{ fontSize: '18px', color: '#b89352' }}>₹{(inspectedCustomer.walletBalance ?? 100).toLocaleString()}</strong>
+                  <strong style={{ fontSize: '18px', color: '#0b4f54' }}>₹{(inspectedCustomer.walletBalance ?? 100).toLocaleString()}</strong>
                 </div>
                 <div style={{ padding: '12px', background: '#ffffff', border: '1px solid #e2e8f0', borderRadius: '10px', textAlign: 'center' }}>
                   <span style={{ fontSize: '11px', color: '#64748b', display: 'block', fontWeight: 700 }}>AUTH</span>
@@ -13722,9 +13722,9 @@ export default function AdminDashboard({
                     display: 'flex',
                     alignItems: 'center',
                     gap: '6px',
-                    background: '#faf7f2',
-                    color: '#b89352',
-                    borderColor: '#e6d8be',
+                    background: '#FAF9F6',
+                    color: '#0b4f54',
+                    borderColor: '#F3DFE2',
                     fontWeight: 700
                   }}
                 >
@@ -13735,8 +13735,8 @@ export default function AdminDashboard({
               {/* Personalized Promo Codes Section */}
               <div style={{ marginBottom: '22px' }}>
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-                  <h4 style={{ margin: 0, fontSize: '14px', fontWeight: 700, color: '#0f172a' }}>
-                    <i className="fa-solid fa-ticket" style={{ color: '#b89352', marginRight: '6px' }}></i>
+                  <h4 style={{ margin: 0, fontSize: '14px', fontWeight: 700, color: '#053236' }}>
+                    <i className="fa-solid fa-ticket" style={{ color: '#0b4f54', marginRight: '6px' }}></i>
                     Personalized Promo Codes
                   </h4>
                   <button
@@ -13771,7 +13771,7 @@ export default function AdminDashboard({
                             setInspectedCustomer(null);
                             handleOpenCustomerPromo(cust);
                           }}
-                          style={{ background: 'none', border: 'none', color: '#b89352', fontWeight: 700, cursor: 'pointer', fontSize: '12px' }}
+                          style={{ background: 'none', border: 'none', color: '#0b4f54', fontWeight: 700, cursor: 'pointer', fontSize: '12px' }}
                         >
                           + Give Promo Code
                         </button>
@@ -13790,15 +13790,15 @@ export default function AdminDashboard({
                             justifyContent: 'space-between',
                             padding: '8px 12px',
                             background: '#ffffff',
-                            border: '1px solid #e6d8be',
+                            border: '1px solid #F3DFE2',
                             borderRadius: '8px'
                           }}
                         >
                           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                            <strong style={{ fontFamily: 'monospace', color: '#b89352', background: '#faf7f2', padding: '3px 8px', borderRadius: '6px', fontSize: '12.5px' }}>
+                            <strong style={{ fontFamily: 'monospace', color: '#0b4f54', background: '#FAF9F6', padding: '3px 8px', borderRadius: '6px', fontSize: '12.5px' }}>
                               {cp.code}
                             </strong>
-                            <span style={{ fontSize: '12px', fontWeight: 700, color: '#0f172a' }}>
+                            <span style={{ fontSize: '12px', fontWeight: 700, color: '#053236' }}>
                               {cp.type === 'percentage' ? `${cp.value}% OFF` : `₹${cp.value} FLAT`}
                             </span>
                             {cp.minOrder > 0 && (
@@ -13828,8 +13828,8 @@ export default function AdminDashboard({
 
               {/* Order History Table */}
               <div>
-                <h4 style={{ margin: '0 0 10px 0', fontSize: '14px', fontWeight: 700, color: '#0f172a' }}>
-                  <i className="fa-solid fa-box-open" style={{ color: '#b89352', marginRight: '6px' }}></i> Store Orders Placed ({customerOrders.length})
+                <h4 style={{ margin: '0 0 10px 0', fontSize: '14px', fontWeight: 700, color: '#053236' }}>
+                  <i className="fa-solid fa-box-open" style={{ color: '#0b4f54', marginRight: '6px' }}></i> Store Orders Placed ({customerOrders.length})
                 </h4>
                 {customerOrders.length === 0 ? (
                   <div style={{ padding: '24px', background: '#f8fafc', borderRadius: '10px', textAlign: 'center', color: '#64748b', fontSize: '13px' }}>
@@ -13888,7 +13888,7 @@ export default function AdminDashboard({
               <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: '#fee2e2', color: '#dc2626', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 14px auto', fontSize: '20px' }}>
                 <i className="fa-solid fa-trash-can"></i>
               </div>
-              <h4 style={{ margin: '0 0 8px 0', fontSize: '16px', color: '#0f172a' }}>
+              <h4 style={{ margin: '0 0 8px 0', fontSize: '16px', color: '#053236' }}>
                 Are you sure you want to delete {customerToDelete.name}?
               </h4>
               <p style={{ margin: 0, fontSize: '13px', color: '#64748b', lineHeight: 1.5 }}>

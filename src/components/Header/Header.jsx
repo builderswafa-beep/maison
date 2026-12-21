@@ -54,16 +54,9 @@ export default function Header({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
-  // Lock body scroll when mobile menu is open
+  // Keep sticky header visible when mobile menu opens (avoid body overflow:hidden breaking sticky)
   useEffect(() => {
-    if (isMobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => {
-      document.body.style.overflow = '';
-    };
+    document.body.style.overflow = '';
   }, [isMobileMenuOpen]);
 
   const handleMobileMegaToggle = (key) => {
@@ -469,7 +462,7 @@ export default function Header({
                       padding: '10px 8px',
                       fontWeight: 600,
                       fontSize: '13px',
-                      color: '#1e293b',
+                      color: '#053236',
                       display: 'inline-flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -480,7 +473,7 @@ export default function Header({
                       if (onOpenAuth) onOpenAuth('login');
                     }}
                   >
-                    <i className="fa-solid fa-arrow-right-to-bracket" style={{ color: '#b89352' }}></i>
+                    <i className="fa-solid fa-arrow-right-to-bracket" style={{ color: '#0b4f54' }}></i>
                     <span>Sign In</span>
                   </button>
                   <button
@@ -491,7 +484,7 @@ export default function Header({
                       textAlign: 'center',
                       cursor: 'pointer',
                       border: 'none',
-                      background: 'linear-gradient(135deg, #b89352 0%, #9f793e 100%)',
+                      background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)',
                       color: '#ffffff',
                       borderRadius: '8px',
                       padding: '10px 8px',
@@ -516,7 +509,13 @@ export default function Header({
 
             {/* Dynamic Navigation Tabs (Admin Configurable) */}
             {(headerContent?.navItems || DEFAULT_HEADER_NAV_ITEMS)
-              .filter((item) => item.visible !== false)
+              .filter((item) => {
+                if (item.visible === false) return false;
+                const lbl = (item.label || '').trim().toLowerCase();
+                if (item.id === 'nav_shop' || item.id === 'nav_corporate') return false;
+                if (lbl === 'hampers' || lbl === 'corporate hampers') return false;
+                return true;
+              })
               .map((item) => {
                 if (item.type === 'dropdown-occasion') {
                   const occasionSections = headerContent?.occasionMenu?.sections || DEFAULT_OCCASION_MENU_DATA.sections;

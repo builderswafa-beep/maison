@@ -149,7 +149,7 @@ export default function OccasionsCmsTab({
       <div className="admin-page-header">
         <div>
           <h1>
-            <i className="fa-solid fa-gem" style={{ color: '#b89352' }}></i> Occasions CMS &amp; Detail Pages
+            <i className="fa-solid fa-gem" style={{ color: '#0b4f54' }}></i> Occasions CMS &amp; Detail Pages
           </h1>
           <p className="admin-page-subtitle">
             Configure and edit occasion detail pages (Hero, Filter Pills, Popular Gifts, Mid Hamper Banner, Gifts for Him/Her, Why Choose Us, Reviews, and Newsletter) and feature any occasion on the Homepage.
@@ -179,7 +179,7 @@ export default function OccasionsCmsTab({
             onClick={handleSaveOccasionContent}
             disabled={isOccasionSaving}
             style={{
-              background: 'linear-gradient(135deg, #b89352 0%, #b89352 100%)',
+              background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)',
               color: '#ffffff',
               display: 'flex',
               alignItems: 'center',
@@ -272,7 +272,7 @@ export default function OccasionsCmsTab({
           className={`admin-cms-subtab-btn ${subTab === 'hero' ? 'active' : ''}`}
           onClick={() => setSubTab('hero')}
         >
-          <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#b89352' }}></i> 1. Hero &amp; Quote Banner
+          <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#0b4f54' }}></i> 1. Hero &amp; Quote Banner
         </button>
         <button
           type="button"
@@ -293,7 +293,7 @@ export default function OccasionsCmsTab({
           className={`admin-cms-subtab-btn ${subTab === 'midbanner' ? 'active' : ''}`}
           onClick={() => setSubTab('midbanner')}
         >
-          <i className="fa-solid fa-gift" style={{ color: '#b89352' }}></i> 4. Mid Hamper Banner
+          <i className="fa-solid fa-gift" style={{ color: '#0b4f54' }}></i> 4. Mid Hamper Banner
         </button>
         <button
           type="button"
@@ -307,7 +307,7 @@ export default function OccasionsCmsTab({
           className={`admin-cms-subtab-btn ${subTab === 'her' ? 'active' : ''}`}
           onClick={() => setSubTab('her')}
         >
-          <i className="fa-solid fa-person-dress" style={{ color: '#9f793e' }}></i> 6. Gifts for Her
+          <i className="fa-solid fa-person-dress" style={{ color: '#0b4f54' }}></i> 6. Gifts for Her
         </button>
         <button
           type="button"
@@ -341,10 +341,10 @@ export default function OccasionsCmsTab({
 
       {/* ── 4. REUSABLE INLINE MEDIA LIBRARY ASSET PICKER ────────────────── */}
       {activeMediaTarget && (
-        <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', border: '2px solid #b89352', marginBottom: '20px' }}>
+        <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', border: '2px solid #0b4f54', marginBottom: '20px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
-            <div style={{ fontWeight: 800, color: '#0f172a', fontSize: '13.5px' }}>
-              <i className="fa-solid fa-photo-film" style={{ color: '#b89352' }}></i> Choose Image from Studio Media Library ({mediaAssets.length} assets):
+            <div style={{ fontWeight: 800, color: '#053236', fontSize: '13.5px' }}>
+              <i className="fa-solid fa-photo-film" style={{ color: '#0b4f54' }}></i> Choose Image from Studio Media Library ({mediaAssets.length} assets):
             </div>
             <button
               type="button"
@@ -451,7 +451,7 @@ export default function OccasionsCmsTab({
 
           {/* Hero Visual Image */}
           <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', border: '1px solid #e2e8f0', marginBottom: '20px' }}>
-            <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#1e293b', marginBottom: '10px' }}>
+            <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#053236', marginBottom: '10px' }}>
               Hero Visual Graphic Image (Displayed in floating quote card)
             </div>
             <div style={{ display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
@@ -483,7 +483,7 @@ export default function OccasionsCmsTab({
           </div>
 
           {/* 3 Hero Feature Pills */}
-          <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#1e293b', marginBottom: '10px' }}>
+          <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#053236', marginBottom: '10px' }}>
             3 Hero Feature Pills
           </div>
           <div className="admin-form-grid">
@@ -855,7 +855,7 @@ export default function OccasionsCmsTab({
 
           {/* Center Hamper Image */}
           <div style={{ background: '#f8fafc', padding: '16px', borderRadius: '12px', border: '1px solid #e2e8f0', marginBottom: '20px' }}>
-            <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#1e293b', marginBottom: '10px' }}>
+            <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#053236', marginBottom: '10px' }}>
               Hamper Center Graphic Image
             </div>
             <div style={{ display: 'flex', gap: '16px', alignItems: 'center', flexWrap: 'wrap' }}>
@@ -887,7 +887,7 @@ export default function OccasionsCmsTab({
           </div>
 
           {/* 4 Feature Pills on the Right */}
-          <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#1e293b', marginBottom: '10px' }}>
+          <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#053236', marginBottom: '10px' }}>
             4 Hamper Right Feature Pills
           </div>
           <div className="admin-form-grid">
@@ -1386,7 +1386,7 @@ export default function OccasionsCmsTab({
                       onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80'; }}
                     />
                     <div>
-                      <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#0f172a' }}>{rev.name}</div>
+                      <div style={{ fontWeight: 800, fontSize: '13.5px', color: '#053236' }}>{rev.name}</div>
                       <div style={{ fontSize: '11.5px', color: '#64748b' }}>{rev.city}</div>
                     </div>
                   </div>
@@ -1592,7 +1592,7 @@ export default function OccasionsCmsTab({
           <div className="admin-modal-dialog" onClick={(e) => e.stopPropagation()} style={{ maxWidth: '520px' }}>
             <div className="admin-modal-header">
               <h3>
-                <i className="fa-solid fa-sparkles" style={{ color: '#b89352' }}></i> Create New Occasion Page
+                <i className="fa-solid fa-wand-magic-sparkles" style={{ color: '#0b4f54' }}></i> Create New Occasion Page
               </h3>
               <button
                 type="button"
@@ -1679,7 +1679,7 @@ export default function OccasionsCmsTab({
                   <button
                     type="submit"
                     className="admin-btn-primary"
-                    style={{ background: 'linear-gradient(135deg, #b89352 0%, #b89352 100%)', color: '#ffffff' }}
+                    style={{ background: 'linear-gradient(135deg, #0b4f54 0%, #0b4f54 100%)', color: '#ffffff' }}
                   >
                     <i className="fa-solid fa-plus"></i> Create Occasion
                   </button>

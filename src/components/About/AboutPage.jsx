@@ -132,7 +132,7 @@ export default function AboutPage({
             <div className="about-story-grid">
               <div className="about-story-content">
                 <span className="about-section-badge">
-                  <i className="fa-solid fa-sparkles"></i> {story.badge || 'Our Journey'}
+                  <i className="fa-solid fa-wand-magic-sparkles"></i> {story.badge || 'Our Journey'}
                 </span>
                 <h2>
                   {story.title} <span>{story.highlightTitle}</span>

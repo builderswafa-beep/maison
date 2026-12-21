@@ -44,7 +44,7 @@
 /* Header */
 .account-modal-header {
   padding: 24px 28px;
-  background: linear-gradient(135deg, #17203b 0%, #1c1917 100%);
+  background: linear-gradient(135deg, #053236 0%, #053236 100%);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -61,14 +61,14 @@
   width: 52px;
   height: 52px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #b89352 0%, #1c1917 100%);
+  background: linear-gradient(135deg, #0b4f54 0%, #053236 100%);
   color: #ffffff;
   font-size: 1.3rem;
   font-weight: 800;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 14px rgba(184, 147, 82, 0.4);
+  box-shadow: 0 4px 14px rgba(11, 79, 84, 0.4);
 }
 
 .account-user-meta h2 {
@@ -106,8 +106,8 @@
 /* Nav Tabs Bar */
 .account-tabs-bar {
   display: flex;
-  border-bottom: 1px solid #f6f1e8;
-  background: #faf8f5;
+  border-bottom: 1px solid #F3DFE2;
+  background: #FAF9F6;
   padding: 0 20px;
 }
 
@@ -127,12 +127,12 @@
 }
 
 .account-tab-btn:hover {
-  color: #b89352;
+  color: #0b4f54;
 }
 
 .account-tab-btn.active {
-  color: #b89352;
-  border-bottom-color: #b89352;
+  color: #0b4f54;
+  border-bottom-color: #0b4f54;
   background: #ffffff;
 }
 
@@ -164,7 +164,7 @@
 .account-label {
   font-size: 0.84rem;
   font-weight: 700;
-  color: #121a2f;
+  color: #053236;
 }
 
 .account-input {
@@ -178,12 +178,12 @@
 }
 
 .account-input:focus {
-  border-color: #b89352;
-  box-shadow: 0 0 0 3px rgba(184, 147, 82, 0.1);
+  border-color: #0b4f54;
+  box-shadow: 0 0 0 3px rgba(11, 79, 84, 0.1);
 }
 
 .account-save-btn {
-  background: linear-gradient(135deg, #b89352 0%, #1c1917 100%);
+  background: linear-gradient(135deg, #0b4f54 0%, #053236 100%);
   color: #ffffff;
   padding: 12px 28px;
   border-radius: 999px;
@@ -191,13 +191,13 @@
   font-size: 0.92rem;
   border: none;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(184, 147, 82, 0.3);
+  box-shadow: 0 4px 14px rgba(11, 79, 84, 0.3);
   transition: all 0.2s ease;
 }
 
 .account-save-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(184, 147, 82, 0.4);
+  box-shadow: 0 6px 18px rgba(11, 79, 84, 0.4);
 }
 
 /* Orders List */
@@ -208,7 +208,7 @@
 }
 
 .account-order-card {
-  border: 1px solid #f6f1e8;
+  border: 1px solid #F3DFE2;
   border-radius: 18px;
   padding: 18px;
   background: #ffffff;
@@ -216,7 +216,7 @@
 }
 
 .account-order-card:hover {
-  border-color: #e6d8be;
+  border-color: #F3DFE2;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
 }
 
@@ -231,7 +231,7 @@
 
 .account-order-id {
   font-weight: 800;
-  color: #121a2f;
+  color: #053236;
   font-size: 0.95rem;
 }
 
@@ -273,15 +273,15 @@
 .account-order-total {
   font-size: 1.05rem;
   font-weight: 800;
-  color: #b89352;
+  color: #0b4f54;
 }
 
 /* Addresses */
 .account-address-card {
-  border: 1.5px solid #e6d8be;
+  border: 1.5px solid #F3DFE2;
   border-radius: 18px;
   padding: 18px;
-  background: #faf8f5;
+  background: #FAF9F6;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
@@ -290,7 +290,7 @@
 
 .account-address-tag {
   display: inline-block;
-  background: #b89352;
+  background: #0b4f54;
   color: #ffffff;
   font-size: 0.72rem;
   font-weight: 700;
@@ -303,7 +303,7 @@
 .account-address-details strong {
   display: block;
   font-size: 0.95rem;
-  color: #121a2f;
+  color: #053236;
   margin-bottom: 4px;
 }
 
@@ -317,8 +317,8 @@
 /* Logout row */
 .account-footer-bar {
   padding: 16px 28px;
-  border-top: 1px solid #f6f1e8;
-  background: #faf8f5;
+  border-top: 1px solid #F3DFE2;
+  background: #FAF9F6;
   display: flex;
   align-items: center;
   justify-content: space-between;

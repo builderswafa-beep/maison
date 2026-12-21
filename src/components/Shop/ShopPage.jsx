@@ -953,7 +953,7 @@ export default function ShopPage({
         {availableSubcategories.length > 0 && (
           <div className="shop-subcategory-strip" style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '1.2rem', alignItems: 'center', background: '#f8fafc', padding: '10px 16px', borderRadius: '14px', border: '1px solid #e2e8f0' }} role="region" aria-label="Subcategory Selection">
             <span style={{ fontSize: '0.84rem', fontWeight: 700, color: '#64748b', display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <i className="fa-solid fa-filter" style={{ color: '#b89352' }}></i> Subcategory:
+              <i className="fa-solid fa-filter" style={{ color: '#0b4f54' }}></i> Subcategory:
             </span>
             <button
               type="button"
@@ -962,14 +962,14 @@ export default function ShopPage({
                 padding: '5px 14px',
                 borderRadius: '20px',
                 border: '1px solid',
-                borderColor: selectedSubCategory === 'all' ? '#b89352' : '#cbd5e1',
-                background: selectedSubCategory === 'all' ? '#b89352' : '#ffffff',
+                borderColor: selectedSubCategory === 'all' ? '#0b4f54' : '#cbd5e1',
+                background: selectedSubCategory === 'all' ? '#0b4f54' : '#ffffff',
                 color: selectedSubCategory === 'all' ? '#ffffff' : '#334155',
                 fontSize: '0.82rem',
                 fontWeight: 700,
                 cursor: 'pointer',
                 transition: 'all 0.2s',
-                boxShadow: selectedSubCategory === 'all' ? '0 2px 8px rgba(184, 147, 82, 0.25)' : 'none'
+                boxShadow: selectedSubCategory === 'all' ? '0 2px 8px rgba(11, 79, 84, 0.25)' : 'none'
               }}
               onClick={() => setSelectedSubCategory('all')}
             >
@@ -986,14 +986,14 @@ export default function ShopPage({
                     padding: '5px 14px',
                     borderRadius: '20px',
                     border: '1px solid',
-                    borderColor: isSubActive ? '#b89352' : '#cbd5e1',
-                    background: isSubActive ? '#b89352' : '#ffffff',
+                    borderColor: isSubActive ? '#0b4f54' : '#cbd5e1',
+                    background: isSubActive ? '#0b4f54' : '#ffffff',
                     color: isSubActive ? '#ffffff' : '#334155',
                     fontSize: '0.82rem',
                     fontWeight: 700,
                     cursor: 'pointer',
                     transition: 'all 0.2s',
-                    boxShadow: isSubActive ? '0 2px 8px rgba(184, 147, 82, 0.25)' : 'none'
+                    boxShadow: isSubActive ? '0 2px 8px rgba(11, 79, 84, 0.25)' : 'none'
                   }}
                   onClick={() => setSelectedSubCategory(sub)}
                 >
@@ -1121,7 +1121,7 @@ export default function ShopPage({
           >
             <div className="shop-filter-header">
               <h3>
-                <i className="fa-solid fa-filter" style={{ color: '#b89352' }}></i> Refine Gifts
+                <i className="fa-solid fa-filter" style={{ color: '#0b4f54' }}></i> Refine Gifts
               </h3>
               <div className="shop-filter-header-actions">
                 <button
@@ -1625,7 +1625,7 @@ export default function ShopPage({
                     left: '50%',
                     transform: 'translateX(-50%)',
                     background: 'rgba(15, 23, 42, 0.85)',
-                    color: '#d4af37',
+                    color: '#0b4f54',
                     padding: '8px 16px',
                     borderRadius: '8px',
                     fontFamily: 'serif',
@@ -1633,7 +1633,7 @@ export default function ShopPage({
                     letterSpacing: '2px',
                     textTransform: 'uppercase',
                     boxShadow: '0 8px 24px rgba(0,0,0,0.4)',
-                    border: '1px solid rgba(212, 175, 55, 0.4)',
+                    border: '1px solid rgba(11, 79, 84, 0.4)',
                     backdropFilter: 'blur(6px)',
                     whiteSpace: 'nowrap',
                     maxWidth: '85%',
@@ -1744,7 +1744,7 @@ export default function ShopPage({
               {/* Assurance list */}
               <div style={{ display: 'flex', gap: '16px', marginTop: '20px', paddingTop: '16px', borderTop: '1px solid #f1f5f9' }}>
                 <div style={{ fontSize: '12px', color: '#64748b', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <i className="fa-solid fa-shield-heart" style={{ color: '#b89352' }}></i> Shatterproof Packing
+                  <i className="fa-solid fa-shield-heart" style={{ color: '#0b4f54' }}></i> Shatterproof Packing
                 </div>
                 <div style={{ fontSize: '12px', color: '#64748b', display: 'flex', alignItems: 'center', gap: '6px' }}>
                   <i className="fa-solid fa-truck" style={{ color: '#16a34a' }}></i> Fast Dispatch

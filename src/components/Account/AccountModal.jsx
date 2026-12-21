@@ -202,7 +202,7 @@ export default function AccountModal({
               {displayOrders.length === 0 ? (
                 <div style={{ textAlign: 'center', padding: '40px 16px', color: '#64748b' }}>
                   <i className="fa-solid fa-box-open" style={{ fontSize: '36px', color: '#cbd5e1', marginBottom: '12px', display: 'block' }}></i>
-                  <h4 style={{ margin: '0 0 6px 0', fontSize: '15px', color: '#1e293b', fontWeight: 700 }}>No Orders Placed Yet</h4>
+                  <h4 style={{ margin: '0 0 6px 0', fontSize: '15px', color: '#053236', fontWeight: 700 }}>No Orders Placed Yet</h4>
                   <p style={{ margin: 0, fontSize: '13px' }}>Your completed gift purchases and tracking updates will appear here.</p>
                 </div>
               ) : (
@@ -261,8 +261,8 @@ export default function AccountModal({
                   type="button"
                   style={{
                     background: 'transparent',
-                    border: '1px solid #e6d8be',
-                    color: '#b89352',
+                    border: '1px solid #F3DFE2',
+                    color: '#0b4f54',
                     padding: '6px 14px',
                     borderRadius: '8px',
                     fontSize: '0.8rem',
@@ -314,7 +314,7 @@ export default function AccountModal({
               style={{
                 background: 'transparent',
                 border: 'none',
-                color: '#b89352',
+                color: '#0b4f54',
                 fontWeight: 700,
                 fontSize: '0.86rem',
                 cursor: 'pointer',

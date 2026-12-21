@@ -203,8 +203,8 @@
 .wp-permalink-slug {
   font-weight: 700;
   color: #1d2327;
-  background: #faf7f2;
-  border: 1px solid #f4ede1;
+  background: #FAF9F6;
+  border: 1px solid #F3DFE2;
   padding: 2px 6px;
   border-radius: 3px;
 }
@@ -490,12 +490,12 @@
 }
 
 .wp-visual-canvas blockquote {
-  border-left: 4px solid #b89352;
-  background: #faf7f2;
+  border-left: 4px solid #0b4f54;
+  background: #FAF9F6;
   padding: 12px 18px;
   margin: 1.5em 0;
   font-style: italic;
-  color: #1e293b;
+  color: #053236;
 }
 
 .wp-visual-canvas ul,
@@ -518,7 +518,7 @@
   font-family: Consolas, Monaco, "Courier New", monospace;
   font-size: 13px;
   line-height: 1.6;
-  color: #1e293b;
+  color: #053236;
   background: #fafafa;
   border: none;
   outline: none;

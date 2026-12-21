@@ -216,7 +216,7 @@ export default function PlacesToVisitPage({ onNavigate = () => {} }) {
           {filteredPlaces.length === 0 ? (
             <div style={{ textAlign: 'center', padding: '60px 20px', background: '#ffffff', borderRadius: '16px' }}>
               <i className="fa-solid fa-map-location-dot" style={{ fontSize: '42px', color: '#cbd5e1', marginBottom: '14px' }}></i>
-              <h3 style={{ fontSize: '18px', fontWeight: 800, color: '#0f172a' }}>No Tourist Spots Found</h3>
+              <h3 style={{ fontSize: '18px', fontWeight: 800, color: '#053236' }}>No Tourist Spots Found</h3>
               <p style={{ color: '#64748b', fontSize: '14px' }}>Try searching another keyword or choose another category filter.</p>
               <button
                 type="button"
@@ -325,7 +325,7 @@ export default function PlacesToVisitPage({ onNavigate = () => {} }) {
               5. KASARAGOD TRAVEL TIPS & FAQ ACCORDION
               ══════════════════════════════════════════════════════════════ */}
           <div style={{ marginTop: '70px', background: '#ffffff', borderRadius: '18px', padding: '36px', border: '1px solid #e2e8f0' }}>
-            <h3 style={{ fontSize: '22px', fontWeight: 800, color: '#0f172a', marginBottom: '8px' }}>
+            <h3 style={{ fontSize: '22px', fontWeight: 800, color: '#053236', marginBottom: '8px' }}>
               Frequently Asked Questions About Visiting Kasaragod
             </h3>
             <p style={{ fontSize: '14px', color: '#64748b', marginBottom: '24px' }}>
@@ -343,7 +343,7 @@ export default function PlacesToVisitPage({ onNavigate = () => {} }) {
                     border: '1px solid #e2e8f0'
                   }}
                 >
-                  <h4 style={{ fontSize: '15px', fontWeight: 700, color: '#0f172a', margin: '0 0 6px 0' }}>
+                  <h4 style={{ fontSize: '15px', fontWeight: 700, color: '#053236', margin: '0 0 6px 0' }}>
                     <i className="fa-solid fa-circle-question" style={{ color: '#ff5212', marginRight: '8px' }}></i>
                     {tip.q}
                   </h4>

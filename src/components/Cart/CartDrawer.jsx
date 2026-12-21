@@ -340,8 +340,8 @@ export default function CartDrawer({
                       style={
                         appliedPromo.isExclusive
                           ? {
-                              background: '#faf7f2',
-                              border: '1px solid #e6d8be',
+                              background: '#FAF9F6',
+                              border: '1px solid #F3DFE2',
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'space-between',
@@ -355,7 +355,7 @@ export default function CartDrawer({
                         <span style={{ fontSize: '15px' }}>{appliedPromo.isExclusive ? '✨' : '🏷️'}</span>
                         <div>
                           <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                            <strong style={{ fontSize: '12.5px', color: appliedPromo.isExclusive ? '#b89352' : '#0f172a' }}>
+                            <strong style={{ fontSize: '12.5px', color: appliedPromo.isExclusive ? '#0b4f54' : '#053236' }}>
                               {appliedPromo.code}
                             </strong>
                             {appliedPromo.isExclusive && (
@@ -363,7 +363,7 @@ export default function CartDrawer({
                                 style={{
                                   fontSize: '9.5px',
                                   fontWeight: 800,
-                                  background: '#e6d8be',
+                                  background: '#F3DFE2',
                                   color: '#7a5c2e',
                                   padding: '1px 5px',
                                   borderRadius: '6px',
@@ -431,8 +431,8 @@ export default function CartDrawer({
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                       <div
                         style={{
-                          background: '#faf7f2',
-                          border: '1px solid #e6d8be',
+                          background: '#FAF9F6',
+                          border: '1px solid #F3DFE2',
                           borderRadius: '10px',
                           padding: '10px 12px',
                           display: 'flex',
@@ -443,7 +443,7 @@ export default function CartDrawer({
                           fontWeight: 600
                         }}
                       >
-                        <i className="fa-solid fa-lock" style={{ fontSize: '14px', color: '#b89352' }}></i>
+                        <i className="fa-solid fa-lock" style={{ fontSize: '14px', color: '#0b4f54' }}></i>
                         <span>Sign in required to place and track your order.</span>
                       </div>
                       <button
@@ -486,8 +486,8 @@ export default function CartDrawer({
                 width: '64px',
                 height: '64px',
                 borderRadius: '50%',
-                background: '#faf7f2',
-                color: '#b89352',
+                background: '#FAF9F6',
+                color: '#0b4f54',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -497,7 +497,7 @@ export default function CartDrawer({
             >
               <i className="fa-solid fa-user-lock"></i>
             </div>
-            <h3 style={{ fontSize: '18px', fontWeight: 800, color: '#0f172a', marginBottom: '8px' }}>
+            <h3 style={{ fontSize: '18px', fontWeight: 800, color: '#053236', marginBottom: '8px' }}>
               Sign In Required to Order
             </h3>
             <p style={{ fontSize: '13px', color: '#64748b', lineHeight: 1.5, marginBottom: '22px' }}>
@@ -558,7 +558,7 @@ export default function CartDrawer({
                 <span style={{ color: '#059669', fontSize: '11px', fontWeight: 700 }}>Signed In</span>
               </div>
               <div className="checkout-step-title">
-                <i className="fa-solid fa-location-dot" style={{ color: '#b89352' }}></i>
+                <i className="fa-solid fa-location-dot" style={{ color: '#0b4f54' }}></i>
                 <span>Shipping Address</span>
               </div>
 
@@ -620,7 +620,7 @@ export default function CartDrawer({
               </div>
 
               <div className="checkout-step-title">
-                <i className="fa-solid fa-credit-card" style={{ color: '#b89352' }}></i>
+                <i className="fa-solid fa-credit-card" style={{ color: '#0b4f54' }}></i>
                 <span>Payment Method</span>
               </div>
 

@@ -48,21 +48,9 @@ export default function HomePage({
         <FeaturedCategories content={content?.featuredCategories} categories={categories} onCategoryClick={onCategoryClick} />
       )}
 
-      {/* 4B. Occasion Feature Banner (Engagement Gifts) */}
-      {visibility.occasionBanner !== false && (
-        <OccasionBanner content={content?.occasionBanner} onNavigate={onNavigate} />
-      )}
+      {/* 4B. Occasion Feature Banner (Hidden) */}
 
-      {/* 5. Deals of the Day */}
-      {visibility.dealsOfDay !== false && (
-        <DealsOfTheDay
-          content={content?.dealsOfDay}
-          products={dealsOfDay}
-          onAddToCart={onAddToCart}
-          onAddToWishlist={onAddToWishlist}
-          onProductClick={onProductClick}
-        />
-      )}
+      {/* 5. Deals of the Day (Hidden) */}
 
       {/* 6. Feel-Good Shopping Weekend Discount Banner */}
       {visibility.discountBanner !== false && (

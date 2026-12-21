@@ -28,14 +28,6 @@ export function DiscountBanner({ content = null, onShopClick = () => {} }) {
           {titleMain} <br />
           <span className="discount-title-highlight">
             {titleHighlight}
-            <svg className="discount-brush-stroke" viewBox="0 0 120 16" fill="none">
-              <path
-                d="M4,10 Q60,18 116,4"
-                stroke="#b89352"
-                strokeWidth="3.5"
-                strokeLinecap="round"
-              />
-            </svg>
           </span>
         </h2>
 
@@ -59,14 +51,6 @@ export function DiscountBanner({ content = null, onShopClick = () => {} }) {
             <span className="from-label">from</span>
             <div className="price-val-wrap">
               <span className="price-val">{fromPrice}</span>
-              <svg className="price-underline-doodle" viewBox="0 0 65 10" fill="none">
-                <path
-                  d="M2,6 Q32,10 62,3"
-                  stroke="#b89352"
-                  strokeWidth="2.5"
-                  strokeLinecap="round"
-                />
-              </svg>
             </div>
           </div>
         </div>
@@ -152,7 +136,7 @@ export function Testimonials({ content = null, testimonials = [] }) {
       id: 1,
       theme: 'pink',
       quoteBg: '#fdeef7',
-      quoteColor: '#b89352',
+      quoteColor: '#0b4f54',
       title: 'Great Product Quality',
       text: 'The personalized photo frame we ordered for our anniversary was breathtaking. The colors were vibrant and build quality exceeded our expectations!',
       author: 'Adam Stoung',
@@ -291,7 +275,7 @@ export function Testimonials({ content = null, testimonials = [] }) {
           {items.map((item, idx) => {
             const badgeType = item.badgeType || (idx === 0 ? 'gift' : idx === 1 ? 'bag' : 'heart');
             const quoteBg = item.quoteBg || (idx === 0 ? '#fdeef7' : idx === 1 ? '#ede9fe' : '#fef3c7');
-            const quoteColor = item.quoteColor || (idx === 0 ? '#b89352' : idx === 1 ? '#7c3aed' : '#d97706');
+            const quoteColor = item.quoteColor || (idx === 0 ? '#0b4f54' : idx === 1 ? '#7c3aed' : '#d97706');
 
             return (
               <div key={item.id || idx} className="review-glass-card">

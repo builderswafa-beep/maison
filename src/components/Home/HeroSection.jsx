@@ -48,37 +48,6 @@ const DEFAULT_SLIDES = [
   },
 ];
 
-const HERO_QUICK_CARDS = [
-  {
-    id: 'hq_corp',
-    title: 'Corporate',
-    subtitle: 'Hampers',
-    image: '/assets/images/hamper-corporate.jpg',
-    link: '/category/Corporate%20Hampers',
-  },
-  {
-    id: 'hq_wed',
-    title: 'Wedding &',
-    subtitle: 'Trousseau',
-    image: '/assets/images/hamper-wedding.jpg',
-    link: '/category/Wedding%20%26%20Trousseau',
-  },
-  {
-    id: 'hq_well',
-    title: 'Wellness',
-    subtitle: '& Spa',
-    image: '/assets/images/hamper-wellness.jpg',
-    link: '/category/Wellness%20%26%20Spa',
-  },
-  {
-    id: 'hq_gour',
-    title: 'Gourmet',
-    subtitle: '& Tea',
-    image: '/assets/images/hamper-festive.jpg',
-    link: '/category/Gourmet%20%26%20Tea',
-  },
-];
-
 const DYNAMIC_HIGHLIGHTS = [
   ['Thoughtful Gifting', 'Luxury Hampers', 'Bespoke Keepsakes', 'Signature Curations'],
   ['Gift Boxes', 'Executive Hampers', 'Client Appreciation', 'Branded Curations'],
@@ -245,32 +214,6 @@ export default function HeroSection({ content = null, onNavigate = () => {} }) {
             ))}
           </div>
         )}
-
-        {/* 4 Quick-Access Horizontal Category Cards */}
-        <div className="hero-quick-cards-grid">
-          {HERO_QUICK_CARDS.map((card) => (
-            <button
-              key={card.id}
-              type="button"
-              className="hero-quick-card"
-              onClick={() => onNavigate(card.link)}
-            >
-              <div className="hero-quick-card-text">
-                <h3>
-                  {card.title}
-                  <br />
-                  {card.subtitle}
-                </h3>
-                <span className="hero-quick-card-arrow">
-                  <i className="fa-solid fa-arrow-right"></i>
-                </span>
-              </div>
-              <div className="hero-quick-card-media">
-                <img src={card.image} alt={`${card.title} ${card.subtitle}`} />
-              </div>
-            </button>
-          ))}
-        </div>
       </div>
     </section>
   );

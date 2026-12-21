@@ -1,7 +1,7 @@
 /* ═════════════════════════════════════════════════════════════════════
    USER DASHBOARD STYLES - MAISON DU HAMPER BESPOKE ATELIER
-   Brand Palette: Royal Obsidian (#090314, #1c1917), Royal Jewel Magenta (#1c1917, #b89352),
-   Warm Champagne Gold (#d4af37, #fcd34d), Premium Ivory/Slate (#f8fafc, #0f172a)
+   Brand Palette: Royal Obsidian (#090314, #053236), Royal Jewel Magenta (#053236, #0b4f54),
+   Warm Champagne Gold (#0b4f54, #fcd34d), Premium Ivory/Slate (#f8fafc, #053236)
    ═════════════════════════════════════════════════════════════════════ */
 
 .user-dashboard-wrapper {
@@ -9,7 +9,7 @@
   min-height: calc(100vh - 120px);
   padding: 32px 0 72px 0;
   font-family: inherit;
-  color: #1e293b;
+  color: #053236;
 }
 
 /* Breadcrumb Bar */
@@ -30,11 +30,11 @@
 }
 
 .dashboard-breadcrumb a:hover {
-  color: #1c1917;
+  color: #053236;
 }
 
 .dashboard-breadcrumb .current {
-  color: #1c1917;
+  color: #053236;
   font-weight: 700;
 }
 
@@ -43,7 +43,7 @@
    ═════════════════════════════════════════════════════════════════════ */
 
 .dashboard-hero-banner {
-  background: linear-gradient(135deg, #090314 0%, #1c1917 40%, #1c1917 75%, #1c1917 100%);
+  background: linear-gradient(135deg, #090314 0%, #053236 40%, #053236 75%, #053236 100%);
   border: 1px solid rgba(249, 178, 40, 0.25);
   border-radius: 26px;
   padding: 36px 42px;
@@ -52,7 +52,7 @@
   align-items: center;
   justify-content: space-between;
   margin-bottom: 32px;
-  box-shadow: 0 20px 40px -15px rgba(28, 25, 23, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px -15px rgba(5, 50, 54, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.05);
   position: relative;
   overflow: hidden;
 }
@@ -75,7 +75,7 @@
   left: 20%;
   width: 260px;
   height: 260px;
-  background: radial-gradient(circle, rgba(184, 147, 82, 0.18) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(11, 79, 84, 0.18) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -91,8 +91,8 @@
   width: 82px;
   height: 82px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #f4ede1 0%, #fef08a 100%);
-  color: #1c1917;
+  background: linear-gradient(135deg, #F3DFE2 0%, #fef08a 100%);
+  color: #053236;
   font-size: 28px;
   font-weight: 800;
   display: flex;
@@ -140,7 +140,7 @@
 }
 
 .dashboard-tier-badge.gold-tier {
-  background: linear-gradient(135deg, rgba(249, 178, 40, 0.22), rgba(212, 175, 55, 0.12));
+  background: linear-gradient(135deg, rgba(249, 178, 40, 0.22), rgba(11, 79, 84, 0.12));
   border: 1px solid rgba(249, 178, 40, 0.6);
   color: #fef08a;
   box-shadow: 0 2px 8px rgba(249, 178, 40, 0.15);
@@ -206,8 +206,8 @@
 }
 
 .dashboard-hero-btn.explore-btn {
-  background: linear-gradient(135deg, #d4af37 0%, #f59e0b 100%);
-  color: #0f172a;
+  background: linear-gradient(135deg, #0b4f54 0%, #f59e0b 100%);
+  color: #053236;
   border: none;
   font-weight: 800;
   box-shadow: 0 6px 18px rgba(249, 178, 40, 0.35);
@@ -216,7 +216,7 @@
 .dashboard-hero-btn.explore-btn:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 24px rgba(249, 178, 40, 0.5);
-  background: linear-gradient(135deg, #fcd34d 0%, #d4af37 100%);
+  background: linear-gradient(135deg, #fcd34d 0%, #0b4f54 100%);
 }
 
 .dashboard-hero-btn.logout-btn {
@@ -297,18 +297,18 @@
 }
 
 .dashboard-nav-item:hover {
-  background: #faf8f5;
-  color: #1c1917;
+  background: #FAF9F6;
+  color: #053236;
 }
 
 .dashboard-nav-item:hover i {
-  color: #1c1917;
+  color: #053236;
 }
 
 .dashboard-nav-item.active {
-  background: linear-gradient(135deg, #1c1917 0%, #1c1917 100%);
+  background: linear-gradient(135deg, #053236 0%, #053236 100%);
   color: #ffffff;
-  box-shadow: 0 8px 18px rgba(28, 25, 23, 0.28);
+  box-shadow: 0 8px 18px rgba(5, 50, 54, 0.28);
 }
 
 .dashboard-nav-item.active i {
@@ -335,8 +335,8 @@
 }
 
 .dashboard-nav-item.active .dashboard-nav-badge.gold {
-  background: #d4af37;
-  color: #0f172a;
+  background: #0b4f54;
+  color: #053236;
 }
 
 .dashboard-nav-divider {
@@ -360,8 +360,8 @@
 
 /* Bespoke VIP Concierge Assistance Card */
 .dashboard-concierge-card {
-  background: linear-gradient(145deg, #faf8f5 0%, #f6f1e8 100%);
-  border: 1px solid #faf7f2;
+  background: linear-gradient(145deg, #FAF9F6 0%, #F3DFE2 100%);
+  border: 1px solid #FAF9F6;
   border-radius: 16px;
   padding: 16px 14px;
   margin-top: 18px;
@@ -373,14 +373,14 @@
   width: 36px;
   height: 36px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #1c1917, #b89352);
+  background: linear-gradient(135deg, #053236, #0b4f54);
   color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 15px;
   flex-shrink: 0;
-  box-shadow: 0 4px 10px rgba(28, 25, 23, 0.25);
+  box-shadow: 0 4px 10px rgba(5, 50, 54, 0.25);
 }
 
 .concierge-content {
@@ -390,7 +390,7 @@
 .concierge-title {
   font-size: 13px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin-bottom: 2px;
 }
 
@@ -446,7 +446,7 @@
 .dashboard-panel-title h2 {
   font-size: 1.45rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 4px 0;
   letter-spacing: -0.3px;
 }
@@ -485,8 +485,8 @@
 
 .dashboard-stat-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 14px 28px rgba(28, 25, 23, 0.08);
-  border-color: #f4ede1;
+  box-shadow: 0 14px 28px rgba(5, 50, 54, 0.08);
+  border-color: #F3DFE2;
 }
 
 .dashboard-stat-card-top {
@@ -508,8 +508,8 @@
 }
 
 .dashboard-stat-icon.orders {
-  background: #faf7f2;
-  color: #b89352;
+  background: #FAF9F6;
+  color: #0b4f54;
 }
 
 .dashboard-stat-icon.transit {
@@ -573,7 +573,7 @@
 .dashboard-stat-value {
   font-size: 1.65rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   line-height: 1.1;
   margin-bottom: 2px;
 }
@@ -650,9 +650,9 @@
 }
 
 .dashboard-timeline-step.active .dashboard-step-bullet {
-  background: #1c1917;
+  background: #053236;
   color: #ffffff;
-  box-shadow: 0 0 0 4px rgba(28, 25, 23, 0.25);
+  box-shadow: 0 0 0 4px rgba(5, 50, 54, 0.25);
 }
 
 .dashboard-step-title {
@@ -691,10 +691,10 @@
 }
 
 .orders-filter-chip.active {
-  background: #1c1917;
-  border-color: #1c1917;
+  background: #053236;
+  border-color: #053236;
   color: #ffffff;
-  box-shadow: 0 4px 12px rgba(28, 25, 23, 0.25);
+  box-shadow: 0 4px 12px rgba(5, 50, 54, 0.25);
 }
 
 .dashboard-orders-list {
@@ -735,7 +735,7 @@
 
 .order-id-badge {
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   font-size: 14.5px;
 }
 
@@ -794,7 +794,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #1c1917;
+  background: #053236;
 }
 
 .dashboard-order-card-foot {
@@ -810,7 +810,7 @@
 .order-total-price {
   font-size: 1.25rem;
   font-weight: 800;
-  color: #1c1917;
+  color: #053236;
 }
 
 .order-actions-wrap {
@@ -835,19 +835,19 @@
 }
 
 .order-action-btn:hover {
-  background: #faf8f5;
-  border-color: #f4ede1;
-  color: #1c1917;
+  background: #FAF9F6;
+  border-color: #F3DFE2;
+  color: #053236;
 }
 
 .order-action-btn.primary {
-  background: #1c1917;
-  border-color: #1c1917;
+  background: #053236;
+  border-color: #053236;
   color: #ffffff;
 }
 
 .order-action-btn.primary:hover {
-  background: #3a312a;
+  background: #0b4f54;
 }
 
 /* ═════════════════════════════════════════════════════════════════════
@@ -877,13 +877,13 @@
 }
 
 .address-card.default {
-  border-color: #1c1917;
-  background: linear-gradient(180deg, #f6f1e8 0%, #ffffff 100%);
+  border-color: #053236;
+  background: linear-gradient(180deg, #F3DFE2 0%, #ffffff 100%);
 }
 
 .address-tag-pill {
   display: inline-block;
-  background: #1c1917;
+  background: #053236;
   color: #ffffff;
   font-size: 10.5px;
   font-weight: 800;
@@ -898,7 +898,7 @@
   font-size: 15px;
   font-weight: 800;
   margin: 0 0 6px 0;
-  color: #0f172a;
+  color: #053236;
 }
 
 .address-card p {
@@ -932,9 +932,9 @@
 }
 
 .add-address-card-btn:hover {
-  border-color: #1c1917;
-  background: #faf8f5;
-  color: #1c1917;
+  border-color: #053236;
+  background: #FAF9F6;
+  color: #053236;
 }
 
 /* ═════════════════════════════════════════════════════════════════════
@@ -949,10 +949,10 @@
 
 .coupon-ticket-card {
   background: #ffffff;
-  border: 1.5px dashed #b89352;
+  border: 1.5px dashed #0b4f54;
   border-radius: 16px;
   padding: 20px;
-  background: linear-gradient(135deg, #f6f1e8 0%, #ffffff 100%);
+  background: linear-gradient(135deg, #F3DFE2 0%, #ffffff 100%);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -963,13 +963,13 @@
 
 .coupon-ticket-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(28, 25, 23, 0.08);
+  box-shadow: 0 8px 20px rgba(5, 50, 54, 0.08);
 }
 
 .coupon-ticket-info h4 {
   font-size: 1.25rem;
   font-weight: 800;
-  color: #1c1917;
+  color: #053236;
   margin: 0 0 4px 0;
 }
 
@@ -986,12 +986,12 @@
   border-radius: 6px;
   font-size: 12px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   letter-spacing: 0.5px;
 }
 
 .copy-coupon-btn {
-  background: #1c1917;
+  background: #053236;
   color: #ffffff;
   border: none;
   padding: 8px 16px;
@@ -1004,7 +1004,7 @@
 }
 
 .copy-coupon-btn:hover {
-  background: #3a312a;
+  background: #0b4f54;
   transform: scale(1.04);
 }
 
@@ -1037,18 +1037,18 @@
   border-radius: 10px;
   border: 1.5px solid #e2e8f0;
   font-size: 13.5px;
-  color: #0f172a;
+  color: #053236;
   outline: none;
   transition: border-color 0.2s;
 }
 
 .dashboard-form-input:focus {
-  border-color: #1c1917;
-  box-shadow: 0 0 0 3px rgba(28, 25, 23, 0.12);
+  border-color: #053236;
+  box-shadow: 0 0 0 3px rgba(5, 50, 54, 0.12);
 }
 
 .dashboard-save-btn {
-  background: linear-gradient(135deg, #1c1917 0%, #1c1917 100%);
+  background: linear-gradient(135deg, #053236 0%, #053236 100%);
   color: #ffffff;
   border: none;
   padding: 12px 28px;
@@ -1060,12 +1060,12 @@
   align-items: center;
   gap: 8px;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 14px rgba(28, 25, 23, 0.25);
+  box-shadow: 0 4px 14px rgba(5, 50, 54, 0.25);
 }
 
 .dashboard-save-btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(28, 25, 23, 0.35);
+  box-shadow: 0 6px 18px rgba(5, 50, 54, 0.35);
 }
 
 /* Empty or Logged Out Prompt */
@@ -1084,8 +1084,8 @@
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: #faf7f2;
-  color: #1c1917;
+  background: #FAF9F6;
+  color: #053236;
   font-size: 32px;
   display: flex;
   align-items: center;
@@ -1096,7 +1096,7 @@
 .dashboard-empty-prompt h2 {
   font-size: 1.5rem;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0 0 8px 0;
 }
 
@@ -1196,11 +1196,11 @@
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: #faf7f2;
+  background: #FAF9F6;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #b89352;
+  color: #0b4f54;
   font-size: 22px;
   flex-shrink: 0;
 }
@@ -1208,7 +1208,7 @@
 .tracking-v1-header-title {
   font-size: 23px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin: 0;
   letter-spacing: -0.4px;
 }
@@ -1236,7 +1236,7 @@
 
 .tracking-v1-close-btn:hover {
   background: #e2e8f0;
-  color: #0f172a;
+  color: #053236;
   transform: scale(1.05);
 }
 
@@ -1287,14 +1287,14 @@
 .tracking-v1-meta-val {
   font-size: 13.5px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
 .tracking-v1-meta-val.magenta {
-  color: #b89352;
+  color: #0b4f54;
   letter-spacing: 0.3px;
 }
 
@@ -1317,7 +1317,7 @@
   align-items: center;
   justify-content: center;
   position: relative;
-  background: radial-gradient(circle at center, rgba(184, 147, 82, 0.4) 0%, transparent 70%);
+  background: radial-gradient(circle at center, rgba(11, 79, 84, 0.4) 0%, transparent 70%);
   padding: 10px;
   border-radius: 20px;
 }
@@ -1328,7 +1328,7 @@
   height: auto;
   object-fit: contain;
   display: block;
-  filter: drop-shadow(0 14px 28px rgba(184, 147, 82, 0.12));
+  filter: drop-shadow(0 14px 28px rgba(11, 79, 84, 0.12));
 }
 
 /* Right Column: Timeline Stepper */
@@ -1404,7 +1404,7 @@
 .tracking-v1-card-title {
   font-size: 14px;
   font-weight: 800;
-  color: #0f172a;
+  color: #053236;
   margin-bottom: 3px;
 }
 
@@ -1417,7 +1417,7 @@
 /* Bottom Full-Width Pill Button */
 .tracking-v1-close-action-btn {
   width: 100%;
-  background: linear-gradient(135deg, #1c1917 0%, #1c1917 50%, #1c1917 100%);
+  background: linear-gradient(135deg, #053236 0%, #053236 50%, #053236 100%);
   color: #ffffff;
   border: none;
   border-radius: 16px;
@@ -1430,13 +1430,13 @@
   justify-content: center;
   gap: 12px;
   transition: all 0.25s ease;
-  box-shadow: 0 8px 25px rgba(28, 25, 23, 0.25);
+  box-shadow: 0 8px 25px rgba(5, 50, 54, 0.25);
 }
 
 .tracking-v1-close-action-btn:hover {
   opacity: 0.95;
   transform: translateY(-1px);
-  box-shadow: 0 12px 30px rgba(28, 25, 23, 0.32);
+  box-shadow: 0 12px 30px rgba(5, 50, 54, 0.32);
 }
 
 .tracking-v1-arrow-circle {

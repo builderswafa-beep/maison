@@ -6,31 +6,31 @@
 
 :root {
   /* Maison Du Hamper Luxury Palette */
-  --color-magenta-pink: #b89352;
-  --color-deep-purple: #1c1917;
-  --color-golden-yellow: #d4af37;
-  --color-vivid-pink: #9f793e;
-  --color-bright-sky-blue: #8c7851;
+  --color-magenta-pink: #0b4f54;
+  --color-deep-purple: #053236;
+  --color-golden-yellow: #0b4f54;
+  --color-vivid-pink: #0b4f54;
+  --color-bright-sky-blue: #0b4f54;
 
   /* Global Design Variables */
-  --primary-color: #b89352;
-  --primary-magenta: #b89352;
-  --brand-purple: #1c1917;
-  --dark-purple: #141210;
-  --secondary-gold: #d4af37;
-  --dark-gold: #9f793e;
-  --vivid-pink: #c59b49;
-  --accent-sky-blue: #8c7851;
-  --star-color: #d4af37;
-  --muted-purple: #3f3834;
+  --primary-color: #0b4f54;
+  --primary-magenta: #0b4f54;
+  --brand-purple: #053236;
+  --dark-purple: #032225;
+  --secondary-gold: #0b4f54;
+  --dark-gold: #0b4f54;
+  --vivid-pink: #0b4f54;
+  --accent-sky-blue: #0b4f54;
+  --star-color: #0b4f54;
+  --muted-purple: #053236;
 
   --primary-green: #25d366;
   --dark-green: #128c7e;
   --danger-red: #e74c3c;
-  --text-dark: #181615;
-  --text-muted: #66615b;
-  --border-color: #e9e4dc;
-  --bg-light: #faf8f5;
+  --text-dark: #053236;
+  --text-muted: #0b4f54;
+  --border-color: #F3DFE2;
+  --bg-light: #FAF9F6;
 }
 
 * {
@@ -153,7 +153,7 @@ button {
   display: flex;
   justify-content: center;
   align-items: center;
-  box-shadow: 0 5px 15px rgba(184, 147, 82, 0.2);
+  box-shadow: 0 5px 15px rgba(11, 79, 84, 0.2);
   opacity: 0;
   visibility: hidden;
   transform: translateY(20px);
@@ -171,7 +171,7 @@ button {
   border-color: var(--secondary-gold);
   color: #ffffff;
   transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+  box-shadow: 0 8px 20px rgba(11, 79, 84, 0.4);
 }
 
 /* Floating WhatsApp Button (Positioned directly above Back to Top) */
@@ -240,7 +240,7 @@ button {
 .floating-whatsapp-tooltip {
   position: absolute;
   right: 60px;
-  background: #1e293b;
+  background: #053236;
   color: #ffffff;
   font-size: 12.5px;
   font-weight: 600;
@@ -262,7 +262,7 @@ button {
   transform: translateY(-50%);
   border-width: 5px 0 5px 5px;
   border-style: solid;
-  border-color: transparent transparent transparent #1e293b;
+  border-color: transparent transparent transparent #053236;
 }
 
 .floating-whatsapp-btn:hover .floating-whatsapp-tooltip {

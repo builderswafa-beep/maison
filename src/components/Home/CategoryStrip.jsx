@@ -1,135 +1,95 @@
 import React from 'react';
 import './CategoryStrip.css';
 
-export default function CategoryStrip({ onCategoryClick = () => {}, onNavigate = () => {} }) {
+export default function CategoryStrip({ onCategoryClick = () => {} }) {
   const items = [
     {
       id: 'signature-hampers',
-      name: 'Signature\nHampers',
-      image: '/assets/images/hamper-hero-1.jpg',
+      name: 'Signature Hampers',
+      image: '/assets/images/strip-signature.png',
       catId: 1,
-      popular: false,
     },
     {
       id: 'corporate-hampers',
-      name: 'Corporate\nHampers',
-      image: '/assets/images/hamper-corporate.jpg',
+      name: 'Corporate Hampers',
+      image: '/assets/images/strip-corporate.png',
       catId: 2,
-      popular: false,
     },
     {
       id: 'wedding-trousseau',
-      name: 'Wedding &\nTrousseau',
-      image: '/assets/images/hamper-wedding.jpg',
+      name: 'Wedding & Trousseau',
+      image: '/assets/images/strip-wedding.png',
       catId: 3,
-      popular: false,
     },
     {
       id: 'festive-hampers',
-      name: 'Festive\nHampers',
-      image: '/assets/images/hamper-festive.jpg',
+      name: 'Festive Hampers',
+      image: '/assets/images/strip-festive.png',
       catId: 4,
-      popular: true,
     },
     {
       id: 'wellness-spa',
-      name: 'Wellness\n& Spa',
-      image: '/assets/images/hamper-wellness.jpg',
+      name: 'Wellness & Spa',
+      image: '/assets/images/strip-wellness.png',
       catId: 5,
-      popular: false,
-    },
-    {
-      id: 'gourmet-tea',
-      name: 'Gourmet\n& Tea',
-      image: '/assets/images/hamper-hero-1.jpg',
-      catId: 6,
-      popular: false,
-    },
-    {
-      id: 'baby-milestone',
-      name: 'Baby &\nMilestone',
-      image: '/assets/images/hamper-wedding.jpg',
-      catId: 7,
-      popular: false,
-    },
-    {
-      id: 'all-categories',
-      name: 'All Collections',
-      isAppGrid: true,
-      url: '/shop',
-      popular: false,
     },
   ];
-
-  const handleClick = (item) => {
-    if (item.url) {
-      onNavigate(item.url);
-    } else {
-      onCategoryClick({ id: item.catId, name: item.name });
-    }
-  };
 
   return (
     <section className="category-strip-section">
       <div className="container">
-        <div className="category-strip-card">
+        <div className="category-strip-card strip-editorial-parchment">
+          {/* Flowing Champagne-Gold Ribbon SVG animated from start to end */}
+          <svg
+            className="strip-gold-ribbon-svg"
+            viewBox="0 0 1200 120"
+            fill="none"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            {/* Subtle base ribbon thread */}
+            <path
+              d="M0,78 C90,18 175,112 275,65 C375,18 460,115 570,58 C680,4 765,112 875,62 C985,12 1085,108 1200,52"
+              stroke="#0b4f54"
+              strokeOpacity="0.28"
+              strokeWidth="2.2"
+              strokeLinecap="round"
+            />
+            {/* Animated flowing gold ribbon from start to end */}
+            <path
+              className="strip-gold-ribbon-flow"
+              d="M0,78 C90,18 175,112 275,65 C375,18 460,115 570,58 C680,4 765,112 875,62 C985,12 1085,108 1200,52"
+              pathLength="100"
+              stroke="url(#stripGoldGrad)"
+              strokeWidth="3.2"
+              strokeLinecap="round"
+            />
+            <defs>
+              <linearGradient id="stripGoldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stopColor="#0b4f54" stopOpacity="0.4" />
+                <stop offset="35%" stopColor="#0b4f54" stopOpacity="0.95" />
+                <stop offset="65%" stopColor="#0b4f54" stopOpacity="1" />
+                <stop offset="100%" stopColor="#0b4f54" stopOpacity="0.6" />
+              </linearGradient>
+            </defs>
+          </svg>
+
           {items.map((item) => (
-            <div
+            <button
               key={item.id}
-              className={`category-strip-item ${item.popular ? 'is-popular-card' : ''}`}
-              onClick={() => handleClick(item)}
+              type="button"
+              className="category-strip-item strip-illustrated-item"
+              onClick={() => onCategoryClick({ id: item.catId, name: item.name })}
             >
-              {/* Popular Badge */}
-              {item.popular && (
-                <div className="strip-popular-badge">
-                  <i className="fa-solid fa-fire"></i>
-                  <span>Popular</span>
-                </div>
-              )}
-
-              {/* Circle Bubble Image / Visual */}
-              <div className="strip-circle-wrapper" style={{ overflow: 'hidden', padding: item.isAppGrid ? undefined : 0 }}>
-                {item.isAppGrid ? (
-                  <div className="strip-app-grid-icon">
-                    <span className="app-tile tile-purple"></span>
-                    <span className="app-tile tile-pink"></span>
-                    <span className="app-tile tile-blue"></span>
-                    <span className="app-tile tile-magenta"></span>
-                  </div>
-                ) : (
-                  <img
-                    src={item.image}
-                    alt={item.name.replace('\n', ' ')}
-                    style={{
-                      width: '100%',
-                      height: '100%',
-                      objectFit: 'cover',
-                      borderRadius: '50%',
-                      display: 'block',
-                    }}
-                  />
-                )}
+              <div className="strip-illustrated-media">
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className="strip-illustrated-img"
+                />
               </div>
-
-              {/* Title */}
-              <h4 className="strip-item-title">
-                {item.name.split('\n').map((line, i) => (
-                  <React.Fragment key={i}>
-                    {line}
-                    {i !== item.name.split('\n').length - 1 && <br />}
-                  </React.Fragment>
-                ))}
-              </h4>
-
-              {/* Arrow Button */}
-              <button
-                type="button"
-                className={`strip-arrow-action ${item.popular ? 'popular-arrow' : ''}`}
-                aria-label={`Browse ${item.name}`}
-              >
-                <i className="fa-solid fa-arrow-right"></i>
-              </button>
-            </div>
+              <h4 className="strip-illustrated-title">{item.name}</h4>
+            </button>
           ))}
         </div>
       </div>

@@ -283,8 +283,8 @@ export default function LegalPage({
                 className="legal-callout-box"
                 style={{ background: '#f8fafc', borderColor: '#475569', marginTop: '24px' }}
               >
-                <h4 style={{ color: '#0f172a' }}>
-                  <i className="fa-solid fa-user-shield" style={{ marginRight: '8px', color: '#1c1917' }}></i>
+                <h4 style={{ color: '#053236' }}>
+                  <i className="fa-solid fa-user-shield" style={{ marginRight: '8px', color: '#053236' }}></i>
                   Grievance Officer: {merged.grievanceOfficer}
                 </h4>
                 <p style={{ color: '#334155', lineHeight: 1.6 }}>
@@ -295,7 +295,7 @@ export default function LegalPage({
                   Email:{' '}
                   <a
                     href={`mailto:${merged.supportEmail || 'concierge@maisonduhamper.com'}`}
-                    style={{ color: '#b89352', fontWeight: 700 }}
+                    style={{ color: '#0b4f54', fontWeight: 700 }}
                   >
                     {merged.supportEmail || 'concierge@maisonduhamper.com'}
                   </a>

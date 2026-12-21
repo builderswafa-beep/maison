@@ -123,10 +123,10 @@ export default function BlogDetailPage({
   if (!currentPost) {
     return (
       <div className="blog-detail-wrapper" style={{ minHeight: '60vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '60px 20px' }}>
-        <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: '#faf7f2', color: '#b89352', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '36px', marginBottom: '20px' }}>
+        <div style={{ width: '80px', height: '80px', borderRadius: '50%', background: '#FAF9F6', color: '#0b4f54', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '36px', marginBottom: '20px' }}>
           <i className="fa-solid fa-newspaper"></i>
         </div>
-        <h2 style={{ fontSize: '28px', fontWeight: 800, color: '#0f172a', marginBottom: '10px' }}>Article Not Found</h2>
+        <h2 style={{ fontSize: '28px', fontWeight: 800, color: '#053236', marginBottom: '10px' }}>Article Not Found</h2>
         <p style={{ color: '#64748b', maxWidth: '480px', marginBottom: '24px', fontSize: '15px' }}>
           The blog article <code>{slug}</code> could not be found or may have been unpublished.
         </p>

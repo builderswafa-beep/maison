@@ -29,7 +29,7 @@ export const categoriesData = [
   {
     id: 4,
     name: "Festive Hampers",
-    icon: "fa-solid fa-sparkles",
+    icon: "fa-solid fa-star",
     subcategories: "Diwali, Christmas, Eid",
     image: "/assets/images/hamper-festive.jpg",
     fallbackImage: "/assets/images/hamper-festive.jpg",
