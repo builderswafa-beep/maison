@@ -4411,14 +4411,23 @@
     box-shadow: 0 8px 22px rgba(11, 79, 84, 0.32);
   }
 
-  /* Sleek luxury trust badge chips on mobile */
+  /* Single-row horizontal scrollable trust badge strip on mobile */
   .hero-trust-badges {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 8px;
-    flex-wrap: wrap;
-    padding-top: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    width: 100%;
+    max-width: 100%;
+    padding: 4px 6px;
+  }
+
+  .hero-trust-badges::-webkit-scrollbar {
+    display: none;
   }
 
   .trust-divider {
@@ -4426,6 +4435,8 @@
   }
 
   .trust-badge-item {
+    flex: 0 0 auto;
+    white-space: nowrap;
     font-size: 11.5px;
     font-weight: 600;
     color: #053236;
