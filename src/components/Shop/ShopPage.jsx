@@ -1172,17 +1172,6 @@ export default function ShopPage({
                   const count = categoryCountMap[cat.name] || 0;
                   const isActive = selectedCategory.toLowerCase() === cat.name.toLowerCase();
 
-                  // Extract subcategories if present
-                  let subList = [];
-                  if (Array.isArray(cat.subcategories)) {
-                    subList = cat.subcategories;
-                  } else if (typeof cat.subcategories === 'string' && cat.subcategories.trim()) {
-                    subList = cat.subcategories.split(',').map((s) => s.trim()).filter(Boolean);
-                  }
-                  if (cat.name.toLowerCase() === 'infants' && subList.length === 0) {
-                    subList = ['Boys', 'Girls'];
-                  }
-
                   return (
                     <div key={cat.id || cat.name} className="shop-sidebar-cat-item">
                       <button
@@ -1201,85 +1190,9 @@ export default function ShopPage({
                           {count || cat.item_count || cat.count || 0}
                         </span>
                       </button>
-
-                      {/* Nested Subcategories */}
-                      {subList.length > 0 && (
-                        <div className={`shop-sidebar-subcat-nested ${isActive ? 'expanded' : ''}`}>
-                          {subList.map((sub) => {
-                            const isSubActive = isActive && selectedSubCategory.toLowerCase() === sub.toLowerCase();
-                            const subKey = `${cat.name.toLowerCase()}::${sub.toLowerCase()}`;
-                            const subCount = subcategoryCountMap[subKey] || 0;
-                            return (
-                              <button
-                                key={sub}
-                                type="button"
-                                className={`shop-sidebar-subcat-btn ${isSubActive ? 'active' : ''}`}
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  setSelectedCategory(cat.name);
-                                  setSelectedSubCategory(sub);
-                                }}
-                              >
-                                <span className="shop-sidebar-subcat-title">
-                                  <i className="fa-solid fa-chevron-right" style={{ fontSize: '9px', opacity: 0.6 }}></i>
-                                  <span>{sub}</span>
-                                </span>
-                                {subCount > 0 && (
-                                  <span className="shop-sidebar-sub-badge">{subCount}</span>
-                                )}
-                              </button>
-                            );
-                          })}
-                        </div>
-                      )}
                     </div>
                   );
                 })}
-              </div>
-            </div>
-
-            {/* Price Range Filter */}
-            <div className="shop-filter-group">
-              <div className="shop-filter-title">
-                <span>Price Bracket</span>
-                <i className="fa-solid fa-indian-rupee-sign" style={{ color: '#94a3b8', fontSize: '11px' }}></i>
-              </div>
-              <div className="shop-price-chips">
-                <button
-                  type="button"
-                  className={`shop-price-chip-btn ${priceBracket === 'all' ? 'active' : ''}`}
-                  onClick={() => setPriceBracket('all')}
-                >
-                  All Prices
-                </button>
-                <button
-                  type="button"
-                  className={`shop-price-chip-btn ${priceBracket === 'under-500' ? 'active' : ''}`}
-                  onClick={() => setPriceBracket('under-500')}
-                >
-                  Under ₹500
-                </button>
-                <button
-                  type="button"
-                  className={`shop-price-chip-btn ${priceBracket === '500-1000' ? 'active' : ''}`}
-                  onClick={() => setPriceBracket('500-1000')}
-                >
-                  ₹500 – ₹1,000
-                </button>
-                <button
-                  type="button"
-                  className={`shop-price-chip-btn ${priceBracket === '1000-2000' ? 'active' : ''}`}
-                  onClick={() => setPriceBracket('1000-2000')}
-                >
-                  ₹1,000 – ₹2,000
-                </button>
-                <button
-                  type="button"
-                  className={`shop-price-chip-btn ${priceBracket === 'above-2000' ? 'active' : ''}`}
-                  onClick={() => setPriceBracket('above-2000')}
-                >
-                  Above ₹2,000
-                </button>
               </div>
             </div>
 
@@ -1296,8 +1209,8 @@ export default function ShopPage({
                   onChange={(e) => setOnlyCustomizable(e.target.checked)}
                 />
               </label>
-              <label className="shop-switch-item" style={{ background: '#f0fdf4', borderColor: '#bbf7d0', color: '#166534' }}>
-                <span><i className="fa-solid fa-bolt" style={{ color: '#16a34a' }}></i> Express 48h Dispatch</span>
+              <label className="shop-switch-item" style={{ background: '#FAF9F6', borderColor: '#F5E9CE', color: '#053236' }}>
+                <span><i className="fa-solid fa-bolt" style={{ color: '#0b4f54' }}></i> Express 48h Dispatch</span>
                 <input
                   type="checkbox"
                   checked={onlyFastDelivery}
@@ -1312,31 +1225,6 @@ export default function ShopPage({
                   onChange={(e) => setOnlyInStock(e.target.checked)}
                 />
               </label>
-            </div>
-
-            {/* Occasion Filter */}
-            <div className="shop-filter-group">
-              <div className="shop-filter-title">
-                <span>Occasion</span>
-                <span className="shop-filter-count">{selectedOccasions.length} selected</span>
-              </div>
-              <div className="shop-checkbox-list">
-                {OCCASIONS_LIST.map((occ) => {
-                  const isChecked = selectedOccasions.includes(occ);
-                  return (
-                    <label key={occ} className="shop-checkbox-item">
-                      <span className="shop-checkbox-label">
-                        <input
-                          type="checkbox"
-                          checked={isChecked}
-                          onChange={() => handleToggleOccasion(occ)}
-                        />
-                        <span>{occ}</span>
-                      </span>
-                    </label>
-                  );
-                })}
-              </div>
             </div>
 
             {/* Material & Craft Filter */}
@@ -1463,7 +1351,7 @@ export default function ShopPage({
                               <span className="shop-card-category">{item.cat_name}</span>
                               <span className="shop-card-rating">
                                 <i className="fa-solid fa-star"></i> {item.rating || 4.8}
-                                <span style={{ color: '#92400e', fontWeight: 500, fontSize: '11px' }}>
+                                <span style={{ color: '#053236', fontWeight: 500, fontSize: '11px' }}>
                                   ({item.reviews_count || 50})
                                 </span>
                               </span>
@@ -1652,7 +1540,7 @@ export default function ShopPage({
                 <span className="shop-card-category">{quickViewProduct.cat_name}</span>
                 <span className="shop-card-rating">
                   <i className="fa-solid fa-star"></i> {quickViewProduct.rating || 4.8}
-                  <span style={{ color: '#92400e', fontWeight: 500, fontSize: '11px' }}>
+                  <span style={{ color: '#053236', fontWeight: 500, fontSize: '11px' }}>
                     ({quickViewProduct.reviews_count || 50} verified reviews)
                   </span>
                 </span>
@@ -1747,7 +1635,7 @@ export default function ShopPage({
                   <i className="fa-solid fa-shield-heart" style={{ color: '#0b4f54' }}></i> Shatterproof Packing
                 </div>
                 <div style={{ fontSize: '12px', color: '#64748b', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <i className="fa-solid fa-truck" style={{ color: '#16a34a' }}></i> Fast Dispatch
+                  <i className="fa-solid fa-truck" style={{ color: '#0b4f54' }}></i> Fast Dispatch
                 </div>
               </div>
             </div>

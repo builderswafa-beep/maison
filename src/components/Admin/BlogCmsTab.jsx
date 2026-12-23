@@ -308,7 +308,7 @@ export default function BlogCmsTab({
             type="button"
             className="admin-btn-secondary"
             onClick={handleOpenCreateModal}
-            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 18px', background: '#FAF9F6', color: '#0b4f54', borderColor: '#F3DFE2' }}
+            style={{ display: 'flex', alignItems: 'center', gap: '8px', padding: '10px 18px', background: '#FAF9F6', color: '#0b4f54', borderColor: '#F5E9CE' }}
           >
             <i className="fa-solid fa-plus"></i>
             <span>Write Article</span>
@@ -504,7 +504,7 @@ export default function BlogCmsTab({
 
                         {/* Category */}
                         <td style={{ padding: '14px 16px' }}>
-                          <span style={{ padding: '4px 10px', borderRadius: '20px', background: '#FAF9F6', color: '#0b4f54', fontWeight: 700, fontSize: '11px', border: '1px solid #F3DFE2' }}>
+                          <span style={{ padding: '4px 10px', borderRadius: '20px', background: '#FAF9F6', color: '#0b4f54', fontWeight: 700, fontSize: '11px', border: '1px solid #F5E9CE' }}>
                             {post.category}
                           </span>
                         </td>

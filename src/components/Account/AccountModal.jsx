@@ -188,7 +188,7 @@ export default function AccountModal({
                   Save Changes
                 </button>
                 {savedSuccess && (
-                  <span style={{ color: '#16a34a', fontWeight: 600, fontSize: '0.88rem' }}>
+                  <span style={{ color: '#0b4f54', fontWeight: 600, fontSize: '0.88rem' }}>
                     <i className="fa-solid fa-check"></i> Profile updated successfully!
                   </span>
                 )}
@@ -261,7 +261,7 @@ export default function AccountModal({
                   type="button"
                   style={{
                     background: 'transparent',
-                    border: '1px solid #F3DFE2',
+                    border: '1px solid #F5E9CE',
                     color: '#0b4f54',
                     padding: '6px 14px',
                     borderRadius: '8px',

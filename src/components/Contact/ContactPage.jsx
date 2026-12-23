@@ -182,48 +182,6 @@ export default function ContactPage({
                     <p>{formContent.subtitle}</p>
                   </div>
 
-                  {/* Inquiry Type Tabs */}
-                  <div className="inquiry-type-selector">
-                    <span className="inquiry-types-label">{formContent.typesLabel || 'What can we help you create?'}</span>
-                    <div className="inquiry-type-tabs" role="tablist">
-                      <button
-                        type="button"
-                        className={`inquiry-type-btn ${inquiryType === 'custom' ? 'active' : ''}`}
-                        onClick={() => setInquiryType('custom')}
-                      >
-                        <i className="fa-solid fa-wand-magic-sparkles"></i>
-                        <span>Personal Gift</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        className={`inquiry-type-btn ${inquiryType === 'corporate' ? 'active' : ''}`}
-                        onClick={() => setInquiryType('corporate')}
-                      >
-                        <i className="fa-solid fa-building"></i>
-                        <span>Corporate & Bulk</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        className={`inquiry-type-btn ${inquiryType === 'wedding' ? 'active' : ''}`}
-                        onClick={() => setInquiryType('wedding')}
-                      >
-                        <i className="fa-solid fa-champagne-glasses"></i>
-                        <span>Wedding & Event</span>
-                      </button>
-
-                      <button
-                        type="button"
-                        className={`inquiry-type-btn ${inquiryType === 'support' ? 'active' : ''}`}
-                        onClick={() => setInquiryType('support')}
-                      >
-                        <i className="fa-solid fa-headset"></i>
-                        <span>Order Support</span>
-                      </button>
-                    </div>
-                  </div>
-
                   {isSubmitted ? (
                     <div className="contact-success-banner">
                       <div className="contact-success-icon">
@@ -287,7 +245,7 @@ export default function ContactPage({
                         </div>
 
                         {/* Email */}
-                        <div className="contact-form-group">
+                        <div className={`contact-form-group ${inquiryType === 'corporate' ? '' : 'full-width'}`}>
                           <label className="contact-label" htmlFor="contactEmail">
                             Email Address <span className="optional">(Optional)</span>
                           </label>
@@ -305,8 +263,8 @@ export default function ContactPage({
                           </div>
                         </div>
 
-                        {/* Company (or Occasion depending on type) */}
-                        {inquiryType === 'corporate' ? (
+                        {/* Company (only when Corporate & Bulk is selected) */}
+                        {inquiryType === 'corporate' && (
                           <div className="contact-form-group">
                             <label className="contact-label" htmlFor="contactCompany">
                               Company / Organization <span className="req">*</span>
@@ -324,102 +282,23 @@ export default function ContactPage({
                               />
                             </div>
                           </div>
-                        ) : (
-                          <div className="contact-form-group">
-                            <label className="contact-label" htmlFor="contactOccasion">
-                              Occasion / Milestone
-                            </label>
-                            <div className="contact-input-wrap">
-                              <i className="fa-solid fa-gift"></i>
-                              <select
-                                id="contactOccasion"
-                                name="occasion"
-                                className="contact-select"
-                                value={formData.occasion}
-                                onChange={handleInputChange}
-                              >
-                                <option value="Birthday">Birthday Celebration</option>
-                                <option value="Anniversary">Wedding Anniversary</option>
-                                <option value="Wedding">Wedding / Engagement</option>
-                                <option value="Corporate">Corporate / Farewell</option>
-                                <option value="Festival">Festival (Diwali / Eid / X'mas)</option>
-                                <option value="Other">Bespoke Keepsake</option>
-                              </select>
-                            </div>
-                          </div>
                         )}
-
-                        {/* Quantity Selector */}
-                        <div className="contact-form-group">
-                          <label className="contact-label" htmlFor="contactQty">
-                            Estimated Quantity
-                          </label>
-                          <div className="contact-input-wrap">
-                            <i className="fa-solid fa-cubes"></i>
-                            <select
-                              id="contactQty"
-                              name="quantity"
-                              className="contact-select"
-                              value={formData.quantity}
-                              onChange={handleInputChange}
-                            >
-                              <option value="1-10 items">1 to 10 items (Personal order)</option>
-                              <option value="10-50 items">10 to 50 items (Small group)</option>
-                              <option value="50-200 items">50 to 200 items (Bulk event)</option>
-                              <option value="200+ items">200+ items (Enterprise)</option>
-                            </select>
-                          </div>
-                        </div>
-
-                        {/* Target Date */}
-                        <div className="contact-form-group">
-                          <label className="contact-label" htmlFor="contactNeededBy">
-                            Required Delivery Date <span className="optional">(Optional)</span>
-                          </label>
-                          <div className="contact-input-wrap">
-                            <i className="fa-regular fa-calendar"></i>
-                            <input
-                              type="date"
-                              id="contactNeededBy"
-                              name="neededBy"
-                              className="contact-input"
-                              value={formData.neededBy}
-                              onChange={handleInputChange}
-                            />
-                          </div>
-                        </div>
 
                         {/* Message / Details */}
                         <div className="contact-form-group full-width">
                           <label className="contact-label" htmlFor="contactMessage">
-                            Your Customization Requirements <span className="req">*</span>
+                            Message <span className="req">*</span>
                           </label>
                           <textarea
                             id="contactMessage"
                             name="message"
                             className="contact-textarea"
-                            placeholder="Tell us what you'd like to personalize — names, photos, quotes, preferred products, or custom packaging..."
+                            placeholder="Tell us what you're looking for — hamper style, quantity, or any custom details..."
                             value={formData.message}
                             onChange={handleInputChange}
                             rows={4}
                             required
                           ></textarea>
-
-                          {/* Prompt chips suggestions */}
-                          {formContent.prompts && formContent.prompts.length > 0 && (
-                            <div className="contact-prompt-chips">
-                              {formContent.prompts.map((promptText, pIdx) => (
-                                <button
-                                  key={pIdx}
-                                  type="button"
-                                  className="prompt-chip"
-                                  onClick={() => handlePromptClick(promptText)}
-                                >
-                                  + {promptText}
-                                </button>
-                              ))}
-                            </div>
-                          )}
                         </div>
                       </div>
 
@@ -505,33 +384,6 @@ export default function ContactPage({
                           <span>{sidebar?.studio?.email || 'Official Mail: concierge@maisonduhamper.com'}</span>
                         </div>
                       </div>
-                    </div>
-                  </div>
-
-                  {/* Corporate B2B Desk */}
-                  <div className="contact-info-card">
-                    <div className="contact-card-header">
-                      <div className="contact-card-icon amber">
-                        <i className="fa-solid fa-building-columns"></i>
-                      </div>
-                      <div>
-                        <h3>{sidebar?.corporate?.title || 'Corporate Gifting Solutions'}</h3>
-                        <span style={{ fontSize: '0.8rem', color: '#718096' }}>{sidebar?.corporate?.subtitle || 'GST Invoices & Bulk Pricing'}</span>
-                      </div>
-                    </div>
-                    <div className="contact-card-body">
-                      <p>{sidebar?.corporate?.desc}</p>
-                      <button
-                        type="button"
-                        className="contact-action-link-btn outline-style"
-                        onClick={() => {
-                          setInquiryType('corporate');
-                          window.scrollTo({ top: 380, behavior: 'smooth' });
-                        }}
-                      >
-                        <i className="fa-solid fa-file-invoice"></i>
-                        <span>{sidebar?.corporate?.btnText || 'Request Corporate Catalog'}</span>
-                      </button>
                     </div>
                   </div>
                 </aside>

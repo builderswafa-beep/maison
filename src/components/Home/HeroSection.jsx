@@ -39,7 +39,7 @@ const DEFAULT_SLIDES = [
     description:
       'Elegant linen-bound wedding hampers, festive dry-fruit & mithai boxes, and wellness spa baskets crafted for unforgettable milestones.',
     ctaText: 'Shop Occasions',
-    ctaLink: '/engagement-gifts',
+    ctaLink: '/shop',
     badgeTag: 'TROUSSEAU & FESTIVE',
     badgeIcon: 'fa-solid fa-champagne-glasses',
     count: '100%',

@@ -512,8 +512,9 @@ export default function Header({
               .filter((item) => {
                 if (item.visible === false) return false;
                 const lbl = (item.label || '').trim().toLowerCase();
-                if (item.id === 'nav_shop' || item.id === 'nav_corporate') return false;
-                if (lbl === 'hampers' || lbl === 'corporate hampers') return false;
+                if (item.id === 'nav_shop' || item.id === 'nav_corporate' || item.id === 'nav_occasion') return false;
+                if (item.type === 'dropdown-occasion') return false;
+                if (lbl === 'hampers' || lbl === 'corporate hampers' || lbl === 'by occasion') return false;
                 return true;
               })
               .map((item) => {
@@ -578,17 +579,7 @@ export default function Header({
 
                       <div className="mega-dropdown-menu category-mega-menu">
                         <div className="mega-grid-categories">
-                          {displayCategories.map((cat) => {
-                            let subList = [];
-                            if (Array.isArray(cat.subcategories)) {
-                              subList = cat.subcategories;
-                            } else if (typeof cat.subcategories === 'string' && cat.subcategories.trim()) {
-                              subList = cat.subcategories.split(',').map((s) => s.trim()).filter(Boolean);
-                            } else if ((cat.name || '').toLowerCase() === 'infants') {
-                              subList = ['Boys', 'Girls'];
-                            }
-
-                            return (
+                          {displayCategories.map((cat) => (
                               <div key={cat.id || cat.name} className="mega-cat-item-wrap">
                                 <a
                                   href={`#cat-${cat.id || cat.name}`}
@@ -603,30 +594,11 @@ export default function Header({
                                   </div>
                                   <div className="mega-cat-meta">
                                     <span className="mega-cat-name">{cat.name}</span>
-                                    <small>{cat.count ? `${cat.count}+ Products` : 'Curated Studio Gifts'}</small>
+                                    <small>{cat.count ? `${cat.count} Product${cat.count > 1 ? 's' : ''}` : 'Curated Studio Gifts'}</small>
                                   </div>
                                 </a>
-                                {subList.length > 0 && (
-                                  <div className="mega-cat-subchips">
-                                    {subList.map((sub) => (
-                                      <button
-                                        key={sub}
-                                        type="button"
-                                        className="mega-subchip-btn"
-                                        onClick={(e) => {
-                                          e.preventDefault();
-                                          e.stopPropagation();
-                                          handleNavLinkClick(`/category/${encodeURIComponent(cat.name)}?sub=${encodeURIComponent(sub)}`);
-                                        }}
-                                      >
-                                        <i className="fa-solid fa-angle-right"></i> {sub}
-                                      </button>
-                                    ))}
-                                  </div>
-                                )}
                               </div>
-                            );
-                          })}
+                          ))}
                         </div>
                         <div className="mega-menu-footer">
                           <a

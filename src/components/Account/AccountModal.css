@@ -106,7 +106,7 @@
 /* Nav Tabs Bar */
 .account-tabs-bar {
   display: flex;
-  border-bottom: 1px solid #F3DFE2;
+  border-bottom: 1px solid #F5E9CE;
   background: #FAF9F6;
   padding: 0 20px;
 }
@@ -208,7 +208,7 @@
 }
 
 .account-order-card {
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   border-radius: 18px;
   padding: 18px;
   background: #ffffff;
@@ -216,7 +216,7 @@
 }
 
 .account-order-card:hover {
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
 }
 
@@ -243,8 +243,8 @@
 }
 
 .account-order-status-badge.delivered {
-  background: #dcfce7;
-  color: #15803d;
+  background: #F5E9CE;
+  color: #053236;
 }
 
 .account-order-status-badge.processing {
@@ -253,8 +253,8 @@
 }
 
 .account-order-status-badge.transit {
-  background: #fef3c7;
-  color: #b45309;
+  background: #F5E9CE;
+  color: #C5A46D;
 }
 
 .account-order-items {
@@ -278,7 +278,7 @@
 
 /* Addresses */
 .account-address-card {
-  border: 1.5px solid #F3DFE2;
+  border: 1.5px solid #F5E9CE;
   border-radius: 18px;
   padding: 18px;
   background: #FAF9F6;
@@ -317,7 +317,7 @@
 /* Logout row */
 .account-footer-bar {
   padding: 16px 28px;
-  border-top: 1px solid #F3DFE2;
+  border-top: 1px solid #F5E9CE;
   background: #FAF9F6;
   display: flex;
   align-items: center;

@@ -9,7 +9,7 @@
   z-index: 10;
   font-family: 'Outfit', sans-serif;
   overflow: hidden;
-  border-top: 1px solid #F3DFE2;
+  border-top: 1px solid #F5E9CE;
 }
 
 /* ========================================= */
@@ -51,7 +51,7 @@
 .express-gift-box {
   width: 46px;
   height: 40px;
-  background: linear-gradient(135deg, #F3DFE2 0%, #0b4f54 100%);
+  background: linear-gradient(135deg, #F5E9CE 0%, #0b4f54 100%);
   border-radius: 10px;
   position: absolute;
   left: 0;
@@ -341,7 +341,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border: 1.5px solid #F3DFE2;
+  border: 1.5px solid #F5E9CE;
   color: #0b4f54;
   border-radius: 50px;
   padding: 5px 14px;
@@ -404,9 +404,9 @@
 
 /* Right: Stay Updated Newsletter Card */
 .footer-newsletter-box {
-  background: linear-gradient(135deg, #F3DFE2 0%, #F3DFE2 100%);
+  background: linear-gradient(135deg, #F5E9CE 0%, #F5E9CE 100%);
   border-radius: 20px;
-  border: 1.5px solid #F3DFE2;
+  border: 1.5px solid #F5E9CE;
   padding: 20px 24px;
   position: relative;
   overflow: hidden;
@@ -491,7 +491,7 @@
   width: 100%;
   height: 40px;
   background: #ffffff;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   border-radius: 10px;
   padding: 0 12px 0 34px;
   font-size: 12.5px;
@@ -684,7 +684,7 @@
   width: 28px !important;
   height: 28px !important;
   border-radius: 50% !important;
-  background: #F3DFE2 !important;
+  background: #F5E9CE !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
@@ -750,7 +750,7 @@
 /* 4. BOTTOM COPYRIGHT & LEGAL BAR           */
 /* ========================================= */
 .footer-bottom-bar {
-  border-top: 1px solid #F3DFE2;
+  border-top: 1px solid #F5E9CE;
   padding-top: 20px;
   display: flex;
   align-items: center;

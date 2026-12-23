@@ -142,7 +142,7 @@
   font-weight: 700;
   letter-spacing: 0.4px;
   margin-bottom: 16px;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
 }
 
 .blog-article-title {
@@ -189,7 +189,7 @@
   height: 42px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #F3DFE2;
+  border: 2px solid #F5E9CE;
 }
 
 .blog-author-info {
@@ -390,7 +390,7 @@
 /* Callout Quote Box */
 .blog-callout-quote-box {
   background: linear-gradient(135deg, #FAF9F6 0%, #FAF9F6 100%);
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   border-radius: 16px;
   padding: 26px 32px;
   margin: 32px 0;
@@ -451,7 +451,7 @@
   border-radius: 8px;
   background: #FAF9F6;
   color: #0b4f54;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -573,7 +573,7 @@
 .blog-popular-cat-item:hover {
   background: #FAF9F6;
   color: #0b4f54;
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
 }
 
 .blog-popular-cat-item:hover i.cat-arrow {

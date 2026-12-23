@@ -7,7 +7,6 @@ import ShopPage from './components/Shop/ShopPage';
 import UserDashboard from './components/Dashboard/UserDashboard';
 import AdminDashboard from './components/Admin/AdminDashboard';
 import LegalPage from './components/Legal/LegalPage';
-import EngagementGiftsPage from './components/Occasion/EngagementGiftsPage';
 import BlogListingPage from './components/Blog/BlogListingPage';
 import BlogDetailPage from './components/Blog/BlogDetailPage';
 import NotFoundPage from './components/NotFound/NotFoundPage';
@@ -32,8 +31,17 @@ import { DEFAULT_BLOG_CONTENT } from './data/blogData';
 import { apiCreateOrder, apiGetProducts, apiGetCategories, apiGetOrders, safeSaveProductsCache, apiGetCmsContent, apiSaveCmsContent } from './services/api';
 
 export default function App() {
+  const CATALOG_VERSION = 'v2_6items';
+
   const [categories, setCategories] = useState(() => {
     try {
+      const ver = localStorage.getItem('maison_hamper_catalog_version');
+      if (ver !== CATALOG_VERSION) {
+        localStorage.removeItem('maison_hamper_admin_categories');
+        localStorage.removeItem('maison_hamper_admin_products');
+        localStorage.setItem('maison_hamper_catalog_version', CATALOG_VERSION);
+        return categoriesData;
+      }
       const saved = localStorage.getItem('maison_hamper_admin_categories');
       if (saved) {
         const parsed = JSON.parse(saved);
@@ -47,6 +55,10 @@ export default function App() {
 
   const [products, setProducts] = useState(() => {
     try {
+      const ver = localStorage.getItem('maison_hamper_catalog_version');
+      if (ver !== CATALOG_VERSION) {
+        return productsData;
+      }
       const saved = localStorage.getItem('maison_hamper_admin_products');
       if (saved) {
         const parsed = JSON.parse(saved);
@@ -531,29 +543,19 @@ export default function App() {
   };
 
   // Persistent Blog Content state for CMS
+  const BLOG_VERSION = 'v4_3blogs_hero';
   const [blogContent, setBlogContent] = useState(() => {
     try {
+      const blogVer = localStorage.getItem('maison_hamper_blog_version');
+      if (blogVer !== BLOG_VERSION) {
+        localStorage.removeItem('maison_hamper_blog_content');
+        localStorage.setItem('maison_hamper_blog_version', BLOG_VERSION);
+        return DEFAULT_BLOG_CONTENT;
+      }
       const saved = localStorage.getItem('maison_hamper_blog_content');
       if (saved) {
         const parsed = JSON.parse(saved);
         if (parsed && Array.isArray(parsed.posts) && parsed.posts.length > 0) {
-          // If cached blog content still contains old demo posts (post-2 through post-6), simply filter them out while safely preserving user-created articles
-          const hasOldDemoPosts = parsed.posts.some((p) =>
-            ['post-2', 'post-3', 'post-4', 'post-5', 'post-6'].includes(p.id)
-          );
-          if (hasOldDemoPosts) {
-            const preservedPosts = parsed.posts.filter((p) =>
-              !['post-2', 'post-3', 'post-4', 'post-5', 'post-6'].includes(p.id)
-            );
-            const cleaned = {
-              ...parsed,
-              posts: preservedPosts.length > 0 ? preservedPosts : DEFAULT_BLOG_POSTS
-            };
-            try {
-              localStorage.setItem('maison_hamper_blog_content', JSON.stringify(cleaned));
-            } catch {}
-            return cleaned;
-          }
           return parsed;
         }
       }
@@ -572,7 +574,7 @@ export default function App() {
         return decodeURIComponent(match[1]);
       }
     }
-    return '10-unique-engagement-gift-ideas-for-a-perfect-start';
+    return 'the-art-of-minimalist-gifting-noir-folding-and-taupe-strap-boxes';
   });
 
   const handleUpdateBlogContent = (newContent) => {
@@ -801,15 +803,6 @@ export default function App() {
       } else if (full.includes('return') || full.includes('refund')) {
         setLegalTab('returns');
         setCurrentPage('legal');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      } else if (
-        full.includes('engagement') ||
-        full.includes('occasion') ||
-        (occasionsContent?.occasions || []).some(o => o.slug && full.includes(o.slug.toLowerCase()))
-      ) {
-        const matched = (occasionsContent?.occasions || []).find(o => o.slug && full.includes(o.slug.toLowerCase()));
-        setActiveOccasionSlug(matched ? matched.slug : 'engagement-gifts');
-        setCurrentPage('occasion-detail');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       } else if (full.includes('account') || full.includes('dashboard')) {
         setCurrentPage('dashboard');
@@ -1119,27 +1112,12 @@ export default function App() {
       setCurrentPage('about');
       try { window.history.pushState({}, '', '/about'); } catch {}
       window.scrollTo({ top: 0, behavior: 'smooth' });
-    } else if (
-      path === '/engagement-gifts' ||
-      path === '/occasion/engagement' ||
-      path.includes('occasion=engagement') ||
-      path.includes('engagement') ||
-      path === '#engagement-gifts' ||
-      path.startsWith('/occasion') ||
-      (occasionsContent?.occasions || []).some(o => o.slug && (path === `/${o.slug}` || path === `#${o.slug}` || path.includes(o.slug)))
-    ) {
-      const matched = (occasionsContent?.occasions || []).find(o => o.slug && (path === `/${o.slug}` || path === `#${o.slug}` || path.includes(o.slug)));
-      const chosenSlug = matched ? matched.slug : 'engagement-gifts';
-      setActiveOccasionSlug(chosenSlug);
-      setCurrentPage('occasion-detail');
-      try { window.history.pushState({}, '', `/${chosenSlug}`); } catch {}
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    } else if (path === '/blog' || path === '#blog' || path === '/blogs' || path === '#blogs') {
+    } else if (path === '/blog' || path === '#blog' || path === '/blogs' || path === '#blogs' || path === '/journal' || path === '#journal') {
       setCurrentPage('blog');
       try { window.history.pushState({}, '', '/blog'); } catch {}
       window.scrollTo({ top: 0, behavior: 'smooth' });
-    } else if (path.startsWith('/blog/') || path.startsWith('#blog/') || path.startsWith('#/blog/')) {
-      const raw = path.replace(/^#?\/?blog\//i, '').split('?')[0].split('#')[0];
+    } else if (path.startsWith('/blog/') || path.startsWith('#blog/') || path.startsWith('#/blog/') || path.startsWith('/journal/') || path.startsWith('#journal/')) {
+      const raw = path.replace(/^#?\/?(?:blog|journal)\//i, '').split('?')[0].split('#')[0];
       if (raw) {
         const cleanSlug = decodeURIComponent(raw);
         setActiveBlogSlug(cleanSlug);
@@ -1180,8 +1158,6 @@ export default function App() {
       ? '/about-us'
       : currentPage === 'contact'
       ? '/contact'
-      : currentPage === 'occasion-detail'
-      ? `/${activeOccasionSlug || 'engagement-gifts'}`
       : currentPage === 'blog'
       ? '/blog'
       : currentPage === 'blog-detail'
@@ -1306,26 +1282,6 @@ export default function App() {
         <LegalPage
           initialTab={legalTab}
           legalContent={legalContent}
-          onNavigate={handleNavigate}
-        />
-      ) : currentPage === 'occasion-detail' ? (
-        <EngagementGiftsPage
-          occasionData={
-            (occasionsContent?.occasions || []).find(
-              (o) => o.slug === activeOccasionSlug || o.id === activeOccasionSlug
-            ) ||
-            (occasionsContent?.occasions || [])[0] ||
-            DEFAULT_OCCASION_DATA
-          }
-          wishlist={wishlist}
-          onAddToCart={handleAddToCart}
-          onAddToWishlist={handleAddToWishlist}
-          onProductClick={(p) => {
-            setShopCategory(p.category || 'Gifts');
-            setCurrentPage('shop');
-            try { window.history.pushState({}, '', '/shop'); } catch {}
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }}
           onNavigate={handleNavigate}
         />
       ) : currentPage === 'blog' ? (

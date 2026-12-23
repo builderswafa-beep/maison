@@ -10,8 +10,8 @@
 
 /* ── 1. HERO SECTION ─────────────────────────────────────────── */
 .blog-hero-section {
-  background: linear-gradient(135deg, #FAF9F6 0%, #F3DFE2 50%, #FAF9F6 100%);
-  border-bottom: 1px solid #F3DFE2;
+  background: linear-gradient(135deg, #FAF9F6 0%, #F5E9CE 50%, #FAF9F6 100%);
+  border-bottom: 1px solid #F5E9CE;
   padding: 50px 0 45px;
   position: relative;
   overflow: hidden;
@@ -107,7 +107,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
 }
 
 .blog-hero-badge i {
@@ -165,7 +165,7 @@
 }
 
 .blog-cat-pill:hover {
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
   background: #FAF9F6;
   color: #0b4f54;
   transform: translateY(-1px);
@@ -215,7 +215,7 @@
 .blog-post-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 14px 28px rgba(11, 79, 84, 0.1);
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
 }
 
 .blog-card-media {
@@ -249,7 +249,7 @@
   font-weight: 700;
   letter-spacing: 0.3px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
 }
 
 .blog-card-body {
@@ -321,7 +321,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   color: #0b4f54;
   background: #ffffff;
   transition: all 0.25s ease;
@@ -523,7 +523,7 @@
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: #F3DFE2;
+  background: #F5E9CE;
   color: #0b4f54;
   font-size: 11px;
   font-weight: 800;
@@ -561,7 +561,7 @@
 /* Newsletter Widget Card */
 .blog-newsletter-card {
   background: linear-gradient(135deg, #FAF9F6 0%, #FAF9F6 100%);
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   position: relative;
   overflow: hidden;
 }
@@ -614,7 +614,7 @@
   width: 100%;
   padding: 10px 48px 10px 16px;
   border-radius: 30px;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   background: #ffffff;
   font-size: 12px;
   outline: none;

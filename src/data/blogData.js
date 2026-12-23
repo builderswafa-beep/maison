@@ -1,7 +1,6 @@
 /**
- * Default Blog Data & Schema
- * Includes posts, categories, trending articles, and hero settings
- * Matching the studio blog design.
+ * Default Journal / Blog Data & Schema
+ * Includes 3 curated Maison Du Hamper articles, categories, and hero settings.
  */
 
 export const BLOG_CATEGORIES = [
@@ -16,98 +15,209 @@ export const BLOG_CATEGORIES = [
 
 export const DEFAULT_BLOG_POSTS = [
   {
-    id: 'post-1',
-    slug: '10-unique-engagement-gift-ideas-for-a-perfect-start',
-    title: '10 Unique Engagement Gift Ideas for a Perfect Start',
-    titleHighlight: 'for a Perfect Start',
-    category: 'Engagement',
-    categorySlug: 'occasions',
-    excerpt: 'Make their new journey special with thoughtful and personalised gifts that create lasting memories.',
-    featuredImage: 'https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1000&q=85',
+    id: 'journal-1',
+    slug: 'the-art-of-minimalist-gifting-noir-folding-and-taupe-strap-boxes',
+    title: 'The Art of Minimalist Gifting: Noir Folding & Taupe Strap Boxes',
+    titleHighlight: 'Noir Folding & Taupe Strap Boxes',
+    category: 'Gift Ideas',
+    categorySlug: 'gift-ideas',
+    excerpt: 'Discover how architectural matte black folding boxes and textured taupe strap keepsakes elevate modern corporate and personal gifting.',
+    featuredImage: '/assets/images/blog-minimalist-gifting.jpg',
     author: {
       name: 'MAISON DU HAMPER',
       avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80'
     },
-    publishedAt: 'Oct 18, 2026',
-    readTime: '5 min read',
+    publishedAt: 'Dec 18, 2026',
+    readTime: '4 min read',
     trending: true,
     trendingRank: 1,
     status: 'published',
-    quote: "A thoughtful gift is more than just a present — it's a memory they'll cherish forever.",
-    contentHtml: `<p>An engagement is the beginning of a beautiful journey filled with love, dreams, and togetherness. Finding the right gift for this special occasion can make the moment even more memorable. Whether you're looking for something personalised, elegant, or meaningful, here are 10 unique engagement gift ideas that will surely leave a lasting impression.</p>
+    quote: 'True luxury whispers through clean proportions, tactile textures, and an unforgettable unboxing reveal.',
+    contentHtml: `<p id="introduction">Modern gifting has shifted away from loud wrapping toward architectural presentation. At Maison Du Hamper, our <strong>Noir Folding Box</strong> and <strong>Taupe Strap Box</strong> are engineered to turn the packaging itself into a lasting keepsake.</p>
 
-<blockquote class="wp-block-quote"><p>“A thoughtful gift is more than just a present — it's a memory they'll cherish forever.”</p></blockquote>
+<blockquote class="wp-block-quote"><p>“True luxury whispers through clean proportions, tactile textures, and an unforgettable unboxing reveal.”</p></blockquote>
 
-<h2 id="personalised-couple-gifts">1. Personalised Couple Gifts</h2>
-<p>Nothing says 'celebrating you two' like custom-made items featuring their names, engagement date, or initials. Popular options include custom engraved wine glasses, matching passport holders for their upcoming honeymoon, and bespoke couple illustration portraits. Adding that personal touch turns a simple item into an heirloom they will display proudly.</p>
+<h2 id="noir-folding-box">1. The Noir Folding Box Silhouette</h2>
+<p>Crafted with a matte black folding rigid board and clean geometric folds, the Noir Folding Box delivers an effortless, minimalist finish. Its collapsible structure unfolds smoothly to reveal your curated contents—making it a favourite for executive milestones and contemporary celebrations.</p>
 
-<h2 id="memory-keepsakes">2. Memory Keepsakes</h2>
-<p>Preserve the proposal day forever with a custom star map depicting the night sky when they said 'Yes!'. Handcrafted wooden memory keepsake boxes and engraved acrylic blocks with their engagement coordinates also make heart-touching gifts that stand the test of time.</p>
+<h2 id="taupe-strap-box">2. Tactile Warmth with the Taupe Strap Box</h2>
+<p>For recipients who appreciate warm neutral tones, the Taupe Strap Box pairs textured beige leatherette with a stitched brown strap and a polished gold-tone D-ring clasp. Long after the gifts inside are enjoyed, the box serves as an elegant vanity or desk organiser.</p>
 
-<h2 id="home-decor-gifts">3. Home Decor Gifts</h2>
-<p>As the newly engaged couple begins planning their future home, decorative accents that celebrate their love add warmth to their space. Consider personalized LED night lamps, elegant monogram wooden frames, and embroidered linen cushions for the living room.</p>
-
-<h2 id="experience-gifts">4. Experience Gifts</h2>
-<p>Give them the gift of time together! A weekend staycation voucher, a private couple pottery workshop, or a curated romantic candlelit dinner helps them unwind amidst all the wedding planning excitement.</p>
-
-<h2 id="practical-useful-gifts">5. Practical & Useful Gifts</h2>
-<p>High quality personalized barware, luggage tags for honeymoon travels, or a wedding planning journal binder offer both beauty and practical utility that the couple will reach for every day.</p>
-
-<h2 id="tips-for-choosing">Tips for Choosing the Perfect Engagement Gift</h2>
-<p>When selecting an engagement gift, consider the couple's personal lifestyle and aesthetics. If they love hosting, barware and kitchen boards are fantastic. If they are sentimental, customized keepsakes and photo art take the crown. Always check delivery timing to ensure the gift arrives in time for the engagement party!</p>
+<h2 id="styling-your-hamper">3. Styling &amp; Pairing Tips</h2>
+<p>Balance matte noir exteriors with metallic accents, artisan dark chocolates, or brushed brass accessories. For taupe leatherette boxes, pair with warm ivory linens, botanical candles, and handwritten calligraphy notes.</p>
 
 <h2 id="conclusion">Conclusion</h2>
-<p>Engagement gifts are all about sharing in the couple's joy and marking the beginning of their lifetime adventure. By choosing a thoughtful, custom gift from MAISON DU HAMPER, you offer more than just a product — you give a treasured symbol of their love.</p>`,
+<p>Whether you choose the understated drama of matte black or the timeless warmth of textured taupe, thoughtful box architecture ensures your gesture is remembered long after the first impression.</p>`,
     tableOfContents: [
       { id: 'introduction', label: 'Introduction' },
-      { id: 'personalised-couple-gifts', label: '1. Personalised Couple Gifts' },
-      { id: 'memory-keepsakes', label: '2. Memory Keepsakes' },
-      { id: 'home-decor-gifts', label: '3. Home Decor Gifts' },
-      { id: 'experience-gifts', label: '4. Experience Gifts' },
-      { id: 'practical-useful-gifts', label: '5. Practical & Useful Gifts' },
-      { id: 'tips-for-choosing', label: 'Tips for Choosing' },
+      { id: 'noir-folding-box', label: '1. The Noir Folding Box' },
+      { id: 'taupe-strap-box', label: '2. The Taupe Strap Box' },
+      { id: 'styling-your-hamper', label: '3. Styling & Pairing Tips' },
       { id: 'conclusion', label: 'Conclusion' }
     ],
     contentSections: [
       {
         id: 'introduction',
         heading: 'Introduction',
-        body: `An engagement is the beginning of a beautiful journey filled with love, dreams, and togetherness. Finding the right gift for this special occasion can make the moment even more memorable. Whether you're looking for something personalised, elegant, or meaningful, here are 10 unique engagement gift ideas that will surely leave a lasting impression.`
+        body: 'Modern gifting has shifted away from loud wrapping toward architectural presentation. At Maison Du Hamper, our Noir Folding Box and Taupe Strap Box are engineered to turn the packaging itself into a lasting keepsake.'
       },
       {
-        id: 'personalised-couple-gifts',
-        heading: '1. Personalised Couple Gifts',
-        body: `Nothing says 'celebrating you two' like custom-made items featuring their names, engagement date, or initials. Popular options include custom engraved wine glasses, matching passport holders for their upcoming honeymoon, and bespoke couple illustration portraits. Adding that personal touch turns a simple item into an heirloom they will display proudly.`
+        id: 'noir-folding-box',
+        heading: '1. The Noir Folding Box Silhouette',
+        body: 'Crafted with a matte black folding rigid board and clean geometric folds, the Noir Folding Box delivers an effortless, minimalist finish. Its collapsible structure unfolds smoothly to reveal your curated contents.'
       },
       {
-        id: 'memory-keepsakes',
-        heading: '2. Memory Keepsakes',
-        body: `Preserve the proposal day forever with a custom star map depicting the night sky when they said 'Yes!'. Handcrafted wooden memory keepsake boxes and engraved acrylic blocks with their engagement coordinates also make heart-touching gifts that stand the test of time.`
+        id: 'taupe-strap-box',
+        heading: '2. Tactile Warmth with the Taupe Strap Box',
+        body: 'For recipients who appreciate warm neutral tones, the Taupe Strap Box pairs textured beige leatherette with a stitched brown strap and a polished gold-tone D-ring clasp.'
       },
       {
-        id: 'home-decor-gifts',
-        heading: '3. Home Decor Gifts',
-        body: `As the newly engaged couple begins planning their future home, decorative accents that celebrate their love add warmth to their space. Consider personalized LED night lamps, elegant monogram wooden frames, and embroidered linen cushions for the living room.`
-      },
-      {
-        id: 'experience-gifts',
-        heading: '4. Experience Gifts',
-        body: `Give them the gift of time together! A weekend staycation voucher, a private couple pottery workshop, or a curated romantic candlelit dinner helps them unwind amidst all the wedding planning excitement.`
-      },
-      {
-        id: 'practical-useful-gifts',
-        heading: '5. Practical & Useful Gifts',
-        body: `High quality personalized barware, luggage tags for honeymoon travels, or a wedding planning journal binder offer both beauty and practical utility that the couple will reach for every day.`
-      },
-      {
-        id: 'tips-for-choosing',
-        heading: 'Tips for Choosing the Perfect Engagement Gift',
-        body: `When selecting an engagement gift, consider the couple's personal lifestyle and aesthetics. If they love hosting, barware and kitchen boards are fantastic. If they are sentimental, customized keepsakes and photo art take the crown. Always check delivery timing to ensure the gift arrives in time for the engagement party!`
+        id: 'styling-your-hamper',
+        heading: '3. Styling & Pairing Tips',
+        body: 'Balance matte noir exteriors with metallic accents and artisan dark chocolates. For taupe leatherette boxes, pair with warm ivory linens, botanical candles, and handwritten notes.'
       },
       {
         id: 'conclusion',
         heading: 'Conclusion',
-        body: `Engagement gifts are all about sharing in the couple's joy and marking the beginning of their lifetime adventure. By choosing a thoughtful, custom gift from MAISON DU HAMPER, you offer more than just a product — you give a treasured symbol of their love.`
+        body: 'Whether you choose matte black or textured taupe, thoughtful box architecture ensures your gesture is remembered long after the first impression.'
+      }
+    ]
+  },
+  {
+    id: 'journal-2',
+    slug: 'festive-hospitality-ramadan-chocolate-drawers-and-emerald-trays',
+    title: 'Festive Hospitality: Ramadan Chocolate Drawers & Emerald Trays',
+    titleHighlight: 'Ramadan Chocolate Drawers & Emerald Trays',
+    category: 'Occasions',
+    categorySlug: 'occasions',
+    excerpt: 'How geometric latticework drawers and deep emerald hospitality trays bring grace, flavour, and heritage to festive gatherings.',
+    featuredImage: '/assets/images/blog-festive-hospitality.jpg',
+    author: {
+      name: 'MAISON DU HAMPER',
+      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80'
+    },
+    publishedAt: 'Dec 12, 2026',
+    readTime: '5 min read',
+    trending: true,
+    trendingRank: 2,
+    status: 'published',
+    quote: 'Hospitality is an art form—best expressed through generous flavours presented with architectural grace.',
+    contentHtml: `<p id="introduction">Festive evenings and family visits deserve gifting that honours tradition while feeling distinctly refined. Our <strong>Ramadan Chocolate Drawer</strong> and <strong>Emerald Hospitality Tray</strong> are designed specifically for warm hosting and celebratory exchanges.</p>
+
+<blockquote class="wp-block-quote"><p>“Hospitality is an art form—best expressed through generous flavours presented with architectural grace.”</p></blockquote>
+
+<h2 id="ramadan-drawer">1. Geometric Elegance: Ramadan Chocolate Drawer</h2>
+<p>Featuring intricate laser-cut geometric detailing across a deep espresso sliding sleeve, the Ramadan Chocolate Drawer opens smoothly to reveal individually nestled artisan truffles, gold-foiled pralines, and nut-crusted confections.</p>
+
+<h2 id="emerald-tray">2. The Emerald Hospitality Tray</h2>
+<p>For grander family gatherings or VIP hosts, the Emerald Hospitality Tray brings together curated beverages, stuffed Medjool dates, and fine chocolates inside a structured deep green presentation tray with crisp contrast stitching.</p>
+
+<h2 id="hosting-etiquette">3. Preparing a Memorable Majlis Table</h2>
+<p>Place the sliding chocolate drawer as a centrepiece beside specialty Arabic coffee or Kashmiri kahwa, and let the structured hospitality tray anchor your dessert service without extra clutter.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+<p>With balanced flavours and heirloom-inspired geometry, these festive curations turn every host visit into a cherished celebration.</p>`,
+    tableOfContents: [
+      { id: 'introduction', label: 'Introduction' },
+      { id: 'ramadan-drawer', label: '1. Ramadan Chocolate Drawer' },
+      { id: 'emerald-tray', label: '2. Emerald Hospitality Tray' },
+      { id: 'hosting-etiquette', label: '3. Majlis Table Styling' },
+      { id: 'conclusion', label: 'Conclusion' }
+    ],
+    contentSections: [
+      {
+        id: 'introduction',
+        heading: 'Introduction',
+        body: 'Festive evenings and family visits deserve gifting that honours tradition while feeling distinctly refined. Our Ramadan Chocolate Drawer and Emerald Hospitality Tray are designed for warm hosting.'
+      },
+      {
+        id: 'ramadan-drawer',
+        heading: '1. Geometric Elegance: Ramadan Chocolate Drawer',
+        body: 'Featuring intricate geometric detailing across a sliding sleeve, the Ramadan Chocolate Drawer opens to reveal individually nestled artisan truffles and gold-foiled pralines.'
+      },
+      {
+        id: 'emerald-tray',
+        heading: '2. The Emerald Hospitality Tray',
+        body: 'For grander family gatherings or VIP hosts, the Emerald Hospitality Tray brings together curated beverages, dates, and fine chocolates inside a deep green hamper tray.'
+      },
+      {
+        id: 'hosting-etiquette',
+        heading: '3. Preparing a Memorable Majlis Table',
+        body: 'Place the sliding chocolate drawer as a centrepiece beside specialty coffee or kahwa, and let the structured hospitality tray anchor your dessert service.'
+      },
+      {
+        id: 'conclusion',
+        heading: 'Conclusion',
+        body: 'With balanced flavours and heirloom-inspired geometry, these festive curations turn every host visit into a cherished celebration.'
+      }
+    ]
+  },
+  {
+    id: 'journal-3',
+    slug: 'heirloom-marquetry-chests-and-ivory-floral-baskets-guide',
+    title: 'Heirloom Keepsakes: Marquetry Chests & Ivory Floral Baskets',
+    titleHighlight: 'Marquetry Chests & Ivory Floral Baskets',
+    category: 'Gifting Tips',
+    categorySlug: 'gifting-tips',
+    excerpt: 'From four-compartment wooden-style marquetry chests to pastel-bloom handled baskets, explore keepsakes made to be treasured.',
+    featuredImage: '/assets/images/blog-heirloom-keepsakes.jpg',
+    author: {
+      name: 'MAISON DU HAMPER',
+      avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80'
+    },
+    publishedAt: 'Dec 05, 2026',
+    readTime: '4 min read',
+    trending: true,
+    trendingRank: 3,
+    status: 'published',
+    quote: 'The finest gifts are the ones that live on in a home—holding jewellery, memories, and fresh blooms.',
+    contentHtml: `<p id="introduction">When a milestone calls for something truly extraordinary—such as a wedding trousseau, housewarming, or executive anniversary—multi-compartment chests and sculptural floral baskets offer both theatre and longevity.</p>
+
+<blockquote class="wp-block-quote"><p>“The finest gifts are the ones that live on in a home—holding jewellery, memories, and fresh blooms.”</p></blockquote>
+
+<h2 id="marquetry-chest">1. Inside the Marquetry Gift Chest</h2>
+<p>Our <strong>Marquetry Gift Chest</strong> features a geometric wooden-style top panel above four smooth pull-out compartments. Each drawer can hold a distinct surprise—from artisan chocolate spheres and vanilla fudge cubes to brass accents and gourmet treats.</p>
+
+<h2 id="ivory-floral-basket">2. Charm of the Ivory Floral Basket</h2>
+<p>If your celebration leans romantic and uplifting, the <strong>Ivory Floral Basket</strong> pairs a structured round handled basket with pastel pink, sky blue, and ivory blooms—creating an instant centrepiece for engagements, birthdays, and welcoming guests.</p>
+
+<h2 id="choosing-between-them">3. Choosing the Right Keepsake</h2>
+<p>Choose the Marquetry Gift Chest for milestone longevity and multi-sensory discovery across four drawers, or select the Ivory Floral Basket when you want soft botanical colour and effortless charm.</p>
+
+<h2 id="conclusion">Conclusion</h2>
+<p>Every Maison Du Hamper piece is curated in Kasaragod with white-glove attention to detail, ensuring your celebration arrives with unmistakable poise.</p>`,
+    tableOfContents: [
+      { id: 'introduction', label: 'Introduction' },
+      { id: 'marquetry-chest', label: '1. Marquetry Gift Chest' },
+      { id: 'ivory-floral-basket', label: '2. Ivory Floral Basket' },
+      { id: 'choosing-between-them', label: '3. Choosing the Right Keepsake' },
+      { id: 'conclusion', label: 'Conclusion' }
+    ],
+    contentSections: [
+      {
+        id: 'introduction',
+        heading: 'Introduction',
+        body: 'When a milestone calls for something extraordinary—such as a wedding trousseau, housewarming, or anniversary—multi-compartment chests and sculptural floral baskets offer both theatre and longevity.'
+      },
+      {
+        id: 'marquetry-chest',
+        heading: '1. Inside the Marquetry Gift Chest',
+        body: 'Our Marquetry Gift Chest features a geometric wooden-style top panel above four smooth pull-out compartments for artisan confections and keepsakes.'
+      },
+      {
+        id: 'ivory-floral-basket',
+        heading: '2. Charm of the Ivory Floral Basket',
+        body: 'The Ivory Floral Basket pairs a structured round handled basket with pastel pink, blue, and ivory flowers—ideal for engagements, birthdays, and warm welcomes.'
+      },
+      {
+        id: 'choosing-between-them',
+        heading: '3. Choosing the Right Keepsake',
+        body: 'Choose the Marquetry Gift Chest for multi-sensory discovery across four drawers, or select the Ivory Floral Basket for soft botanical charm.'
+      },
+      {
+        id: 'conclusion',
+        heading: 'Conclusion',
+        body: 'Every Maison Du Hamper piece is curated with white-glove attention to detail, ensuring your celebration arrives with unmistakable poise.'
       }
     ]
   }
@@ -115,10 +225,10 @@ export const DEFAULT_BLOG_POSTS = [
 
 export const DEFAULT_BLOG_CONTENT = {
   hero: {
-    tag: 'OUR BLOG',
+    tag: 'OUR JOURNAL',
     title: 'Thoughtful Ideas',
     titleHighlight: 'for Every Occasion',
-    desc: 'Explore gift guides, creative ideas, personalisation tips and inspiration to make every moment special.',
+    desc: 'Explore luxury gifting guides, bespoke box styling, and curated inspiration from the Maison Du Hamper atelier.',
     heroImage: 'https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=1200&q=85'
   },
   posts: DEFAULT_BLOG_POSTS

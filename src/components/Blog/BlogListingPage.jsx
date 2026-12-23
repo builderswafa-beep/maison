@@ -132,22 +132,6 @@ export default function BlogListingPage({
       </section>
 
       {/* ── 2. CATEGORY FILTER PILLS ──────────────────────────── */}
-      <div className="blog-categories-bar">
-        <div className="blog-pills-scroll">
-          {BLOG_CATEGORIES.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              className={`blog-cat-pill ${selectedCategory === cat.id ? 'active' : ''}`}
-              onClick={() => handleCategorySelect(cat.id)}
-            >
-              <i className={cat.icon}></i>
-              <span>{cat.label}</span>
-            </button>
-          ))}
-        </div>
-      </div>
-
       {/* ── 3. MAIN CONTENT: GRID & SIDEBAR ───────────────────── */}
       <div className="blog-main-layout">
         {/* Left Side: Articles Grid + Pagination */}

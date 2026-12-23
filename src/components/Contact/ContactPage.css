@@ -15,7 +15,7 @@
    ───────────────────────────────────────────────────────────────── */
 .contact-breadcrumb-strip {
   background: #ffffff;
-  border-bottom: 1px solid #F3DFE2;
+  border-bottom: 1px solid #F5E9CE;
   padding: 14px 0;
   font-size: 0.9rem;
 }
@@ -78,7 +78,7 @@
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   box-shadow: 0 4px 14px rgba(11, 79, 84, 0.06);
   margin-bottom: 18px;
 }
@@ -87,7 +87,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #10b981;
+  background: #0b4f54;
   box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
   display: inline-block;
   animation: contactPulse 2s infinite;
@@ -134,7 +134,7 @@
 
 .contact-channel-pill {
   background: #ffffff;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   border-radius: 18px;
   padding: 16px 18px;
   display: flex;
@@ -151,7 +151,7 @@
 
 .contact-channel-pill:hover {
   transform: translateY(-3px);
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
   box-shadow: 0 10px 25px rgba(11, 79, 84, 0.08);
 }
 
@@ -173,7 +173,7 @@
 
 .contact-channel-icon.phone { background: #FAF9F6; color: #0b4f54; }
 .contact-channel-icon.whatsapp { background: #eafaf1; color: #25d366; }
-.contact-channel-icon.email { background: #F3DFE2; color: #053236; }
+.contact-channel-icon.email { background: #F5E9CE; color: #053236; }
 .contact-channel-icon.location { background: #fef6ec; color: #0b4f54; }
 
 .contact-channel-info {
@@ -215,33 +215,33 @@
 /* ─── 3A. INQUIRY CONCIERGE FORM ─── */
 .contact-form-card {
   background: #ffffff;
-  border-radius: 28px;
-  padding: 44px 40px;
-  border: 1px solid #F3DFE2;
-  box-shadow: 0 12px 35px rgba(11, 79, 84, 0.05);
+  border-radius: 24px;
+  padding: 36px 36px;
+  border: 1px solid #F5E9CE;
+  box-shadow: 0 10px 30px rgba(5, 50, 54, 0.04);
 }
 
 .contact-form-header {
-  margin-bottom: 28px;
+  margin-bottom: 22px;
 }
 
 .contact-form-header h2 {
-  font-size: 1.85rem;
+  font-size: 1.75rem;
   font-weight: 800;
   color: #053236;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .contact-form-header p {
   color: #64748b;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   line-height: 1.5;
 }
 
-/* Inquiry Type Selector Tabs */
+/* Inquiry Type Selector Pills */
 .inquiry-types-label {
   display: block;
-  font-size: 0.86rem;
+  font-size: 0.84rem;
   font-weight: 700;
   color: #053236;
   margin-bottom: 10px;
@@ -249,37 +249,36 @@
 }
 
 .inquiry-type-tabs {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
-  margin-bottom: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
 }
 
 .inquiry-type-btn {
   background: #FAF9F6;
-  border: 1px solid #F3DFE2;
-  border-radius: 14px;
-  padding: 12px 8px;
-  display: flex;
-  flex-direction: column;
+  border: 1px solid #F5E9CE;
+  border-radius: 999px;
+  padding: 8px 15px;
+  display: inline-flex;
+  flex-direction: row;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   cursor: pointer;
   transition: all 0.2s ease;
   font-family: inherit;
-  color: #4a5568;
+  color: #475569;
 }
 
 .inquiry-type-btn i {
-  font-size: 1.15rem;
+  font-size: 0.9rem;
   color: #053236;
   transition: transform 0.2s ease;
 }
 
 .inquiry-type-btn span {
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  text-align: center;
   line-height: 1.2;
 }
 
@@ -319,23 +318,25 @@
 }
 
 .contact-label {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   font-weight: 700;
   color: #053236;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 5px;
 }
 
 .contact-label .req {
-  color: #0b4f54;
-  margin-left: 3px;
+  color: #C5A46D;
+  margin-left: 1px;
 }
 
 .contact-label .optional {
   color: #94a3b8;
   font-weight: 500;
   font-size: 0.78rem;
+  margin-left: auto;
 }
 
 .contact-input-wrap {
@@ -398,7 +399,7 @@
 .prompt-chip {
   background: #FAF9F6;
   color: #0b4f54;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   border-radius: 999px;
   padding: 5px 12px;
   font-size: 0.76rem;
@@ -462,13 +463,13 @@
 }
 
 .contact-form-privacy-note i {
-  color: #10b981;
+  color: #0b4f54;
 }
 
 /* Success Banner */
 .contact-success-banner {
-  background: #f0fdf4;
-  border: 1.5px solid #bbf7d0;
+  background: #FAF9F6;
+  border: 1.5px solid #F5E9CE;
   border-radius: 20px;
   padding: 30px;
   text-align: center;
@@ -497,19 +498,19 @@
 .contact-success-banner h3 {
   font-size: 1.4rem;
   font-weight: 800;
-  color: #15803d;
+  color: #053236;
   margin-bottom: 8px;
 }
 
 .contact-success-banner p {
-  color: #166534;
+  color: #053236;
   font-size: 0.95rem;
   margin-bottom: 20px;
   line-height: 1.5;
 }
 
 .contact-reset-btn {
-  background: #15803d;
+  background: #053236;
   color: #ffffff;
   padding: 10px 24px;
   border-radius: 999px;
@@ -522,7 +523,7 @@
 }
 
 .contact-reset-btn:hover {
-  background: #166534;
+  background: #053236;
 }
 
 /* ─── 3B. DIRECT CONCIERGE CARDS (Right Column) ─── */
@@ -536,7 +537,7 @@
   background: #ffffff;
   border-radius: 24px;
   padding: 30px 28px;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.02);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -547,8 +548,8 @@
 }
 
 .contact-info-card.vip-highlight {
-  background: linear-gradient(135deg, #F3DFE2 0%, #ffffff 100%);
-  border: 1.5px solid #F3DFE2;
+  background: linear-gradient(135deg, #F5E9CE 0%, #ffffff 100%);
+  border: 1.5px solid #F5E9CE;
 }
 
 .contact-card-header {
@@ -571,7 +572,7 @@
 
 .contact-card-icon.magenta { background: #FAF9F6; color: #0b4f54; }
 .contact-card-icon.green { background: #eafaf1; color: #25d366; }
-.contact-card-icon.purple { background: #F3DFE2; color: #053236; }
+.contact-card-icon.purple { background: #F5E9CE; color: #053236; }
 .contact-card-icon.amber { background: #fef6ec; color: #0b4f54; }
 
 .contact-card-header h3 {
@@ -586,8 +587,8 @@
   gap: 6px;
   font-size: 0.72rem;
   font-weight: 700;
-  color: #15803d;
-  background: #dcfce7;
+  color: #053236;
+  background: #F5E9CE;
   padding: 3px 8px;
   border-radius: 999px;
   margin-top: 3px;
@@ -629,7 +630,7 @@
 .contact-action-link-btn.call-style {
   background: #FAF9F6;
   color: #0b4f54;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
 }
 
 .contact-action-link-btn.call-style:hover {
@@ -641,11 +642,11 @@
 .contact-action-link-btn.outline-style {
   background: transparent;
   color: #053236;
-  border: 1.5px solid #F3DFE2;
+  border: 1.5px solid #F5E9CE;
 }
 
 .contact-action-link-btn.outline-style:hover {
-  background: #F3DFE2;
+  background: #F5E9CE;
   border-color: #053236;
 }
 
@@ -682,7 +683,7 @@
 .contact-workshop-card {
   background: #ffffff;
   border-radius: 28px;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
   display: grid;
@@ -730,7 +731,7 @@
 }
 
 .workshop-perk i {
-  color: #10b981;
+  color: #0b4f54;
   font-size: 1rem;
 }
 

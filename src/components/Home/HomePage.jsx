@@ -38,10 +38,7 @@ export default function HomePage({
         <HeroSection content={content?.hero} onSearch={onSearch} onNavigate={onNavigate} />
       )}
 
-      {/* 2. Panoramic Category Strip */}
-      {visibility.categoryStrip !== false && (
-        <CategoryStrip content={content?.categoryStrip} onCategoryClick={onCategoryClick} onNavigate={onNavigate} />
-      )}
+      {/* 2. Panoramic Category Strip (Removed) */}
 
       {/* 3. Featured Categories Slider */}
       {visibility.featuredCategories !== false && (

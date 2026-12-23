@@ -4537,7 +4537,7 @@ export default function AdminDashboard({
                               <button
                                 type="button"
                                 className="admin-icon-btn"
-                                style={{ color: '#0b4f54', background: '#FAF9F6', borderColor: '#F3DFE2' }}
+                                style={{ color: '#0b4f54', background: '#FAF9F6', borderColor: '#F5E9CE' }}
                                 onClick={() => handleOpenShippingModal(ord)}
                                 title="Update Live Shipping Progress & Milestones"
                               >
@@ -4704,7 +4704,7 @@ export default function AdminDashboard({
                           <td>
                             <div style={{ fontWeight: 600, color: '#053236' }}>{p.cat_name || 'Gift Studio'}</div>
                             {p.sub_cat_name && (
-                              <span style={{ display: 'inline-block', marginTop: '3px', background: '#FAF9F6', border: '1px solid #F3DFE2', color: '#0b4f54', borderRadius: '10px', padding: '1px 8px', fontSize: '11px', fontWeight: 700 }}>
+                              <span style={{ display: 'inline-block', marginTop: '3px', background: '#FAF9F6', border: '1px solid #F5E9CE', color: '#0b4f54', borderRadius: '10px', padding: '1px 8px', fontSize: '11px', fontWeight: 700 }}>
                                 <i className="fa-solid fa-tag" style={{ fontSize: '9px', marginRight: '3px' }}></i>
                                 {p.sub_cat_name}
                               </span>
@@ -4813,7 +4813,7 @@ export default function AdminDashboard({
                               {cat.subcategories ? (
                                 <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap' }}>
                                   {(typeof cat.subcategories === 'string' ? cat.subcategories.split(',') : cat.subcategories).map((sub, idx) => (
-                                    <span key={idx} style={{ background: '#FAF9F6', border: '1px solid #F3DFE2', color: '#0b4f54', borderRadius: '12px', padding: '2px 8px', fontSize: '11px', fontWeight: 600 }}>
+                                    <span key={idx} style={{ background: '#FAF9F6', border: '1px solid #F5E9CE', color: '#0b4f54', borderRadius: '12px', padding: '2px 8px', fontSize: '11px', fontWeight: 600 }}>
                                       {sub.trim()}
                                     </span>
                                   ))}
@@ -5053,7 +5053,7 @@ export default function AdminDashboard({
                                         background: isCustomerSpecific ? 'rgba(11, 79, 84, 0.08)' : 'rgba(11, 79, 84, 0.1)',
                                         padding: '4px 8px',
                                         borderRadius: '6px',
-                                        border: `1px solid ${isCustomerSpecific ? '#F3DFE2' : '#fde68a'}`
+                                        border: `1px solid ${isCustomerSpecific ? '#F5E9CE' : '#fde68a'}`
                                       }}
                                     >
                                       {cp.code}
@@ -5061,7 +5061,7 @@ export default function AdminDashboard({
                                     {isCustomerSpecific && (
                                       <span
                                         className="admin-badge"
-                                        style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontSize: '10px', padding: '2px 6px' }}
+                                        style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F5E9CE', fontSize: '10px', padding: '2px 6px' }}
                                       >
                                         <i className="fa-solid fa-wand-magic-sparkles"></i> VIP Exclusive
                                       </span>
@@ -5084,7 +5084,7 @@ export default function AdminDashboard({
                                       style={{
                                         background: '#FAF9F6',
                                         color: '#0b4f54',
-                                        border: '1px solid #F3DFE2',
+                                        border: '1px solid #F5E9CE',
                                         display: 'inline-flex',
                                         alignItems: 'center',
                                         gap: '5px',
@@ -5511,7 +5511,7 @@ export default function AdminDashboard({
                                     <i className="fa-solid fa-user-tie"></i> Co-worker / Staff
                                   </span>
                                 ) : cust.role === 'vip' ? (
-                                  <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2' }}>
+                                  <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F5E9CE' }}>
                                     <i className="fa-solid fa-gem"></i> VIP Gold
                                   </span>
                                 ) : (
@@ -5584,7 +5584,7 @@ export default function AdminDashboard({
                                           style={{
                                             background: 'rgba(11, 79, 84, 0.08)',
                                             color: '#0b4f54',
-                                            border: '1px solid #F3DFE2',
+                                            border: '1px solid #F5E9CE',
                                             fontWeight: 700,
                                             cursor: 'pointer',
                                             display: 'inline-flex',
@@ -6757,7 +6757,7 @@ export default function AdminDashboard({
                     </div>
 
                     {/* Link to Occasion Detail Page Banner Sync */}
-                    <div style={{ background: '#FAF9F6', border: '1.5px solid #F3DFE2', borderRadius: '12px', padding: '16px', marginBottom: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px' }}>
+                    <div style={{ background: '#FAF9F6', border: '1.5px solid #F5E9CE', borderRadius: '12px', padding: '16px', marginBottom: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '14px' }}>
                       <div>
                         <div style={{ fontWeight: 800, color: '#0b4f54', fontSize: '14px', marginBottom: '4px', display: 'flex', alignItems: 'center', gap: '8px' }}>
                           <i className="fa-solid fa-wand-magic-sparkles"></i> Link to Occasion Detail Page &amp; Auto-Sync
@@ -6813,7 +6813,7 @@ export default function AdminDashboard({
                         borderRadius: '20px',
                         overflow: 'hidden',
                         border: '1.5px solid rgba(244, 114, 182, 0.35)',
-                        background: 'linear-gradient(135deg, #fff7fa 0%, #fdf0f4 45%, #F3DFE2 100%)',
+                        background: 'linear-gradient(135deg, #FAF6EB 0%, #F5E9CE 45%, #F5E9CE 100%)',
                         boxShadow: '0 10px 30px rgba(11, 79, 84, 0.08)',
                         padding: localHomeContent?.occasionBanner?.layout === 'full' ? '0' : '28px 32px'
                       }}>
@@ -12858,7 +12858,7 @@ export default function AdminDashboard({
                   justifyContent: 'space-between',
                   padding: '12px 16px',
                   background: 'linear-gradient(135deg, #FAF9F6 0%, #fff7ed 100%)',
-                  border: '1px solid #F3DFE2',
+                  border: '1px solid #F5E9CE',
                   borderRadius: '12px',
                   marginBottom: '20px'
                 }}
@@ -12889,7 +12889,7 @@ export default function AdminDashboard({
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                       <strong style={{ fontSize: '15px', color: '#053236' }}>{selectedCustomerForPromo.name}</strong>
                       {selectedCustomerForPromo.role === 'vip' && (
-                        <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontSize: '10.5px' }}>
+                        <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F5E9CE', fontSize: '10.5px' }}>
                           <i className="fa-solid fa-gem"></i> VIP Gold
                         </span>
                       )}
@@ -12961,7 +12961,7 @@ export default function AdminDashboard({
                             justifyContent: 'space-between',
                             padding: '12px 16px',
                             background: cp.active ? '#ffffff' : '#f8fafc',
-                            border: `1px solid ${cp.active ? '#F3DFE2' : '#e2e8f0'}`,
+                            border: `1px solid ${cp.active ? '#F5E9CE' : '#e2e8f0'}`,
                             borderRadius: '12px',
                             boxShadow: cp.active ? '0 2px 8px rgba(11, 79, 84, 0.05)' : 'none',
                             opacity: cp.active ? 1 : 0.75
@@ -12977,7 +12977,7 @@ export default function AdminDashboard({
                                 background: 'rgba(11, 79, 84, 0.08)',
                                 padding: '6px 10px',
                                 borderRadius: '8px',
-                                border: '1px solid #F3DFE2'
+                                border: '1px solid #F5E9CE'
                               }}
                             >
                               {cp.code}
@@ -13248,7 +13248,7 @@ export default function AdminDashboard({
                 <div className="admin-form-group" style={{ marginBottom: '16px' }}>
                   <label>FontAwesome Icon Class</label>
                   <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
-                    <div style={{ width: '40px', height: '40px', background: '#FAF9F6', border: '1px solid #F3DFE2', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0b4f54', fontSize: '18px', flexShrink: 0 }}>
+                    <div style={{ width: '40px', height: '40px', background: '#FAF9F6', border: '1px solid #F5E9CE', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#0b4f54', fontSize: '18px', flexShrink: 0 }}>
                       <i className={categoryFormData.icon || 'fa-solid fa-gift'}></i>
                     </div>
                     <input
@@ -13724,7 +13724,7 @@ export default function AdminDashboard({
                     gap: '6px',
                     background: '#FAF9F6',
                     color: '#0b4f54',
-                    borderColor: '#F3DFE2',
+                    borderColor: '#F5E9CE',
                     fontWeight: 700
                   }}
                 >
@@ -13790,7 +13790,7 @@ export default function AdminDashboard({
                             justifyContent: 'space-between',
                             padding: '8px 12px',
                             background: '#ffffff',
-                            border: '1px solid #F3DFE2',
+                            border: '1px solid #F5E9CE',
                             borderRadius: '8px'
                           }}
                         >

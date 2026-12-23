@@ -76,7 +76,7 @@ export default function NotFoundPage({
       title: 'Engagement & Wedding',
       desc: 'Bespoke gifts to celebrate special couple milestones.',
       icon: 'fa-solid fa-ring',
-      path: '/engagement-gifts'
+      path: '/shop'
     },
     {
       title: 'Customised Photo Mugs',

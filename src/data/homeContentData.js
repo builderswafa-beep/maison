@@ -57,7 +57,7 @@ export const DEFAULT_HOME_CONTENT = {
         titleHighlight: 'Celebration Hampers',
         description: 'Elegant linen-bound wedding hampers, festive dry-fruit & mithai boxes, and wellness spa baskets crafted for unforgettable milestones.',
         ctaText: 'Shop Occasions',
-        ctaLink: '/engagement-gifts',
+        ctaLink: '/shop',
         badgeTag: 'TROUSSEAU & FESTIVE',
         badgeIcon: 'fa-solid fa-champagne-glasses',
         count: '100%',
@@ -121,7 +121,7 @@ export const DEFAULT_HOME_CONTENT = {
     titleHighlight: 'Engagement Hampers',
     desc: 'Celebrate new beginnings with linen-wrapped trousseau hampers, crystal flutes, artisanal confections, and keepsake florals.',
     btnText: 'Explore Trousseau',
-    btnLink: '/engagement-gifts',
+    btnLink: '/shop',
     image: '/assets/images/hamper-wedding.jpg',
     alt: 'Maison Du Hamper - Wedding and Engagement Luxury Hampers'
   },

@@ -113,7 +113,7 @@ export default function BlogDetailPage({
   };
 
   const popularCategories = [
-    { label: 'Engagement Gifts', path: '/engagement-gifts', icon: 'fa-solid fa-ring' },
+    { label: 'Luxury Collections', path: '/shop', icon: 'fa-solid fa-gift' },
     { label: 'Wedding Gifts', path: '/shop?cat=wedding', icon: 'fa-solid fa-wine-glass' },
     { label: 'Birthday Gifts', path: '/shop?cat=birthday', icon: 'fa-solid fa-cake-candles' },
     { label: 'Home Decor Gifts', path: '/shop?cat=home-decor', icon: 'fa-solid fa-house' },

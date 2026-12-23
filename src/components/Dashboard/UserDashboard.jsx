@@ -1225,8 +1225,8 @@ export default function UserDashboard({
                 {/* Studio Wallet Credits Card */}
                 <div
                   style={{
-                    background: 'linear-gradient(135deg, #FAF9F6 0%, #fff7ed 100%)',
-                    border: '1px solid #F3DFE2',
+                    background: 'linear-gradient(135deg, #FAF9F6 0%, #FAF9F6 100%)',
+                    border: '1px solid #F5E9CE',
                     borderRadius: '16px',
                     padding: '24px',
                     display: 'flex',
@@ -1238,7 +1238,7 @@ export default function UserDashboard({
                   }}
                 >
                   <div>
-                    <span style={{ fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', color: '#7a5c2e', letterSpacing: '0.5px' }}>
+                    <span style={{ fontSize: '12px', fontWeight: 700, textTransform: 'uppercase', color: '#053236', letterSpacing: '0.5px' }}>
                       <i className="fa-solid fa-wallet" style={{ marginRight: '6px' }}></i> Active Gift Credits
                     </span>
                     <h3 style={{ fontSize: '2rem', fontWeight: 800, color: '#0b4f54', margin: '4px 0 0 0' }}>
@@ -1262,7 +1262,7 @@ export default function UserDashboard({
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '16px' }}>
                     <div>
                       <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#053236', margin: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <i className="fa-solid fa-crown" style={{ color: '#d97706' }}></i>
+                        <i className="fa-solid fa-crown" style={{ color: '#C5A46D' }}></i>
                         <span>Exclusive to Your Account</span>
                       </h3>
                       <p style={{ margin: '2px 0 0 0', fontSize: '12.5px', color: '#64748b' }}>
@@ -1270,7 +1270,7 @@ export default function UserDashboard({
                       </p>
                     </div>
                     {customerExclusiveCoupons.length > 0 && (
-                      <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F3DFE2', fontWeight: 700, padding: '4px 10px' }}>
+                      <span className="admin-badge" style={{ background: '#FAF9F6', color: '#0b4f54', border: '1px solid #F5E9CE', fontWeight: 700, padding: '4px 10px' }}>
                         {customerExclusiveCoupons.length} Exclusive Voucher{customerExclusiveCoupons.length > 1 ? 's' : ''}
                       </span>
                     )}
@@ -1321,7 +1321,7 @@ export default function UserDashboard({
                           className="coupon-ticket-card"
                           style={{
                             background: 'linear-gradient(135deg, #fffbf2 0%, #ffffff 100%)',
-                            border: '1.5px solid #F3DFE2',
+                            border: '1.5px solid #F5E9CE',
                             boxShadow: '0 4px 14px rgba(11, 79, 84, 0.08)'
                           }}
                         >
@@ -1336,7 +1336,7 @@ export default function UserDashboard({
                                   background: '#FAF9F6',
                                   padding: '2px 8px',
                                   borderRadius: '12px',
-                                  border: '1px solid #F3DFE2',
+                                  border: '1px solid #F5E9CE',
                                   display: 'inline-flex',
                                   alignItems: 'center',
                                   gap: '4px'
@@ -1357,7 +1357,7 @@ export default function UserDashboard({
                               style={{
                                 color: '#0b4f54',
                                 background: 'rgba(11, 79, 84, 0.08)',
-                                border: '1px solid #F3DFE2',
+                                border: '1px solid #F5E9CE',
                                 fontWeight: 800,
                                 marginTop: '10px'
                               }}
@@ -1633,7 +1633,7 @@ export default function UserDashboard({
                 <div className="tracking-v1-meta-item">
                   {isDelivered ? (
                     <>
-                      <div className="tracking-v1-meta-icon" style={{ background: '#ecfdf5', color: '#10b981' }}>
+                      <div className="tracking-v1-meta-icon" style={{ background: '#ecfdf5', color: '#0b4f54' }}>
                         <i className="fa-solid fa-circle-check"></i>
                       </div>
                       <div className="tracking-v1-meta-text">

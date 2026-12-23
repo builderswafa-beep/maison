@@ -14,7 +14,7 @@
 /* ── Breadcrumb Bar ────────────────────────────────────────── */
 .notfound-breadcrumb-bar {
   background: #FAF9F6;
-  border-bottom: 1px solid #F3DFE2;
+  border-bottom: 1px solid #F5E9CE;
   padding: 14px 24px;
 }
 
@@ -103,7 +103,7 @@
   width: 90px;
   height: 90px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #FAF9F6 0%, #F3DFE2 100%);
+  background: linear-gradient(135deg, #FAF9F6 0%, #F5E9CE 100%);
   border: 3px dashed #0b4f54;
   color: #0b4f54;
   font-size: 42px;
@@ -135,7 +135,7 @@
   gap: 6px;
   background: #FAF9F6;
   color: #0b4f54;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   padding: 6px 16px;
   border-radius: 9999px;
   font-size: 12px;
@@ -262,7 +262,7 @@
 }
 
 .notfound-btn-primary:hover {
-  background: linear-gradient(135deg, #0b4f54 0%, #7a5c2e 100%);
+  background: linear-gradient(135deg, #0b4f54 0%, #053236 100%);
   transform: translateY(-1px);
   box-shadow: 0 6px 18px rgba(11, 79, 84, 0.35);
 }
@@ -334,7 +334,7 @@
 
 .notfound-shortcut-card:hover {
   transform: translateY(-4px);
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
   box-shadow: 0 12px 24px rgba(11, 79, 84, 0.08);
 }
 
@@ -432,7 +432,7 @@
 .notfound-prod-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-  border-color: #F3DFE2;
+  border-color: #F5E9CE;
 }
 
 .notfound-prod-img-wrap {
@@ -499,7 +499,7 @@
 .notfound-prod-add-btn {
   background: #FAF9F6;
   color: #0b4f54;
-  border: 1px solid #F3DFE2;
+  border: 1px solid #F5E9CE;
   padding: 6px 14px;
   border-radius: 9999px;
   font-size: 12px;

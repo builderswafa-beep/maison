@@ -5,10 +5,10 @@
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
 
 :root {
-  /* Maison Du Hamper Luxury Palette */
+  /* Maison Du Hamper 2-Color Luxury Palette: Deep Forest Green + Champagne Gold */
   --color-magenta-pink: #0b4f54;
   --color-deep-purple: #053236;
-  --color-golden-yellow: #0b4f54;
+  --color-golden-yellow: #C5A46D;
   --color-vivid-pink: #0b4f54;
   --color-bright-sky-blue: #0b4f54;
 
@@ -17,11 +17,11 @@
   --primary-magenta: #0b4f54;
   --brand-purple: #053236;
   --dark-purple: #032225;
-  --secondary-gold: #0b4f54;
-  --dark-gold: #0b4f54;
+  --secondary-gold: #C5A46D;
+  --dark-gold: #C5A46D;
   --vivid-pink: #0b4f54;
   --accent-sky-blue: #0b4f54;
-  --star-color: #0b4f54;
+  --star-color: #C5A46D;
   --muted-purple: #053236;
 
   --primary-green: #25d366;
@@ -29,7 +29,7 @@
   --danger-red: #e74c3c;
   --text-dark: #053236;
   --text-muted: #0b4f54;
-  --border-color: #F3DFE2;
+  --border-color: #F5E9CE;
   --bg-light: #FAF9F6;
 }
 

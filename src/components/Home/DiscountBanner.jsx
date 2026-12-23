@@ -161,8 +161,8 @@ export function Testimonials({ content = null, testimonials = [] }) {
     {
       id: 3,
       theme: 'amber',
-      quoteBg: '#fef3c7',
-      quoteColor: '#d97706',
+      quoteBg: '#F5E9CE',
+      quoteColor: '#C5A46D',
       title: 'Memorable Birthday Gift',
       text: "Ordered a personalized magic mug and t-shirt for my brother's birthday. The print quality didn't fade even after multiple washes. Loved it!",
       author: 'Anna Marios',
@@ -274,8 +274,8 @@ export function Testimonials({ content = null, testimonials = [] }) {
         <div className="reviews-cards-grid" ref={trackRef} onScroll={handleScroll}>
           {items.map((item, idx) => {
             const badgeType = item.badgeType || (idx === 0 ? 'gift' : idx === 1 ? 'bag' : 'heart');
-            const quoteBg = item.quoteBg || (idx === 0 ? '#fdeef7' : idx === 1 ? '#ede9fe' : '#fef3c7');
-            const quoteColor = item.quoteColor || (idx === 0 ? '#0b4f54' : idx === 1 ? '#7c3aed' : '#d97706');
+            const quoteBg = item.quoteBg || (idx === 0 ? '#fdeef7' : idx === 1 ? '#ede9fe' : '#F5E9CE');
+            const quoteColor = item.quoteColor || (idx === 0 ? '#0b4f54' : idx === 1 ? '#7c3aed' : '#C5A46D');
 
             return (
               <div key={item.id || idx} className="review-glass-card">

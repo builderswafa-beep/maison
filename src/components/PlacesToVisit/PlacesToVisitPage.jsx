@@ -344,7 +344,7 @@ export default function PlacesToVisitPage({ onNavigate = () => {} }) {
                   }}
                 >
                   <h4 style={{ fontSize: '15px', fontWeight: 700, color: '#053236', margin: '0 0 6px 0' }}>
-                    <i className="fa-solid fa-circle-question" style={{ color: '#ff5212', marginRight: '8px' }}></i>
+                    <i className="fa-solid fa-circle-question" style={{ color: '#C5A46D', marginRight: '8px' }}></i>
                     {tip.q}
                   </h4>
                   <p style={{ fontSize: '13.5px', color: '#475569', margin: 0, lineHeight: 1.5 }}>

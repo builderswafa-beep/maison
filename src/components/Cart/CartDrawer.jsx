@@ -341,7 +341,7 @@ export default function CartDrawer({
                         appliedPromo.isExclusive
                           ? {
                               background: '#FAF9F6',
-                              border: '1px solid #F3DFE2',
+                              border: '1px solid #F5E9CE',
                               display: 'flex',
                               alignItems: 'center',
                               justifyContent: 'space-between',
@@ -363,8 +363,8 @@ export default function CartDrawer({
                                 style={{
                                   fontSize: '9.5px',
                                   fontWeight: 800,
-                                  background: '#F3DFE2',
-                                  color: '#7a5c2e',
+                                  background: '#F5E9CE',
+                                  color: '#053236',
                                   padding: '1px 5px',
                                   borderRadius: '6px',
                                   textTransform: 'uppercase'
@@ -410,7 +410,7 @@ export default function CartDrawer({
                     </div>
 
                     {discount > 0 && (
-                      <div className="cart-summary-row" style={{ color: '#16a34a' }}>
+                      <div className="cart-summary-row" style={{ color: '#0b4f54' }}>
                         <span>Discount ({appliedPromo?.code})</span>
                         <span>-₹{discount}</span>
                       </div>
@@ -418,7 +418,7 @@ export default function CartDrawer({
 
                     <div className="cart-summary-row">
                       <span>Express Shipping</span>
-                      <span>{shippingFee === 0 ? <strong style={{ color: '#16a34a' }}>FREE</strong> : `₹${shippingFee}`}</span>
+                      <span>{shippingFee === 0 ? <strong style={{ color: '#0b4f54' }}>FREE</strong> : `₹${shippingFee}`}</span>
                     </div>
 
                     <div className="cart-summary-row total-row">
@@ -432,7 +432,7 @@ export default function CartDrawer({
                       <div
                         style={{
                           background: '#FAF9F6',
-                          border: '1px solid #F3DFE2',
+                          border: '1px solid #F5E9CE',
                           borderRadius: '10px',
                           padding: '10px 12px',
                           display: 'flex',
@@ -469,7 +469,7 @@ export default function CartDrawer({
                   )}
 
                   <div className="cart-secure-badge">
-                    <i className="fa-solid fa-shield-halved" style={{ color: '#10b981' }}></i>
+                    <i className="fa-solid fa-shield-halved" style={{ color: '#0b4f54' }}></i>
                     <span>100% Breakage-Free Guarantee &amp; Secure UPI Checkout</span>
                   </div>
                 </div>
@@ -552,7 +552,7 @@ export default function CartDrawer({
                 }}
               >
                 <span>
-                  <i className="fa-solid fa-circle-check" style={{ color: '#10b981', marginRight: '6px' }}></i>
+                  <i className="fa-solid fa-circle-check" style={{ color: '#0b4f54', marginRight: '6px' }}></i>
                   Ordering as <strong>{user.name || user.email}</strong>
                 </span>
                 <span style={{ color: '#059669', fontSize: '11px', fontWeight: 700 }}>Signed In</span>

@@ -48,7 +48,7 @@
 /* ── 2. HERO SECTION ─────────────────────────────────────────────────────── */
 .engagement-hero-section {
   position: relative;
-  background: radial-gradient(ellipse at 80% 20%, #FAF9F6 0%, #F3DFE2 40%, #ffffff 100%);
+  background: radial-gradient(ellipse at 80% 20%, #FAF9F6 0%, #F5E9CE 40%, #ffffff 100%);
   padding: 40px 0 50px;
   overflow: hidden;
 }
@@ -267,7 +267,7 @@
 }
 
 .filter-pill-btn.active {
-  background: linear-gradient(135deg, #F3DFE2 0%, #FAF9F6 100%);
+  background: linear-gradient(135deg, #F5E9CE 0%, #FAF9F6 100%);
   border-color: #0b4f54;
   box-shadow: 0 6px 16px rgba(11, 79, 84, 0.12);
 }
@@ -507,7 +507,7 @@
   gap: 3px;
   font-size: 12px;
   font-weight: 700;
-  color: #d97706;
+  color: #C5A46D;
   margin-left: auto;
 }
 
@@ -522,7 +522,7 @@
   justify-content: center;
   gap: 8px;
   width: 100%;
-  background: #F3DFE2;
+  background: #F5E9CE;
   color: #0b4f54;
   border: 1px solid rgba(11, 79, 84, 0.4);
   border-radius: 50px;
@@ -551,7 +551,7 @@
   grid-template-columns: 1fr 1.2fr 0.9fr;
   align-items: center;
   gap: 30px;
-  background: linear-gradient(135deg, #FAF9F6 0%, #F3DFE2 50%, #F3DFE2 100%);
+  background: linear-gradient(135deg, #FAF9F6 0%, #F5E9CE 50%, #F5E9CE 100%);
   border-radius: 24px;
   padding: 40px;
   border: 1px solid rgba(11, 79, 84, 0.35);
@@ -712,7 +712,7 @@
 }
 
 .why-card-icon-wrap.purple {
-  background: #F3DFE2;
+  background: #F5E9CE;
   color: #0b4f54;
 }
 
@@ -722,7 +722,7 @@
 }
 
 .why-card-icon-wrap.fuchsia {
-  background: #F3DFE2;
+  background: #F5E9CE;
   color: #0b4f54;
 }
 
@@ -791,7 +791,7 @@
 .review-stars {
   display: flex;
   gap: 3px;
-  color: #f59e0b;
+  color: #C5A46D;
   font-size: 13px;
 }
 
@@ -827,7 +827,7 @@
   height: 44px;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid #F3DFE2;
+  border: 2px solid #F5E9CE;
 }
 
 .reviewer-name {
@@ -897,7 +897,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 32px;
-  background: linear-gradient(135deg, #F3DFE2 0%, #FAF9F6 50%, #F3DFE2 100%);
+  background: linear-gradient(135deg, #F5E9CE 0%, #FAF9F6 50%, #F5E9CE 100%);
   border-radius: 24px;
   padding: 28px 40px;
   border: 1px solid rgba(11, 79, 84, 0.35);

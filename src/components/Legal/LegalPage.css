@@ -92,7 +92,7 @@
 
 .legal-last-updated {
   font-size: 12px;
-  color: #fef08a;
+  color: #F5E9CE;
   font-weight: 600;
   display: flex;
   align-items: center;
@@ -342,7 +342,7 @@
 
 /* Privacy Guarantee Card */
 .privacy-guarantee-banner {
-  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  background: linear-gradient(135deg, #FAF9F6 0%, #F5E9CE 100%);
   border: 1.5px solid #86efac;
   border-radius: 16px;
   padding: 24px;
@@ -357,7 +357,7 @@
   height: 56px;
   border-radius: 50%;
   background: #ffffff;
-  color: #16a34a;
+  color: #0b4f54;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -375,7 +375,7 @@
 
 .privacy-guarantee-text p {
   font-size: 13.5px;
-  color: #166534;
+  color: #053236;
   margin: 0;
   line-height: 1.45;
 }

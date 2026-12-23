@@ -9,7 +9,6 @@ import footerCtaImg from '../assets/images/footer-cta-img.avif';
 export const DEFAULT_HEADER_NAV_ITEMS = [
   { id: 'nav_home', label: 'Home', path: '/', icon: 'fa-solid fa-house', type: 'link', visible: true },
   { id: 'nav_about', label: 'About Us', path: '/about-us', icon: 'fa-solid fa-users', type: 'link', visible: true },
-  { id: 'nav_occasion', label: 'By Occasion', path: '#occasion', icon: 'fa-regular fa-calendar-check', type: 'dropdown-occasion', visible: true },
   { id: 'nav_category', label: 'By Collection', path: '#category', icon: 'fa-solid fa-layer-group', type: 'dropdown-category', visible: true },
   { id: 'nav_blog', label: 'Journal', path: '/blog', icon: 'fa-regular fa-newspaper', type: 'link', visible: true },
   { id: 'nav_contact', label: 'Contact Us', path: '/contact', icon: 'fa-solid fa-phone', type: 'link', visible: true }
