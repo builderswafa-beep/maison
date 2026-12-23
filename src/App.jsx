@@ -82,92 +82,9 @@ export default function App() {
     } catch {}
   };
 
-  // Sync initial live products & categories from remote MySQL database
+  // Sync orders from remote MySQL database (preserve updated local catalog & CMS defaults)
   useEffect(() => {
     const fetchLiveData = async () => {
-      try {
-        const remoteProds = await apiGetProducts();
-        if (Array.isArray(remoteProds) && remoteProds.length > 0) {
-          setProducts(remoteProds);
-          safeSaveProductsCache(remoteProds);
-        }
-      } catch (e) {
-        console.warn('Initial products sync:', e);
-      }
-
-      try {
-        const remoteCats = await apiGetCategories();
-        if (Array.isArray(remoteCats) && remoteCats.length > 0) {
-          setCategories(remoteCats);
-          try { localStorage.setItem('maison_hamper_admin_categories', JSON.stringify(remoteCats)); } catch {}
-        }
-      } catch (e) {
-        console.warn('Initial categories sync:', e);
-      }
-
-      try {
-        const remoteLegal = await apiGetCmsContent('legal_content');
-        if (remoteLegal && typeof remoteLegal === 'object') {
-          setLegalContent(prev => ({
-            ...prev,
-            ...remoteLegal,
-            terms: { ...DEFAULT_LEGAL_CONTENT.terms, ...(remoteLegal.terms || {}) },
-            privacy: { ...DEFAULT_LEGAL_CONTENT.privacy, ...(remoteLegal.privacy || {}) },
-            shipping: { ...DEFAULT_LEGAL_CONTENT.shipping, ...(remoteLegal.shipping || {}) },
-            returns: { ...DEFAULT_LEGAL_CONTENT.returns, ...(remoteLegal.returns || {}) },
-          }));
-          try { localStorage.setItem('maison_hamper_legal_content', JSON.stringify(remoteLegal)); } catch {}
-        }
-      } catch (e) {
-        console.warn('Initial legal content sync:', e);
-      }
-
-      try {
-        const remoteHF = await apiGetCmsContent('header_footer_content');
-        if (remoteHF && typeof remoteHF === 'object') {
-          setHeaderFooterContent(prev => ({
-            ...prev,
-            ...remoteHF,
-            header: {
-              ...DEFAULT_HEADER_FOOTER_CONTENT.header,
-              ...(prev.header || {}),
-              ...(remoteHF.header || {}),
-              navItems: remoteHF.header?.navItems || prev.header?.navItems || DEFAULT_HEADER_FOOTER_CONTENT.header.navItems,
-              occasionMenu: remoteHF.header?.occasionMenu || prev.header?.occasionMenu || DEFAULT_HEADER_FOOTER_CONTENT.header.occasionMenu,
-              corporateMenu: remoteHF.header?.corporateMenu || prev.header?.corporateMenu || DEFAULT_HEADER_FOOTER_CONTENT.header.corporateMenu,
-              visibility: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.visibility, ...(remoteHF.header?.visibility || {}) },
-              topBar: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.topBar, ...(remoteHF.header?.topBar || {}) },
-              socialLinks: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.socialLinks, ...(remoteHF.header?.socialLinks || {}) },
-              brand: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.brand, ...(remoteHF.header?.brand || {}) },
-              search: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.search, ...(remoteHF.header?.search || {}) },
-              contact: { ...DEFAULT_HEADER_FOOTER_CONTENT.header.contact, ...(remoteHF.header?.contact || {}) },
-            },
-            footer: {
-              ...DEFAULT_HEADER_FOOTER_CONTENT.footer,
-              ...(prev.footer || {}),
-              ...(remoteHF.footer || {}),
-              quickLinks: remoteHF.footer?.quickLinks || prev.footer?.quickLinks || DEFAULT_HEADER_FOOTER_CONTENT.footer.quickLinks,
-              customerSupport: remoteHF.footer?.customerSupport || prev.footer?.customerSupport || DEFAULT_HEADER_FOOTER_CONTENT.footer.customerSupport,
-              visibility: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.visibility, ...(remoteHF.footer?.visibility || {}) },
-              expressBanner: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.expressBanner, ...(remoteHF.footer?.expressBanner || {}) },
-              instagramSection: {
-                ...DEFAULT_HEADER_FOOTER_CONTENT.footer.instagramSection,
-                ...(remoteHF.footer?.instagramSection || {}),
-                posts: remoteHF.footer?.instagramSection?.posts || DEFAULT_HEADER_FOOTER_CONTENT.footer.instagramSection.posts,
-              },
-              newsletter: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.newsletter, ...(remoteHF.footer?.newsletter || {}) },
-              brand: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.brand, ...(remoteHF.footer?.brand || {}) },
-              socialLinks: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.socialLinks, ...(remoteHF.footer?.socialLinks || {}) },
-              contactInfo: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.contactInfo, ...(remoteHF.footer?.contactInfo || {}) },
-              bottomBar: { ...DEFAULT_HEADER_FOOTER_CONTENT.footer.bottomBar, ...(remoteHF.footer?.bottomBar || {}) },
-            },
-          }));
-          try { localStorage.setItem('maison_hamper_header_footer_content', JSON.stringify(remoteHF)); } catch {}
-        }
-      } catch (e) {
-        console.warn('Initial header/footer sync:', e);
-      }
-
       try {
         const remoteOrders = await apiGetOrders();
         if (Array.isArray(remoteOrders) && remoteOrders.length > 0) {
@@ -176,26 +93,6 @@ export default function App() {
         }
       } catch (e) {
         console.warn('Initial orders sync:', e);
-      }
-
-      try {
-        const remoteOccasions = await apiGetCmsContent('occasion_content');
-        if (remoteOccasions && Array.isArray(remoteOccasions.occasions) && remoteOccasions.occasions.length > 0) {
-          setOccasionsContent(remoteOccasions);
-          try { localStorage.setItem('maison_hamper_occasions_content', JSON.stringify(remoteOccasions)); } catch {}
-        }
-      } catch (e) {
-        console.warn('Initial occasions content sync:', e);
-      }
-
-      try {
-        const remoteBlog = await apiGetCmsContent('blog_content');
-        if (remoteBlog && Array.isArray(remoteBlog.posts) && remoteBlog.posts.length > 0) {
-          setBlogContent(remoteBlog);
-          try { localStorage.setItem('maison_hamper_blog_content', JSON.stringify(remoteBlog)); } catch {}
-        }
-      } catch (e) {
-        console.warn('Initial blog content sync:', e);
       }
     };
 
@@ -443,6 +340,14 @@ export default function App() {
   // Persistent Header & Footer Content state for CMS
   const [headerFooterContent, setHeaderFooterContent] = useState(() => {
     try {
+      const HF_VERSION = 'v2_maison';
+      if (localStorage.getItem('maison_hamper_hf_version') !== HF_VERSION) {
+        localStorage.removeItem('maison_hamper_header_footer_content');
+        localStorage.removeItem('maison_hamper_home_content');
+        localStorage.removeItem('maison_hamper_contact_content');
+        localStorage.setItem('maison_hamper_hf_version', HF_VERSION);
+        return DEFAULT_HEADER_FOOTER_CONTENT;
+      }
       const saved = localStorage.getItem('maison_hamper_header_footer_content');
       if (saved) {
         const parsed = JSON.parse(saved);
