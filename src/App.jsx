@@ -31,7 +31,7 @@ import { DEFAULT_BLOG_CONTENT } from './data/blogData';
 import { apiCreateOrder, apiGetProducts, apiGetCategories, apiGetOrders, safeSaveProductsCache, apiGetCmsContent, apiSaveCmsContent } from './services/api';
 
 export default function App() {
-  const CATALOG_VERSION = 'v3_6items_png';
+  const CATALOG_VERSION = 'v4_6items_clean';
 
   const [categories, setCategories] = useState(() => {
     try {
@@ -340,7 +340,7 @@ export default function App() {
   // Persistent Header & Footer Content state for CMS
   const [headerFooterContent, setHeaderFooterContent] = useState(() => {
     try {
-      const HF_VERSION = 'v2_maison';
+      const HF_VERSION = 'v3_maison_clean';
       if (localStorage.getItem('maison_hamper_hf_version') !== HF_VERSION) {
         localStorage.removeItem('maison_hamper_header_footer_content');
         localStorage.removeItem('maison_hamper_home_content');
@@ -448,7 +448,7 @@ export default function App() {
   };
 
   // Persistent Blog Content state for CMS
-  const BLOG_VERSION = 'v4_3blogs_hero';
+  const BLOG_VERSION = 'v5_3blogs_clean';
   const [blogContent, setBlogContent] = useState(() => {
     try {
       const blogVer = localStorage.getItem('maison_hamper_blog_version');
