@@ -4,8 +4,8 @@ export const categoriesData = [
     name: "Folding Gift Boxes",
     icon: "fa-solid fa-box-open",
     subcategories: null,
-    image: "/assets/images/prod-01-noir-folding-box.jpg",
-    fallbackImage: "/assets/images/prod-01-noir-folding-box.jpg",
+    image: "/assets/images/prod-01-noir-folding-box.png",
+    fallbackImage: "/assets/images/prod-01-noir-folding-box.png",
     count: 1
   },
   {
@@ -13,8 +13,8 @@ export const categoriesData = [
     name: "Strap Gift Boxes",
     icon: "fa-solid fa-gift",
     subcategories: null,
-    image: "/assets/images/prod-02-taupe-strap-box.jpg",
-    fallbackImage: "/assets/images/prod-02-taupe-strap-box.jpg",
+    image: "/assets/images/prod-02-taupe-strap-box.png",
+    fallbackImage: "/assets/images/prod-02-taupe-strap-box.png",
     count: 1
   },
   {
@@ -22,8 +22,8 @@ export const categoriesData = [
     name: "Ramadan & Chocolate Boxes",
     icon: "fa-solid fa-moon",
     subcategories: null,
-    image: "/assets/images/prod-03-ramadan-chocolate-drawer.jpg",
-    fallbackImage: "/assets/images/prod-03-ramadan-chocolate-drawer.jpg",
+    image: "/assets/images/prod-03-ramadan-chocolate-drawer.png",
+    fallbackImage: "/assets/images/prod-03-ramadan-chocolate-drawer.png",
     count: 1
   },
   {
@@ -31,8 +31,8 @@ export const categoriesData = [
     name: "Luxury Gift Chests",
     icon: "fa-solid fa-gem",
     subcategories: null,
-    image: "/assets/images/prod-04-marquetry-gift-chest.jpg",
-    fallbackImage: "/assets/images/prod-04-marquetry-gift-chest.jpg",
+    image: "/assets/images/prod-04-marquetry-gift-chest.png",
+    fallbackImage: "/assets/images/prod-04-marquetry-gift-chest.png",
     count: 1
   },
   {
@@ -40,8 +40,8 @@ export const categoriesData = [
     name: "Floral Gift Baskets",
     icon: "fa-solid fa-spa",
     subcategories: null,
-    image: "/assets/images/prod-05-ivory-floral-basket.jpg",
-    fallbackImage: "/assets/images/prod-05-ivory-floral-basket.jpg",
+    image: "/assets/images/prod-05-ivory-floral-basket.png",
+    fallbackImage: "/assets/images/prod-05-ivory-floral-basket.png",
     count: 1
   },
   {
@@ -49,8 +49,8 @@ export const categoriesData = [
     name: "Hospitality Trays",
     icon: "fa-solid fa-mug-hot",
     subcategories: null,
-    image: "/assets/images/prod-06-emerald-hospitality-tray.jpg",
-    fallbackImage: "/assets/images/prod-06-emerald-hospitality-tray.jpg",
+    image: "/assets/images/prod-06-emerald-hospitality-tray.png",
+    fallbackImage: "/assets/images/prod-06-emerald-hospitality-tray.png",
     count: 1
   }
 ];
@@ -64,7 +64,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 2499,
     old_price: 2999,
-    image_url: "/assets/images/prod-01-noir-folding-box.jpg",
+    image_url: "/assets/images/prod-01-noir-folding-box.png",
     rating: 5.0,
     reviews_count: 42,
     doodle: "01 • Signature",
@@ -81,7 +81,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 2799,
     old_price: 3399,
-    image_url: "/assets/images/prod-02-taupe-strap-box.jpg",
+    image_url: "/assets/images/prod-02-taupe-strap-box.png",
     rating: 4.9,
     reviews_count: 38,
     doodle: "02 • New Arrival",
@@ -98,7 +98,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 3499,
     old_price: 4199,
-    image_url: "/assets/images/prod-03-ramadan-chocolate-drawer.jpg",
+    image_url: "/assets/images/prod-03-ramadan-chocolate-drawer.png",
     rating: 5.0,
     reviews_count: 64,
     doodle: "03 • Festive Hit",
@@ -115,7 +115,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 4999,
     old_price: 5999,
-    image_url: "/assets/images/prod-04-marquetry-gift-chest.jpg",
+    image_url: "/assets/images/prod-04-marquetry-gift-chest.png",
     rating: 5.0,
     reviews_count: 51,
     doodle: "04 • Luxury Edition",
@@ -132,7 +132,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 3299,
     old_price: 3999,
-    image_url: "/assets/images/prod-05-ivory-floral-basket.jpg",
+    image_url: "/assets/images/prod-05-ivory-floral-basket.png",
     rating: 4.9,
     reviews_count: 47,
     doodle: "05 • Bestseller",
@@ -149,7 +149,7 @@ export const productsData = [
     sub_cat_name: null,
     price: 3899,
     old_price: 4699,
-    image_url: "/assets/images/prod-06-emerald-hospitality-tray.jpg",
+    image_url: "/assets/images/prod-06-emerald-hospitality-tray.png",
     rating: 5.0,
     reviews_count: 55,
     doodle: "06 • Top Rated",

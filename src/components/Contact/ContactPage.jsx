@@ -114,56 +114,6 @@ export default function ContactPage({
             </h1>
             <p className="contact-hero-subtitle">{hero.subtitle}</p>
           </div>
-
-          {/* 4 Direct Quick Channels */}
-          {visibility.channels !== false && (
-            <div className="contact-channels-strip">
-              <a href={channels.phoneLink || 'tel:+910000000000'} className="contact-channel-pill">
-                <div className="contact-channel-icon phone">
-                  <i className="fa-solid fa-phone"></i>
-                </div>
-                <div className="contact-channel-info">
-                  <span className="contact-channel-label">{channels.phoneLabel || 'Direct Hotline'}</span>
-                  <span className="contact-channel-val">{channels.phoneVal || '+91 0000 000 000'}</span>
-                </div>
-              </a>
-
-              <a
-                href={channels.whatsappLink || 'https://wa.me/910000000000'}
-                target="_blank"
-                rel="noreferrer"
-                className="contact-channel-pill"
-              >
-                <div className="contact-channel-icon whatsapp">
-                  <i className="fa-brands fa-whatsapp"></i>
-                </div>
-                <div className="contact-channel-info">
-                  <span className="contact-channel-label">{channels.whatsappLabel || 'WhatsApp Live'}</span>
-                  <span className="contact-channel-val">{channels.whatsappVal || 'Chat with Artisan'}</span>
-                </div>
-              </a>
-
-              <a href={channels.emailLink || 'mailto:concierge@maisonduhamper.com'} className="contact-channel-pill">
-                <div className="contact-channel-icon email">
-                  <i className="fa-solid fa-envelope"></i>
-                </div>
-                <div className="contact-channel-info">
-                  <span className="contact-channel-label">{channels.emailLabel || 'Official Email'}</span>
-                  <span className="contact-channel-val">{channels.emailVal || 'concierge@maisonduhamper.com'}</span>
-                </div>
-              </a>
-
-              <div className="contact-channel-pill">
-                <div className="contact-channel-icon location">
-                  <i className="fa-solid fa-location-dot"></i>
-                </div>
-                <div className="contact-channel-info">
-                  <span className="contact-channel-label">{channels.workshopLabel || 'Artisan Workshop'}</span>
-                  <span className="contact-channel-val">{channels.workshopVal || 'Kasaragod, Kerala'}</span>
-                </div>
-              </div>
-            </div>
-          )}
         </section>
       )}
 
@@ -178,7 +128,7 @@ export default function ContactPage({
               {visibility.form !== false && (
                 <div className="contact-form-card">
                   <div className="contact-form-header">
-                    <h2>{formContent.title || 'Send an Artisan Inquiry'}</h2>
+                    <h2>{(formContent.title || 'Send an Inquiry').replace(/\s*Artisan\s*/gi, ' ').replace(/\s+/g, ' ').trim()}</h2>
                     <p>{formContent.subtitle}</p>
                   </div>
 
@@ -190,7 +140,7 @@ export default function ContactPage({
                       <h3>Inquiry Dispatched Successfully!</h3>
                       <p>
                         Thank you <strong>{formData.name}</strong>. Your reference ID is{' '}
-                        <strong>#{inquiryRefNumber}</strong>. An artisan specialist will contact you on{' '}
+                        <strong>#{inquiryRefNumber}</strong>. Our gifting specialist will contact you on{' '}
                         <strong>{formData.phone}</strong> shortly.
                       </p>
                       <button
@@ -357,84 +307,61 @@ export default function ContactPage({
                     </div>
                   </div>
 
-                  {/* Kasaragod Workshop Headquarters */}
-                  <div className="contact-info-card">
-                    <div className="contact-card-header">
-                      <div className="contact-card-icon purple">
-                        <i className="fa-solid fa-store"></i>
-                      </div>
-                      <div>
-                        <h3>{sidebar?.studio?.title || 'Kasaragod Flagship Studio'}</h3>
-                        <span style={{ fontSize: '0.8rem', color: '#718096' }}>{sidebar?.studio?.location || 'Kerala, India'}</span>
-                      </div>
-                    </div>
-                    <div className="contact-card-body">
-                      <p>{sidebar?.studio?.desc}</p>
-                      <div className="contact-address-list">
-                        <div className="contact-address-item">
+                  {/* Quick Contact Channels (Replaced Atelier Card) */}
+                  {visibility.channels !== false && (
+                    <div className="contact-sidebar-channels">
+                      <a href={channels.phoneLink || 'tel:+910000000000'} className="contact-channel-pill">
+                        <div className="contact-channel-icon phone">
+                          <i className="fa-solid fa-phone"></i>
+                        </div>
+                        <div className="contact-channel-info">
+                          <span className="contact-channel-label">{channels.phoneLabel || 'Direct Hotline'}</span>
+                          <span className="contact-channel-val">{channels.phoneVal || '+91 0000 000 000'}</span>
+                        </div>
+                      </a>
+
+                      <a
+                        href={channels.whatsappLink || 'https://wa.me/910000000000'}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="contact-channel-pill"
+                      >
+                        <div className="contact-channel-icon whatsapp">
+                          <i className="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div className="contact-channel-info">
+                          <span className="contact-channel-label">{channels.whatsappLabel || 'WhatsApp Live'}</span>
+                          <span className="contact-channel-val">{channels.whatsappVal || 'Chat with Us'}</span>
+                        </div>
+                      </a>
+
+                      <a href={channels.emailLink || 'mailto:concierge@maisonduhamper.com'} className="contact-channel-pill">
+                        <div className="contact-channel-icon email">
+                          <i className="fa-solid fa-envelope"></i>
+                        </div>
+                        <div className="contact-channel-info">
+                          <span className="contact-channel-label">{channels.emailLabel || 'Official Email'}</span>
+                          <span className="contact-channel-val">{channels.emailVal || 'concierge@maisonduhamper.com'}</span>
+                        </div>
+                      </a>
+
+                      <div className="contact-channel-pill">
+                        <div className="contact-channel-icon location">
                           <i className="fa-solid fa-location-dot"></i>
-                          <span>{sidebar?.studio?.address || 'Main Workshop & Experience Studio, Kasaragod, Kerala, India'}</span>
                         </div>
-                        <div className="contact-address-item">
-                          <i className="fa-regular fa-clock"></i>
-                          <span>{sidebar?.studio?.hours || 'Working Hours: Monday to Saturday, 9:00 AM to 7:00 PM IST'}</span>
-                        </div>
-                        <div className="contact-address-item">
-                          <i className="fa-regular fa-envelope"></i>
-                          <span>{sidebar?.studio?.email || 'Official Mail: concierge@maisonduhamper.com'}</span>
+                        <div className="contact-channel-info">
+                          <span className="contact-channel-label">{channels.workshopLabel || 'Studio Workshop'}</span>
+                          <span className="contact-channel-val">{channels.workshopVal || 'Kasaragod, Kerala'}</span>
                         </div>
                       </div>
                     </div>
-                  </div>
+                  )}
                 </aside>
               )}
             </div>
           </div>
         </section>
       )}
-
-      {/* ─────────────────────────────────────────────────────────────
-          4. WORKSHOP & NATIONWIDE DISPATCH SHOWCASE
-          ───────────────────────────────────────────────────────────── */}
-      {visibility.workshop !== false && (
-        <section className="contact-workshop-section">
-          <div className="container">
-            <div className="contact-workshop-card">
-              <div className="contact-workshop-content">
-                <h3>
-                  {workshop.title} <span>{workshop.highlightTitle}</span>
-                </h3>
-                <p>{workshop.desc}</p>
-                <div className="contact-workshop-perks">
-                  {(workshop.perks || []).map((perk, pIdx) => (
-                    <div key={pIdx} className="workshop-perk">
-                      <i className="fa-solid fa-circle-check"></i>
-                      <span>{perk}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="contact-workshop-visual">
-                <div className="contact-map-mockup">
-                  <div className="map-pin-badge">
-                    <i className="fa-solid fa-location-dot"></i>
-                    <span>{workshop.mapBadge || 'MAISON DU HAMPER Central Hub'}</span>
-                  </div>
-                  <div className="map-location-title">{workshop.mapLocation || 'Kasaragod, Kerala, India'}</div>
-                  <p className="map-location-sub">{workshop.mapSub}</p>
-                  <div className="map-shipping-pills">
-                    {(workshop.pills || []).map((pill, idx) => (
-                      <span key={idx} className="map-pill">{pill}</span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
     </main>
   );
 }

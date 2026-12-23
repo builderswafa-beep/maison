@@ -31,7 +31,7 @@ import { DEFAULT_BLOG_CONTENT } from './data/blogData';
 import { apiCreateOrder, apiGetProducts, apiGetCategories, apiGetOrders, safeSaveProductsCache, apiGetCmsContent, apiSaveCmsContent } from './services/api';
 
 export default function App() {
-  const CATALOG_VERSION = 'v2_6items';
+  const CATALOG_VERSION = 'v3_6items_png';
 
   const [categories, setCategories] = useState(() => {
     try {

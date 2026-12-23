@@ -194,28 +194,9 @@ export default function BlogDetailPage({
         </ul>
       </nav>
 
-      {/* ── 2. 3-COLUMN DETAIL LAYOUT ───────────────────────── */}
+      {/* ── 2. 2-COLUMN DETAIL LAYOUT ───────────────────────── */}
       <div className="blog-detail-layout">
-        {/* Left Sidebar: Table of Contents */}
-        <aside className="blog-toc-sidebar">
-          <div className="blog-toc-card">
-            <h4 className="blog-toc-title">Table of Contents</h4>
-            <nav className="blog-toc-nav">
-              {(currentPost.tableOfContents || []).map((item) => (
-                <button
-                  key={item.id}
-                  type="button"
-                  className={`blog-toc-item ${activeSectionId === item.id ? 'active' : ''}`}
-                  onClick={() => scrollToSection(item.id)}
-                >
-                  {item.label}
-                </button>
-              ))}
-            </nav>
-          </div>
-        </aside>
-
-        {/* Center Main Article Column */}
+        {/* Main Article Column */}
         <main className="blog-article-content">
           <span className="blog-article-cat-badge">{currentPost.category}</span>
           <h1 className="blog-article-title">
@@ -432,39 +413,6 @@ export default function BlogDetailPage({
                 <i className="fa-solid fa-arrow-right"></i>
               </button>
             </form>
-          </div>
-
-          {/* Widget 4: Popular Categories */}
-          <div className="blog-widget-card">
-            <div className="blog-widget-header">
-              <h4 className="blog-widget-title">Popular Categories</h4>
-              <span
-                className="blog-widget-link"
-                onClick={() => {
-                  if (onNavigate) onNavigate('/shop');
-                }}
-              >
-                View All <i className="fa-solid fa-arrow-right"></i>
-              </span>
-            </div>
-
-            <div className="blog-popular-cats-list">
-              {popularCategories.map((cat, idx) => (
-                <div
-                  key={idx}
-                  className="blog-popular-cat-item"
-                  onClick={() => {
-                    if (onNavigate) onNavigate(cat.path);
-                  }}
-                >
-                  <span>
-                    <i className={`${cat.icon} cat-ico`}></i>
-                    {cat.label}
-                  </span>
-                  <i className="fa-solid fa-chevron-right cat-arrow"></i>
-                </div>
-              ))}
-            </div>
           </div>
         </aside>
       </div>

@@ -58,13 +58,13 @@
   text-overflow: ellipsis;
 }
 
-/* ── 2. 3-COLUMN DETAIL LAYOUT ───────────────────────────────── */
+/* ── 2. 2-COLUMN DETAIL LAYOUT ───────────────────────────────── */
 .blog-detail-layout {
-  max-width: 1320px;
+  max-width: 1220px;
   margin: 0 auto;
   padding: 0 24px;
   display: grid;
-  grid-template-columns: 240px 1fr 320px;
+  grid-template-columns: 1fr 320px;
   gap: 36px;
   align-items: flex-start;
 }

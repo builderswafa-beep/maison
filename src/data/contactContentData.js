@@ -34,7 +34,7 @@ export const DEFAULT_CONTACT_CONTENT = {
     workshopVal: 'Kasaragod, Kerala',
   },
   form: {
-    title: 'Send an Artisan Inquiry',
+    title: 'Send an Inquiry',
     subtitle: 'Fill out your details below and our team will get back to you with custom options, pricing, and preview mockups within 2 hours.',
     typesLabel: 'What can we help you create?',
     privacyNote: 'Your details are 100% confidential. No spam ever.',

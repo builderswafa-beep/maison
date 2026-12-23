@@ -6187,15 +6187,14 @@
 
 .dc-photo-box-stage {
   position: relative;
-  width: 112%;
-  max-width: 340px;
-  height: 220px;
-  margin-top: auto;
-  margin-bottom: -28px;
+  width: 86%;
+  max-width: 240px;
+  height: 170px;
+  margin: 14px auto 6px;
   z-index: 8;
   cursor: pointer;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   perspective: 900px;
 }
@@ -6203,12 +6202,12 @@
 .dc-photo-box-stage::after {
   content: '';
   position: absolute;
-  bottom: 14px;
+  bottom: 4px;
   left: 50%;
   transform: translateX(-50%);
-  width: 72%;
-  height: 22px;
-  background: radial-gradient(ellipse at center, rgba(5, 50, 54, 0.36) 0%, rgba(5, 50, 54, 0.14) 52%, transparent 78%);
+  width: 68%;
+  height: 18px;
+  background: radial-gradient(ellipse at center, rgba(5, 50, 54, 0.28) 0%, rgba(5, 50, 54, 0.1) 52%, transparent 78%);
   filter: blur(6px);
   z-index: 1;
   pointer-events: none;
@@ -6217,8 +6216,8 @@
 
 .dc-arch-col:hover .dc-photo-box-stage::after,
 .dc-arch-col.is-box-open .dc-photo-box-stage::after {
-  transform: translateX(-50%) scale(1.12);
-  opacity: 0.78;
+  transform: translateX(-50%) scale(1.08);
+  opacity: 0.72;
 }
 
 .dc-box-photo {
@@ -6227,33 +6226,33 @@
   width: 100%;
   height: 100%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: center center;
   z-index: 2;
-  filter: drop-shadow(0 18px 24px rgba(5, 50, 54, 0.28));
+  filter: drop-shadow(0 12px 18px rgba(5, 50, 54, 0.22));
   transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
 }
 
 .dc-box-photo-closed {
   opacity: 1;
-  transform: scale(1.04) translateY(0);
+  transform: scale(1) translateY(0);
 }
 
 .dc-box-photo-open {
   opacity: 0;
-  transform: scale(0.96) translateY(10px);
+  transform: scale(0.98) translateY(6px);
 }
 
 .dc-arch-col:hover .dc-box-photo-closed,
 .dc-arch-col.is-box-open .dc-box-photo-closed {
   opacity: 0;
-  transform: scale(1.12) translateY(-14px);
+  transform: scale(1.05) translateY(-6px);
 }
 
 .dc-arch-col:hover .dc-box-photo-open,
 .dc-arch-col.is-box-open .dc-box-photo-open {
   opacity: 1;
-  transform: scale(1.12) translateY(-12px);
-  filter: drop-shadow(0 28px 36px rgba(5, 50, 54, 0.3));
+  transform: scale(1.05) translateY(-6px);
+  filter: drop-shadow(0 18px 26px rgba(5, 50, 54, 0.26));
 }
 
 
