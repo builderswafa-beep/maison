@@ -4375,22 +4375,32 @@
     display: none;
   }
 
+  .hero-eyebrow-row {
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .hero-eyebrow-line {
+    display: none;
+  }
+
   .hero-subtitle {
-    font-size: 11px;
-    letter-spacing: 1.5px;
+    font-size: 9.5px;
+    letter-spacing: 1px;
+    white-space: nowrap;
     padding: 4px 12px;
     background: rgba(11, 79, 84, 0.08);
     border: 1px solid rgba(11, 79, 84, 0.15);
     border-radius: 50px;
-    margin-bottom: 10px;
+    margin-bottom: 0;
     display: inline-block;
   }
 
   .hero-main-title {
-    font-size: 28px;
-    line-height: 1.18;
+    font-size: clamp(20px, 5.2vw, 24px);
+    line-height: 1.2;
     margin-bottom: 10px;
-    letter-spacing: -0.4px;
+    letter-spacing: -0.3px;
   }
 
   .hero-description {
